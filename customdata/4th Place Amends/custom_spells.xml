@@ -981,8 +981,6 @@
 			<range>-</range>
 			<type>-</type>
 		</spell>
-
-
 		<spell>
 			<id>32342537-693a-41c6-ae30-ace912507052</id>
 			<name>Sharpshooter</name>
@@ -1009,6 +1007,99 @@
 			<range>-</range>
 			<type>-</type>
 		</spell>
+
+		<spell>
+			<id>b070ef7d-13bb-4e8d-9946-bd6f8562892d</id>
+			<name>Recharge</name>
+			<page>0</page>
+			<source>4PR</source>
+			<category>Manipulation</category>
+			<damage>-</damage>
+			<descriptor></descriptor>
+			<duration>P</duration>
+			<dv>F-1</dv>
+			<range>Touch</range>
+			<type>P</type>
+		</spell>
+
+
+		<spell>
+			<id>b070ef7d-13bb-4e8d-9946-bd6f8562892d</id>
+			<name>Recharge</name>
+			<page>0</page>
+			<source>4PR</source>
+			<category>Manipulation</category>
+			<damage>-</damage>
+			<descriptor>Elemental</descriptor>
+			<duration>P</duration>
+			<dv>F-1</dv>
+			<range>Touch</range>
+			<type>P</type>
+		</spell>
+
+		<spell>
+		  <id>05088798-a160-4080-90bb-fed9880435ba</id>
+		  <name>[Element] Cloud</name>
+		  <page>1</page>
+		  <source>4PR</source>
+		  <category>Manipulation</category>
+		  <damage>0</damage>
+		  <descriptor>Environmental, Area, Elemental</descriptor>
+		  <duration>P</duration>
+		  <dv>F+1</dv>
+		  <range>LOS (A)</range>
+		  <type>P</type>
+		  <bonus>
+			<selecttext />
+		  </bonus>
+		</spell>
+
+		<spell>
+			<id>29edde67-eea6-427c-95da-bf7b6f0245f1</id>
+			<name>Fog of war</name>
+			<page>0</page>
+			<source>4PR</source>
+			<category>Manipulation</category>
+			<damage>-</damage>
+			<descriptor>Environmental, Area</descriptor>
+			<duration>I</duration>
+			<dv>F+1</dv>
+			<range>LOS (A)</range>
+			<type>P</type>
+		</spell>
+
+
+		<spell>
+			<id>f0f79fc8-e294-436b-a640-6c5c0852f48e</id>
+			<name>Pit Trap</name>
+			<page>0</page>
+			<source>4PR</source>
+			<category>Manipulation</category>
+			<damage>-</damage>
+			<descriptor>Environmental, Area</descriptor>
+			<duration>I</duration>
+			<dv>F+2</dv>
+			<range>LOS (A)</range>
+			<type>P</type>
+		</spell>
+
+    <spell>
+      <id>3bbe5a38-ab1d-4ce3-9cfb-f01ee69db13b</id>
+      <name>Detect [Object] extended</name>
+      <page>287</page>
+      <source>SR5</source>
+      <category>Detection</category>
+      <damage>0</damage>
+      <descriptor>Active, Extended Area</descriptor>
+      <duration>S</duration>
+      <dv>F</dv>
+      <range>T</range>
+      <type>P</type>
+      <bonus>
+        <selecttext />
+      </bonus>
+    </spell>
+
 
 	</spells>
 </chummer>

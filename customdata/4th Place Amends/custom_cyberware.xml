@@ -1046,6 +1046,32 @@
 				</cyberware>
 			</subsystems>
 		</cyberware>
+
+		    <cyberware>
+      <id>16b45886-2916-48eb-aea5-ecb74da835bd</id>
+      <name>Universal Control Rig</name>
+      <category>Headware</category>
+      <ess>Rating * 1.1</ess>
+      <capacity>0</capacity>
+      <avail>(Rating * 8)R</avail>
+      <cost>FixedValues(60000,120000,240000)</cost>
+      <source>4PR</source>
+      <page>1</page>
+      <minrating>1</minrating>
+      <rating>3</rating>
+      <gears>
+        <usegear>
+          <name>Sim Module, Hot</name>
+          <category>Commlink Accessories</category>
+        </usegear>
+      </gears>
+      <subsystems>
+        <cyberware>
+          <name>Datajack</name>
+        </cyberware>
+      </subsystems>
+    </cyberware>
+
 		<cyberware>
 			<id>90a68769-f60f-4173-8a56-58ccd82e2dd2</id>
 			<name>Simsense Interface Overdrive</name>

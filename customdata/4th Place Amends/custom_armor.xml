@@ -707,6 +707,7 @@
         <name rating="6">Radiation Shielding</name>
         <name rating="4">Thermal Damping</name>
         <name rating="6">Solar Power Cells</name>
+        <name rating="6">Cooling</name>
         <name>Custom Fit</name>
         <name>Gear Access</name>
       </mods>
@@ -750,6 +751,19 @@
       <page>84</page>
     </mod>
 
+      <mod>
+      <id>68e749dc-f3fb-4679-ab24-d5355725231b</id>
+      <name>Stealth Weave</name>
+      <category>General</category>
+      <armor>0</armor>
+      <maxrating>6</maxrating>
+      <armorcapacity>FixedValues([1],[2],[3],[4],[5],[6])</armorcapacity>
+      <avail>Rating * 4</avail>
+      <cost>Rating * 5000</cost>
+      <source>4PR</source>
+      <page>1</page>
+    </mod>
+
 
     <mod>
       <id>5fc2cd8c-559d-475f-8cbb-bc82447dd036</id>
@@ -764,7 +778,7 @@
       <page>1</page>
       <notes>Availability is equal to the armor being upgraded. Cannot be used along with a helmet or ballistic mask.</notes>
     </mod>
-          <mod>
+      <mod>
       <id>9750dcd9-9491-43fc-afc7-08ad3e25f060</id>
       <name>Ballistic Hood (HEC)</name>
       <category>General</category>
@@ -787,6 +801,52 @@
       <page>1</page>
       <notes>Can be added manually for free to the HEC suit(separated because technical chummer issue)</notes>
     </mod>
+
+
+      <mod>
+      <id>7cb9f9b6-537d-4c8f-b139-82e140beeae0</id>
+      <name>Space adapted</name>
+      <category>General</category>
+      <armor>0</armor>
+      <maxrating>1</maxrating>
+      <armorcapacity>0</armorcapacity>
+      <avail>+4</avail>
+      <cost>30000</cost>
+            <required>
+              <oneof>
+                <parentdetails>
+          <name>Adaptive Garments HEC Suit</name>
+        </parentdetails>
+              </oneof>
+      </required>
+      <source>4PR</source>
+      <page>1</page>
+      <notes>Provides the benefits of a space suit when activated, removes agi and reaction penalty</notes>
+    </mod>
+
+
+      <mod>
+      <id>9750dcd9-9491-43fc-afc7-08ad3e25f060</id>
+      <name>Myrmidon GravMod</name>
+      <category>General</category>
+      <armor>0</armor>
+      <maxrating>1</maxrating>
+      <armorcapacity>[4]</armorcapacity>
+      <avail>+4</avail>
+      <cost>50000</cost>
+            <required>
+              <oneof>
+        <parentdetails>
+          <name>AresSpace Myrmidon Aerospace Suit</name>
+        </parentdetails>
+              </oneof>
+      </required>
+      <source>4PR</source>
+      <page>1</page>
+      <notes>Can be added manually for free to the HEC suit(separated because technical chummer issue)</notes>
+    </mod>
+
+
 
       <mod>
       <id>03719dda-bc41-4ddf-8267-7002628163f7</id>
