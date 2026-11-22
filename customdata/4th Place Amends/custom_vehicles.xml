@@ -1984,7 +1984,7 @@
             <slots>0</slots>
         </mod>
 
-                <mod>
+        <mod>
             <id>4a2be3e3-389e-4fcf-a84f-3ae217c6d9bf</id>
             <name>Search LIDAR</name>
             <page>1</page>
@@ -2044,7 +2044,11 @@
                     <visibility>None</visibility>
                 </weaponmountdetails>
             </forbidden>
-            <weaponcategories>TODO</weaponcategories>
+            <weaponcategories>Tasers,Holdouts,Light Pistols,Heavy Pistols,Assault Rifles,Sniper Rifles,Shotguns,Exotic Ranged Weapons,Flamethrowers,
+                Special Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Assault Cannons,
+                Grenade Launchers,Missile Launchers,Laser Weapons,Vehicle Lasers, Hardpoints/Launchers </weaponcategories>
+
+
         </weaponmount>
         <weaponmount>
             <id>ae881c18-35e9-421b-b89c-207bf476ca96</id>
@@ -2067,8 +2071,13 @@
                     <visibility>None</visibility>
                 </weaponmountdetails>
             </forbidden>
-            <weaponcategories>TODO</weaponcategories>
+                        <weaponcategories>Tasers,Holdouts,Light Pistols,Heavy Pistols,Assault Rifles,Sniper Rifles,Shotguns,Exotic Ranged Weapons,Flamethrowers,
+                Special Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Assault Cannons,
+                Grenade Launchers,Missile Launchers,Laser Weapons,Tank Cannons, Vehicle Lasers, Hardpoints/Launchers, Vehicle Railguns, Primary </weaponcategories>
         </weaponmount>
+
+
+
 
 
     </weaponmounts>

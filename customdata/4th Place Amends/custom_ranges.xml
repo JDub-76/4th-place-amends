@@ -35,4 +35,14 @@
       <long>9000</long>
       <extreme>12000</extreme>
     </range>
+
+    <range>
+      <name>Artillery</name>
+      <min>200</min>
+      <short>1500</short>
+      <medium>5000</medium>
+      <long>10000</long>
+      <extreme>20000/50000</extreme>
+    </range>
+
 </ranges>
