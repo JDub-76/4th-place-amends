@@ -472,6 +472,71 @@
                 helmet and armor with an armor rating of 9 or lower while inside.
             </notes>
         </vehicle>
+
+        <vehicle>
+            <id>22fc9aea-9154-44c3-b910-df93a7fe6548</id>
+            <name>Ares Shadow Strider</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>18</armor>
+            <avail>24F</avail>
+            <body>14</body>
+            <category>Corpsec/Police/Military</category>
+            <cost>421000</cost>
+            <handling>6</handling>
+            <pilot>3</pilot>
+            <seats>1</seats>
+            <sensor>4</sensor>
+            <speed>6</speed>
+
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>4</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Drone Leg</name>
+                <name>Drone Leg</name>
+                <name rating="3">Signature Masking</name>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Suncell</name>
+                <name>Multifuel Engine</name>
+                <name>MIL-STD (ground)</name>
+                <name>Milspec Frame</name>
+                <name>Assembly/Disassembly</name>
+                <name rating="4">Milspec Plates</name>
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+
+            <notes>The Drone Legs have Agility 3 and Strength 12, the agility may not be improved past 6 even if a
+                better pilot system is installed.
+            </notes>
+        </vehicle>
+
+
         <vehicle>
             <id>355071ef-2726-4bcf-aac3-ae6f7a132938</id>
             <name>Crotch Rocker</name>
@@ -744,13 +809,13 @@
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Standard</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Standard</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
             </weaponmounts>
         </vehicle>
@@ -788,25 +853,25 @@
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Standard</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Standard</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Heavy</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Heavy</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
             </weaponmounts>
         </vehicle>
@@ -843,13 +908,13 @@
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Standard</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Standard</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
             </weaponmounts>
         </vehicle>
@@ -896,25 +961,25 @@
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Standard</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Standard</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Heavy</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Flexible</flexibility>
                     <size>Heavy</size>
-                    <visibility>External</visibility>
+                    <visibility>Internal</visibility>
                 </weaponmount>
             </weaponmounts>
         </vehicle>
@@ -1409,7 +1474,7 @@
             </bonus>
         </mod>
         <mod>
-            <id>da55baac-2614-4e96-9da1-a1024f2bcb04</id>
+            <id>4d60f1b9-5a11-4b95-9e93-8a10ca3e975a</id>
             <name>Recertified (Attributes)</name>
             <page>1</page>
             <source>4PR</source>
@@ -1435,7 +1500,7 @@
             <cost>0</cost>
         </mod>
         <mod>
-            <id>da55baac-2614-4e96-9da1-a1024f2bcb04</id>
+            <id>0457f598-4517-4842-a030-ab01f552e6a4</id>
             <name>Recertified (Exterior)</name>
             <page>1</page>
             <source>4PR</source>
@@ -1461,7 +1526,6 @@
             </required>
 
         </mod>
-
         <mod>
             <id>ac011229-8c8c-463c-82eb-891299e9a30f</id>
             <name>Structural integrity</name>
@@ -1473,10 +1537,25 @@
             <slots>Rating * 2</slots>
             <cost>Rating * 6000</cost>
             <forbidden>
-                <vehicledetails>
-                    <body operation="greaterthanequals">30</body>
-                </vehicledetails>
+                <oneof>
+                    <vehicledetails>
+                        <body operation="greaterthanequals">30</body>
+                    </vehicledetails>
+
+                    <vehicledetails>
+                        <name>Ares Shadow Strider</name>
+                    </vehicledetails>
+                </oneof>
             </forbidden>
+            <bonus>
+                <body>+Rating</body>
+                <powertrainmodslots>-Rating</powertrainmodslots>
+                <bodymodslots>-Rating</bodymodslots>
+                <protectionmodslots>-Rating</protectionmodslots>
+                <weaponmodslots>-Rating</weaponmodslots>
+                <electromagneticmodslots>-Rating</electromagneticmodslots>
+                <cosmeticmodslots>-Rating</cosmeticmodslots>
+            </bonus>
         </mod>
 
         <mod>
@@ -1622,7 +1701,7 @@
         </mod>
 
         <mod>
-            <id>70dcc903-cd76-4f70-b22d-ea72d6940f60</id>
+            <id>b962b53d-87eb-4808-ae21-ff142c80749d</id>
             <name>Space Adaptation</name>
             <page>164</page>
             <source>R5</source>
@@ -1633,7 +1712,7 @@
         </mod>
 
         <mod>
-            <id>70dcc903-cd76-4f70-b22d-ea72d6940f60</id>
+            <id>1ed19d57-9b95-477c-a1c2-7538264e6d06</id>
             <name>Space Adaptation(Drone)</name>
             <page>164</page>
             <source>R5</source>
@@ -1805,7 +1884,7 @@
             <source>4PR</source>
             <avail>12F</avail>
             <category>Weapons</category>
-            <rating>6</rating>
+            <rating>10</rating>
             <cost>Rating*20000</cost>
             <slots>Rating*5</slots>
             <required>
@@ -1962,16 +2041,45 @@
         </mod>
 
         <mod>
-            <id>a79645ff-f29d-4c8f-b656-9cf2c7124629</id>
-            <name>Obsolete</name>
+            <id>431ca0d0-0976-4532-817a-f57be9b87f60</id>
+            <name>Military</name>
             <page>1</page>
             <source>4PR</source>
             <avail>0</avail>
             <category>Body</category>
             <cost>0</cost>
             <slots>0</slots>
+            <bonus>
+                <powertrainmodslots>-floor(body/2)</powertrainmodslots>
+                <bodymodslots>-floor(body/2)</bodymodslots>
+                <protectionmodslots>-floor(body/2)</protectionmodslots>
+                <weaponmodslots>-floor(body/2)</weaponmodslots>
+                <electromagneticmodslots>-floor(body/2)</electromagneticmodslots>
+                <cosmeticmodslots>-floor(body/2)</cosmeticmodslots>
+            </bonus>
             <hide/>
         </mod>
+
+        <mod>
+            <id>18ef8b64-57ec-4d64-b5b1-b28435c09d12</id>
+            <name>Obsolete Military</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>0</cost>
+            <slots>0</slots>
+            <bonus>
+                <powertrainmodslots>-floor(3*body/4)</powertrainmodslots>
+                <bodymodslots>-floor(3*body/4)</bodymodslots>
+                <protectionmodslots>-floor(3*body/4)</protectionmodslots>
+                <weaponmodslots>-floor(3*body/4)</weaponmodslots>
+                <electromagneticmodslots>-floor(3*body/4)</electromagneticmodslots>
+                <cosmeticmodslots>-floor(3*body/4)</cosmeticmodslots>
+            </bonus>
+            <hide/>
+        </mod>
+
 
         <mod>
             <id>2af7cac3-9f59-4984-9126-f60281f570a7</id>
@@ -2021,7 +2129,8 @@
                 </parentdetails>
             </required>
         </mod>
-        
+
+
     </mods>
     <weaponmounts>
         <weaponmount>
@@ -2044,22 +2153,19 @@
                     <visibility>None</visibility>
                 </weaponmountdetails>
             </forbidden>
-            <weaponcategories>Tasers,Holdouts,Light Pistols,Heavy Pistols,Assault Rifles,Sniper Rifles,Shotguns,Exotic Ranged Weapons,Flamethrowers,
-                Special Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Assault Cannons,
-                Grenade Launchers,Missile Launchers,Laser Weapons,Vehicle Lasers, Hardpoints/Launchers </weaponcategories>
-
-
+            <!-- @formatter:off -->
+            <weaponcategories>Tasers,Holdouts,Light Pistols,Heavy Pistols,Assault Rifles,Sniper Rifles,Shotguns,Exotic Ranged Weapons,Flamethrowers,Special Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Assault Cannons,Grenade Launchers,Missile Launchers,Laser Weapons,Light Vehicle Weapons,Vehicle Weapons</weaponcategories>
+            <!-- @formatter:on -->
         </weaponmount>
         <weaponmount>
             <id>ae881c18-35e9-421b-b89c-207bf476ca96</id>
             <name>Primary</name>
-            <hide/>
             <page>1</page>
             <source>4PR</source>
             <avail>20F</avail>
             <category>Size</category>
             <cost>0</cost>
-            <slots>0</slots>
+            <slots>1</slots>
             <forbidden>
                 <weaponmountdetails>
                     <control>Manual [SR5]</control>
@@ -2071,13 +2177,10 @@
                     <visibility>None</visibility>
                 </weaponmountdetails>
             </forbidden>
-                        <weaponcategories>Tasers,Holdouts,Light Pistols,Heavy Pistols,Assault Rifles,Sniper Rifles,Shotguns,Exotic Ranged Weapons,Flamethrowers,
-                Special Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Assault Cannons,
-                Grenade Launchers,Missile Launchers,Laser Weapons,Tank Cannons, Vehicle Lasers, Hardpoints/Launchers, Vehicle Railguns, Primary </weaponcategories>
+            <!-- @formatter:off -->
+            <weaponcategories>Tasers,Holdouts,Light Pistols,Heavy Pistols,Assault Rifles,Sniper Rifles,Shotguns,Exotic Ranged Weapons,Flamethrowers,Special Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Assault Cannons,Grenade Launchers,Missile Launchers,Laser Weapons,Light Vehicle Weapons,Vehicle Weapons,Primary Vehicle Weapons</weaponcategories>
+            <!-- @formatter:on -->
         </weaponmount>
-
-
-
 
 
     </weaponmounts>

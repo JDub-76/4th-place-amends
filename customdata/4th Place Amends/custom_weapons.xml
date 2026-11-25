@@ -6,6 +6,7 @@
     the Free Software Foundation, either version 3 of the License, or
     (at your option) any later version.
 
+
     Chummer5a is distributed in the hope that it will be useful,
     but WITHOUT ANY WARRANTY; without even the implied warranty of
     MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
@@ -24,6 +25,9 @@
         <category blackmarket="Weapons" type="cannon" gunneryspec="Ballistic">Tank Cannons</category>
         <category blackmarket="Weapons" type="cannon" gunneryspec="Ballistic">Autocannons</category>
         <category blackmarket="Weapons" type="cannon" gunneryspec="Ballistic">Vehicle Railguns</category>
+        <category blackmarket="Weapons">Light Vehicle Weapons</category>
+        <category blackmarket="Weapons">Vehicle Weapons</category>
+        <category blackmarket="Weapons">Primary Vehicle Weapons</category>
     </categories>
 
     <accessories>
@@ -35,11 +39,10 @@
             <cost>-Weapon Cost * 0.5</cost>
             <source>4PR</source>
             <page>1</page>
-            <rating>4</rating>
             <accuracy>-1</accuracy>
             <ammobonus>-25</ammobonus>
             <damage>-1</damage>
-            <ap>+1</ap>
+            <ap>-1</ap>
             <notes></notes>
         </accessory>
         <accessory>
@@ -50,11 +53,10 @@
             <cost>-Weapon Cost * 0.5</cost>
             <source>4PR</source>
             <page>1</page>
-            <rating>4</rating>
             <accuracy>-1</accuracy>
             <ammobonus>-25</ammobonus>
             <damage>-2</damage>
-            <ap>+2</ap>
+            <ap>-2</ap>
             <notes></notes>
         </accessory>
 
@@ -3674,7 +3676,7 @@
         <weapon>
             <id>7f9a0100-fa7e-4d95-949d-97e164b8ae81</id>
             <name>Small Hardpoint</name>
-            <category>Hardpoints/Launchers</category>
+            <category>Light Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>-</accuracy>
@@ -3690,13 +3692,13 @@
             <page>1</page>
             <range>Missile Launchers</range>
             <spec>Rocket</spec>
-            <sizecategor>Assault Cannons</sizecategor>
+            <weapontype>Hardpoints/Launchers</weapontype>
         </weapon>
 
         <weapon>
-            <id>289bc575-9eb6-43ce-8edc-dc3dadaa0d12</id>
+            <id>8ddf42a6-5da8-4541-ab24-4996b376ec2d</id>
             <name>Medium Hardpoint</name>
-            <category>Hardpoints/Launchers</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>-</accuracy>
@@ -3712,12 +3714,13 @@
             <page>1</page>
             <range>Missile Launchers</range>
             <spec>Rocket</spec>
+            <weapontype>Hardpoints/Launchers</weapontype>
         </weapon>
 
         <weapon>
             <id>c6203bd1-ef1c-4ebc-ab01-b2c4bbddc4a4</id>
             <name>TOW Launcher</name>
-            <category>Hardpoints/Launchers</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>-</accuracy>
@@ -3733,11 +3736,12 @@
             <page>1</page>
             <range>Missile Launchers</range>
             <spec>Rocket</spec>
+            <weapontype>Hardpoints/Launchers</weapontype>
         </weapon>
         <weapon>
-            <id>7f5547d2-036a-4aa5-bbe2-4a9ed8b0b066</id>
+            <id>da9224b9-9f99-4bce-8007-0304ea41924a</id>
             <name>Large Hardpoint</name>
-            <category>Hardpoints/Launchers</category>
+           <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>-</accuracy>
@@ -3753,12 +3757,12 @@
             <page>1</page>
             <range>Missile Launchers</range>
             <spec>Rocket</spec>
-            <sizecategor>Primary</sizecategor>
+            <weapontype>Hardpoints/Launchers</weapontype>
         </weapon>
         <weapon>
-            <id>289bc575-9eb6-43ce-8edc-dc3dadaa0d12</id>
+            <id>df546f99-4c63-488a-996d-6af6f8358b38</id>
             <name>Vehicular Missile Launcher(Medium)</name>
-            <category>Hardpoints/Launchers</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>-</accuracy>
@@ -3774,11 +3778,12 @@
             <page>1</page>
             <range>Missile Launchers</range>
             <spec>Rocket</spec>
+            <weapontype>Hardpoints/Launchers</weapontype>
         </weapon>
         <weapon>
-            <id>7f5547d2-036a-4aa5-bbe2-4a9ed8b0b066</id>
+            <id>bd53549d-8c5e-4f1b-9bc2-83a1a06c5452</id>
             <name>Vehicular Missile Launcher(Large)</name>
-            <category>Hardpoints/Launchers</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>-</accuracy>
@@ -3794,7 +3799,7 @@
             <page>1</page>
             <range>Missile Launchers</range>
             <spec>Rocket</spec>
-            <sizecategor>Primary</sizecategor>
+            <weapontype>Hardpoints/Launchers</weapontype>
         </weapon>
 
         <weapon>
@@ -3835,7 +3840,7 @@
         <weapon>
             <id>b0733e45-10cd-4cb2-a378-a15d6b30b8c6</id>
             <name>20mm Autocannon</name>
-            <category>Autocannons</category>
+            <category>Light Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>6</accuracy>
@@ -3864,12 +3869,12 @@
                 <mount>Top</mount>
             </accessorymounts>
             <range>Assault Cannons</range>
-            <sizecategor>Assault Cannons</sizecategor>
+            <weapontype>Autocannons</weapontype>
         </weapon>
         <weapon>
             <id>3753ae39-f1fc-467a-bce2-8f4f22758271</id>
             <name>25mm Autocannon</name>
-            <category>Autocannons</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>6</accuracy>
@@ -3898,11 +3903,12 @@
                 <mount>Top</mount>
             </accessorymounts>
             <range>Assault Cannons</range>
+            <weapontype>Autocannons</weapontype>
         </weapon>
         <weapon>
             <id>3531e2b9-cc72-4cb4-b6fe-ef7517bba3a9</id>
             <name>30mm Autocannon</name>
-            <category>Autocannons</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>5</accuracy>
@@ -3931,11 +3937,12 @@
                 <mount>Top</mount>
             </accessorymounts>
             <range>Assault Cannons</range>
+            <weapontype>Autocannons</weapontype>
         </weapon>
         <weapon>
             <id>d318c106-9221-451c-a962-7bb89d4ef291</id>
             <name>40mm Autocannon</name>
-            <category>Autocannons</category>
+           <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>5</accuracy>
@@ -3964,12 +3971,13 @@
                 <mount>Top</mount>
             </accessorymounts>
             <range>Assault Cannons</range>
+            <weapontype>Autocannons</weapontype>
         </weapon>
 
         <weapon>
             <id>51baf6f6-3923-45c1-b846-9513af5eda3a</id>
             <name>20mm Rotary Cannon</name>
-            <category>Autocannons</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>6</accuracy>
@@ -3997,12 +4005,12 @@
                 <mount>Top</mount>
             </accessorymounts>
             <range>Assault Cannons</range>
+            <weapontype>Autocannons</weapontype>
         </weapon>
-
         <weapon>
             <id>ca8d1cd0-d3ea-4347-93cb-f283c87ad013</id>
             <name>30mm Rotary Cannon</name>
-            <category>Autocannons</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>6</accuracy>
@@ -4030,13 +4038,13 @@
                 <mount>Top</mount>
             </accessorymounts>
             <range>Assault Cannons</range>
-            <sizecategor>Primary</sizecategor>
+            <weapontype>Autocannons</weapontype>
         </weapon>
 
         <weapon>
             <id>04d4c7b8-2aa6-4f66-a377-b13677147f61</id>
             <name>40mm Rotary Cannon</name>
-            <category>Autocannons</category>
+             <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>6</accuracy>
@@ -4064,14 +4072,14 @@
                 <mount>Top</mount>
             </accessorymounts>
             <range>Assault Cannons</range>
-            <sizecategor>Primary</sizecategor>
+            <weapontype>Autocannons</weapontype>
         </weapon>
 
 
         <weapon>
             <id>14e370aa-50a2-4cc4-a49f-3439d358cb96</id>
             <name>Light Cannon</name>
-            <category>Tank Cannons</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>5</accuracy>
@@ -4098,13 +4106,14 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
-            <sizecategor>Autocannons</sizecategor>
+            <weapontype>Tank Cannons</weapontype>
+            <range>Tank Cannons</range>
         </weapon>
 
         <weapon>
             <id>ebec1a84-f6b5-43c3-b1d6-fa5c9d6152bc</id>
             <name>Tank Cannon</name>
-            <category>Tank Cannons</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>6</accuracy>
@@ -4131,13 +4140,14 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
-            <sizecategor>Autocannons</sizecategor>
+            <weapontype>Tank Cannons</weapontype>
+            <range>Tank Cannons</range>
         </weapon>
 
         <weapon>
             <id>b0ec42dd-8e03-45c4-ba3b-c1f30efeba19</id>
             <name>Tank Autocannon</name>
-            <category>Tank Cannons</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>6</accuracy>
@@ -4167,13 +4177,14 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
-            <sizecategor>Autocannons</sizecategor>
+            <weapontype>Tank Cannons</weapontype>
+            <range>Tank Cannons</range>
         </weapon>
 
         <weapon>
             <id>a35d3471-7b1e-4e72-b4ed-a0e970597e0e</id>
             <name>Heavy Tank Cannon</name>
-            <category>Tank Cannons</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>7</accuracy>
@@ -4200,20 +4211,21 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
-            <sizecategor>Autocannons</sizecategor>
+            <weapontype>Tank Cannons</weapontype>
+            <range>Tank Cannons</range>
         </weapon>
 
 
         <weapon>
-            <id>9a5890f4-e18e-4fc8-8b68-09d5aa884120</id>
+            <id>21b71eb3-dad2-4abd-abfb-c3c2a9bd2c6e</id>
             <name>Aztechnology Esotolica Railgun</name>
-            <category>Vehicle Railguns</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>7</accuracy>
             <reach>0</reach>
             <damage>18P</damage>
-            <ap>-half</ap>
+            <ap>-16</ap>
             <mode>SA/BF</mode>
             <rc>-</rc>
             <ammo>20(c)</ammo>
@@ -4234,19 +4246,22 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
-            <sizecategor>Autocannons</sizecategor>
+            <weapontype>Vehicle Railguns</weapontype>
+            <range>Vehicle Railguns</range>
+            <weapontype>Vehicle Railguns</weapontype>
+            <range>Vehicle Railguns</range>
         </weapon>
 
         <weapon>
             <id>fa28ec63-fe5a-4ca2-bcab-b13f7a26f5e9</id>
             <name>Aztechnology Relampago Railgun</name>
-            <category>Vehicle Railguns</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>8</accuracy>
             <reach>0</reach>
             <damage>24P</damage>
-            <ap>-half</ap>
+            <ap>-18</ap>
             <mode>SS</mode>
             <rc>-</rc>
             <ammo>50(d)</ammo>
@@ -4267,18 +4282,20 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
+            <weapontype>Vehicle Railguns</weapontype>
+            <range>Vehicle Railguns</range>
         </weapon>
 
         <weapon>
             <id>57c4c484-1244-493d-aadf-dc83c3263283</id>
             <name>Aztechnology Mixcoatl Railgun</name>
-            <category>Vehicle Railguns</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>7</accuracy>
             <reach>0</reach>
             <damage>36P</damage>
-            <ap>-half</ap>
+            <ap>-20</ap>
             <mode>SS</mode>
             <rc>-</rc>
             <ammo>20(c)</ammo>
@@ -4299,18 +4316,21 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
+
+            <weapontype>Vehicle Railguns</weapontype>
+            <range>Vehicle Railguns</range>
         </weapon>
 
         <weapon>
-            <id>9a5890f4-e18e-4fc8-8b68-09d5aa884120</id>
+            <id>c26d9f81-81c8-44a5-b569-0d51b8a37247</id>
             <name>Ares Heavy Railgun</name>
-            <category>Vehicle Railguns</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>7</accuracy>
             <reach>0</reach>
             <damage>20P</damage>
-            <ap>-half</ap>
+            <ap>-16</ap>
             <mode>SA/BF</mode>
             <rc>1</rc>
             <ammo>100(belt)</ammo>
@@ -4331,9 +4351,10 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
+
+            <weapontype>Vehicle Railguns</weapontype>
+            <range>Vehicle Railguns</range>
         </weapon>
-
-
         <weapon>
             <id>f0c8dae5-11a3-4203-9584-545e5b8fee59</id>
             <name>Howitzer</name>
@@ -4360,9 +4381,9 @@
 
 
         <weapon>
-            <id>70a451e6-bf82-436a-b6e4-45b9f2c2a456</id>
+            <id>c5aceafa-cc30-49e2-bfe1-bc7180cd963e</id>
             <name>Ares Fire Blossom AA Laser</name>
-            <category>Vehicle Lasers</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>9</accuracy>
@@ -4386,13 +4407,16 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
-            <sizecategor>Primary</sizecategor>
+
+            <weapontype>Laser Weapons</weapontype>
+            <range>AA Laser</range>
+
         </weapon>
 
         <weapon>
-            <id>0ab4552d-ccc0-4ecf-9880-91046bf3d567</id>
+            <id>0011f059-73a9-4204-a712-6cfea5c99b36</id>
             <name>Ares Medusa Vehicle PD Laser</name>
-            <category>Vehicle Lasers</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>8</accuracy>
@@ -4416,12 +4440,15 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
+
+            <weapontype>Laser Weapons</weapontype>
+            <range>PD Laser</range>
         </weapon>
 
         <weapon>
             <id>87160acd-42db-4be6-b5b1-618cfd665d2b</id>
             <name>Ares Fire Serpent AV Laser</name>
-            <category>Vehicle Lasers</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>9</accuracy>
@@ -4445,18 +4472,21 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
+            <weapontype>Laser Weapons</weapontype>
+            <range>Vehicle Railguns</range>
+
         </weapon>
 
         <weapon>
-            <id>70a451e6-bf82-436a-b6e4-45b9f2c2a456</id>
+            <id>a5d3897b-f7ae-4d87-864f-079bfaeded62</id>
             <name>Ares Firestorm Antitank Laser</name>
-            <category>Vehicle Lasers</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>10</accuracy>
             <reach>0</reach>
-            <damage>24P/32P</damage>
-            <ap>-18/-24</ap>
+            <damage>24P</damage>
+            <ap>-18</ap>
             <mode>SS/SA</mode>
             <rc>-</rc>
             <ammo>-</ammo>
@@ -4474,10 +4504,10 @@
                 <mount>Barrel</mount>
                 <mount>Top</mount>
             </accessorymounts>
-            <sizecategor>Primary</sizecategor>
+            <sizecategory>Primary</sizecategory>
+            <weapontype>Laser Weapons</weapontype>
+            <range>Vehicle Railguns</range>
         </weapon>
-
-
     </weapons>
 </chummer>
 

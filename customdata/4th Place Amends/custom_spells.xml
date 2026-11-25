@@ -1022,20 +1022,7 @@
 			<type>P</type>
 		</spell>
 
-
-		<spell>
-			<id>b070ef7d-13bb-4e8d-9946-bd6f8562892d</id>
-			<name>Recharge</name>
-			<page>0</page>
-			<source>4PR</source>
-			<category>Manipulation</category>
-			<damage>-</damage>
-			<descriptor>Elemental</descriptor>
-			<duration>P</duration>
-			<dv>F-1</dv>
-			<range>Touch</range>
-			<type>P</type>
-		</spell>
+		
 
 		<spell>
 		  <id>05088798-a160-4080-90bb-fed9880435ba</id>

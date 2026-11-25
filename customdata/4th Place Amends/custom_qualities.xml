@@ -1734,7 +1734,7 @@
             <page>38</page>
         </quality>
                 <quality> <!-- Items of Power IV -->
-            <id>30e41325-c291-4384-ae8c-98e18ef0a1e8</id>
+            <id>93c902c2-58b0-48f3-8efd-d486454ec8f9</id>
             <name>Items of Power IV</name>
             <karma>10</karma>
             <category>Positive</category>
@@ -1757,7 +1757,7 @@
             <page>38</page>
         </quality>
          <quality> <!-- Items of Power V -->
-            <id>30e41325-c291-4384-ae8c-98e18ef0a1e8</id>
+            <id>ab41d817-b91e-4cf5-8ffa-34400d6559e0</id>
             <name>Items of Power V</name>
             <karma>10</karma>
             <category>Positive</category>
@@ -1780,7 +1780,7 @@
             <page>38</page>
         </quality>
                  <quality> <!-- Items of Power VI -->
-            <id>30e41325-c291-4384-ae8c-98e18ef0a1e8</id>
+            <id>717e332b-57ac-4ff6-9885-8f06e90f5417</id>
             <name>Items of Power VI</name>
             <karma>10</karma>
             <category>Positive</category>
@@ -3393,7 +3393,7 @@
         </quality>
 
         <quality>
-            <id>0ea19ed8-53cd-401b-b8de-4704d7d21269</id>
+            <id>a00f663f-4f7a-4f1e-92fd-6ae59039067c</id>
             <name>Mage Breacher</name>
             <karma>5</karma>
             <category>Positive</category>
@@ -3427,7 +3427,7 @@
         </quality>
 
         <quality>
-            <id>0ea19ed8-53cd-401b-b8de-4704d7d21269</id>
+            <id>2dd54dbf-24de-4277-a0a1-ae8517948a31</id>
             <name>Flexible Alchemy</name>
             <karma>5</karma>
             <category>Positive</category>

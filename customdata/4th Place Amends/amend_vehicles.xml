@@ -261,6 +261,9 @@
             <mods>
                 <name>Valkyrie Module</name>
             </mods>
+        </vehicle>
+        <vehicle>
+
             <!--Muncipal Ambulance (S-K LT-21)-->
             <id>88724f5f-d51b-4d67-a18f-71c5262696e7</id>
             <mods>
@@ -348,4 +351,19 @@
             </weaponmounts>
         </vehicle>
     </vehicles>
+    <weaponmounts>
+        <!--Heavy drone and heavy vehicle mounts get light vehicle weapons added  @formatter:off -->
+        <weaponmount>
+            <id>52973ba7-3dbb-49fe-9a4c-8105eb6ab4bc</id>
+            <weaponcategories>Blades,Clubs,Improvised Weapons,Exotic Melee Weapons,Cyberweapon,Bio-Weapon,Unarmed,Tasers,Holdouts,Light Pistols,Heavy Pistols,Machine Pistols,Submachine Guns,Assault Rifles,Shotguns,Machine Guns,Assault Cannons,Grenade Launchers,Missile Launchers,Laser Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Sporting Rifles,Sniper Rifles,Light Vehicle Weapons</weaponcategories>
+        </weaponmount>
+        <weaponmount>
+        <id>73f6f721-9732-4773-8ce6-0e3f5222a49f</id>
+              <weaponcategories>Tasers,Holdouts,Light Pistols,Heavy Pistols,Assault Rifles,Sniper Rifles,Shotguns,Exotic Ranged Weapons,Flamethrowers,Special Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Assault Cannons,Grenade Launchers,Missile Launchers,Laser Weapons,Light Vehicle Weapons</weaponcategories>
+        </weaponmount>
+    <!-- @formatter:on -->
+
+
+    </weaponmounts>
+
 </chummer>
