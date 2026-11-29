@@ -29,7 +29,6 @@
         <category blackmarket="Weapons">Vehicle Weapons</category>
         <category blackmarket="Weapons">Primary Vehicle Weapons</category>
     </categories>
-
     <accessories>
         <accessory>
             <id>ac134e9e-caf3-4f7a-aabc-18383ecf7f16</id>
@@ -42,7 +41,7 @@
             <accuracy>-1</accuracy>
             <ammobonus>-25</ammobonus>
             <damage>-1</damage>
-            <ap>-1</ap>
+            <ap>+1</ap>
             <notes></notes>
         </accessory>
         <accessory>
@@ -56,7 +55,7 @@
             <accuracy>-1</accuracy>
             <ammobonus>-25</ammobonus>
             <damage>-2</damage>
-            <ap>-2</ap>
+            <ap>+2</ap>
             <notes></notes>
         </accessory>
 
@@ -3673,6 +3672,44 @@
             <spec>Machine Guns</spec>
         </weapon>
 
+
+        <weapon>
+            <id>e30467a4-fdec-4222-b817-0ad483a11ec2</id>
+            <name>M2HB</name>
+            <category>Heavy Machine Guns</category>
+            <type>Ranged</type>
+            <conceal>10</conceal>
+            <accuracy>5</accuracy>
+            <reach>0</reach>
+            <damage>12P</damage>
+            <ap>-4</ap>
+            <mode>SA/FA</mode>
+            <rc>-2</rc>
+            <ammo>100(belt)</ammo>
+            <avail>12F</avail>
+            <cost>9500</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <accessories>
+                <accessory>
+                    <name>Vintage</name>
+                </accessory>
+                <accessory>
+                    <name>Heavy Barrel</name>
+                </accessory>
+            </accessories>
+            <accessorymounts>
+                <mount>Stock</mount>
+                <mount>Side</mount>
+                <mount>Barrel</mount>
+                <mount>Top</mount>
+                <mount>Under</mount>
+            </accessorymounts>
+            <range>Medium/Heavy Machinegun</range>
+            <spec>Machine Guns</spec>
+        </weapon>
+
+
         <weapon>
             <id>7f9a0100-fa7e-4d95-949d-97e164b8ae81</id>
             <name>Small Hardpoint</name>
@@ -3741,7 +3778,7 @@
         <weapon>
             <id>da9224b9-9f99-4bce-8007-0304ea41924a</id>
             <name>Large Hardpoint</name>
-           <category>Primary Vehicle Weapons</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>-</accuracy>
@@ -3905,6 +3942,48 @@
             <range>Assault Cannons</range>
             <weapontype>Autocannons</weapontype>
         </weapon>
+
+        <weapon>
+            <id>1713973e-efcb-447f-8798-8f4327418e24</id>
+            <name>25mm Autocannon(P)</name>
+            <hide/>
+            <category>Vehicle Weapons</category>
+            <type>Ranged</type>
+            <conceal>-</conceal>
+            <accuracy>6</accuracy>
+            <reach>0</reach>
+            <damage>16P</damage>
+            <ap>-5</ap>
+            <mode>Sa/BF/FA</mode>
+            <rc>1</rc>
+            <ammo>300(belt)</ammo>
+            <avail>20F</avail>
+            <cost>50000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <accessories>
+                <accessory>
+                    <name>Smartgun System, Internal</name>
+                </accessory>
+                <accessory>
+                    <name>Gyro Mount</name>
+                </accessory>
+
+                <accessory>
+                    <name>Primitive II</name>
+                </accessory>
+            </accessories>
+            <accessorymounts>
+                <mount>Stock</mount>
+                <mount>Side</mount>
+                <mount>Barrel</mount>
+                <mount>Top</mount>
+            </accessorymounts>
+            <range>Assault Cannons</range>
+            <weapontype>Autocannons</weapontype>
+        </weapon>
+
+
         <weapon>
             <id>3531e2b9-cc72-4cb4-b6fe-ef7517bba3a9</id>
             <name>30mm Autocannon</name>
@@ -3939,10 +4018,51 @@
             <range>Assault Cannons</range>
             <weapontype>Autocannons</weapontype>
         </weapon>
+
+        <weapon>
+            <id>a8841b39-924c-4f34-a574-ad63bee73ec0</id>
+            <name>30mm Autocannon(P)</name>
+            <hide/>
+            <category>Vehicle Weapons</category>
+            <type>Ranged</type>
+            <conceal>-</conceal>
+            <accuracy>5</accuracy>
+            <reach>0</reach>
+            <damage>17P</damage>
+            <ap>-5</ap>
+            <mode>Sa/BF/FA</mode>
+            <rc>2</rc>
+            <ammo>300(belt)</ammo>
+            <avail>16F</avail>
+            <cost>55000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <accessories>
+                <accessory>
+                    <name>Smartgun System, Internal</name>
+                </accessory>
+                <accessory>
+                    <name>Gyro Mount</name>
+                </accessory>
+                <accessory>
+                    <name>Primitive II</name>
+                </accessory>
+
+            </accessories>
+            <accessorymounts>
+                <mount>Stock</mount>
+                <mount>Side</mount>
+                <mount>Barrel</mount>
+                <mount>Top</mount>
+            </accessorymounts>
+            <range>Assault Cannons</range>
+            <weapontype>Autocannons</weapontype>
+        </weapon>
+
         <weapon>
             <id>d318c106-9221-451c-a962-7bb89d4ef291</id>
             <name>40mm Autocannon</name>
-           <category>Vehicle Weapons</category>
+            <category>Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>5</accuracy>
@@ -4044,7 +4164,7 @@
         <weapon>
             <id>04d4c7b8-2aa6-4f66-a377-b13677147f61</id>
             <name>40mm Rotary Cannon</name>
-             <category>Primary Vehicle Weapons</category>
+            <category>Primary Vehicle Weapons</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>6</accuracy>
@@ -4111,6 +4231,45 @@
         </weapon>
 
         <weapon>
+            <id>f55c1b5a-4ed9-42ff-bd16-d7a1220415e7</id>
+            <name>Light Cannon(P)</name>
+            <hide/>
+            <category>Vehicle Weapons</category>
+            <type>Ranged</type>
+            <conceal>-</conceal>
+            <accuracy>5</accuracy>
+            <reach>0</reach>
+            <damage>22P</damage>
+            <ap>-8</ap>
+            <mode>SS</mode>
+            <rc>-</rc>
+            <ammo>1(b)</ammo>
+            <avail>18F</avail>
+            <cost>33000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <accessories>
+                <accessory>
+                    <name>Smartgun System, Internal</name>
+                </accessory>
+                <accessory>
+                    <name>Gyro Mount</name>
+                </accessory>
+                <accessory>
+                    <name>Primitive II</name>
+                </accessory>
+            </accessories>
+            <accessorymounts>
+                <mount>Stock</mount>
+                <mount>Barrel</mount>
+                <mount>Top</mount>
+            </accessorymounts>
+            <weapontype>Tank Cannons</weapontype>
+            <range>Tank Cannons</range>
+        </weapon>
+
+
+        <weapon>
             <id>ebec1a84-f6b5-43c3-b1d6-fa5c9d6152bc</id>
             <name>Tank Cannon</name>
             <category>Primary Vehicle Weapons</category>
@@ -4134,6 +4293,45 @@
                 <accessory>
                     <name>Gyro Mount</name>
                 </accessory>
+            </accessories>
+            <accessorymounts>
+                <mount>Stock</mount>
+                <mount>Barrel</mount>
+                <mount>Top</mount>
+            </accessorymounts>
+            <weapontype>Tank Cannons</weapontype>
+            <range>Tank Cannons</range>
+        </weapon>
+
+        <weapon>
+            <id>ebec1a84-f6b5-43c3-b1d6-fa5c9d6152bc</id>
+            <name>Tank Cannon(P)</name>
+            <hide/>
+            <category>Primary Vehicle Weapons</category>
+            <type>Ranged</type>
+            <conceal>-</conceal>
+            <accuracy>6</accuracy>
+            <reach>0</reach>
+            <damage>25P</damage>
+            <ap>-10</ap>
+            <mode>SS</mode>
+            <rc>-</rc>
+            <ammo>1(b)</ammo>
+            <avail>22F</avail>
+            <cost>45000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <accessories>
+                <accessory>
+                    <name>Smartgun System, Internal</name>
+                </accessory>
+                <accessory>
+                    <name>Gyro Mount</name>
+                </accessory>
+                <accessory>
+                    <name>Primitive II</name>
+                </accessory>
+
             </accessories>
             <accessorymounts>
                 <mount>Stock</mount>
@@ -4171,6 +4369,49 @@
                 <accessory>
                     <name>Ammo Skip</name>
                 </accessory>
+            </accessories>
+            <accessorymounts>
+                <mount>Stock</mount>
+                <mount>Barrel</mount>
+                <mount>Top</mount>
+            </accessorymounts>
+            <weapontype>Tank Cannons</weapontype>
+            <range>Tank Cannons</range>
+        </weapon>
+
+
+        <weapon>
+            <id>f7d49eab-64f6-4238-b4c5-4f458ca40a2c</id>
+            <name>Tank Autocannon(P)</name>
+            <category>Primary Vehicle Weapons</category>
+            <type>Ranged</type>
+            <conceal>-</conceal>
+            <accuracy>6</accuracy>
+            <reach>0</reach>
+            <damage>22P</damage>
+            <ap>-10</ap>
+            <mode>SA</mode>
+            <rc>-</rc>
+            <ammo>20(d)</ammo>
+            <avail>26F</avail>
+            <cost>65000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <accessories>
+                <accessory>
+                    <name>Smartgun System, Internal</name>
+                </accessory>
+                <accessory>
+                    <name>Gyro Mount</name>
+                </accessory>
+                <accessory>
+                    <name>Ammo Skip</name>
+                </accessory>
+
+                <accessory>
+                    <name>Primitive II</name>
+                </accessory>
+
             </accessories>
             <accessorymounts>
                 <mount>Stock</mount>

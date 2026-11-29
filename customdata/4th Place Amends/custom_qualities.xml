@@ -1675,7 +1675,7 @@
             <bonus/>
             <required>
                 <oneof>
-                   <magenabled/>
+                    <magenabled/>
                 </oneof>
                 <allof>
                     <skill>
@@ -1719,7 +1719,7 @@
             <doublecareer>False</doublecareer>
             <bonus/>
             <required>
-               <oneof>
+                <oneof>
                     <magenabled/>
                 </oneof>
                 <allof>
@@ -1733,7 +1733,7 @@
             <source>FA</source>
             <page>38</page>
         </quality>
-                <quality> <!-- Items of Power IV -->
+        <quality> <!-- Items of Power IV -->
             <id>93c902c2-58b0-48f3-8efd-d486454ec8f9</id>
             <name>Items of Power IV</name>
             <karma>10</karma>
@@ -1742,7 +1742,7 @@
             <doublecareer>False</doublecareer>
             <bonus/>
             <required>
-               <oneof>
+                <oneof>
                     <magenabled/>
                 </oneof>
                 <allof>
@@ -1756,7 +1756,7 @@
             <source>FA</source>
             <page>38</page>
         </quality>
-         <quality> <!-- Items of Power V -->
+        <quality> <!-- Items of Power V -->
             <id>ab41d817-b91e-4cf5-8ffa-34400d6559e0</id>
             <name>Items of Power V</name>
             <karma>10</karma>
@@ -1765,7 +1765,7 @@
             <doublecareer>False</doublecareer>
             <bonus/>
             <required>
-               <oneof>
+                <oneof>
                     <magenabled/>
                 </oneof>
                 <allof>
@@ -1779,7 +1779,7 @@
             <source>FA</source>
             <page>38</page>
         </quality>
-                 <quality> <!-- Items of Power VI -->
+        <quality> <!-- Items of Power VI -->
             <id>717e332b-57ac-4ff6-9885-8f06e90f5417</id>
             <name>Items of Power VI</name>
             <karma>10</karma>
@@ -1788,7 +1788,7 @@
             <doublecareer>False</doublecareer>
             <bonus/>
             <required>
-               <oneof>
+                <oneof>
                     <magenabled/>
                 </oneof>
                 <allof>
@@ -3473,6 +3473,35 @@
             <page>1</page>
             <notes></notes>
         </quality>
+        <quality>
+            <id>1722980a-4b51-4c34-a1f7-c5934e9672bc</id>
+            <name>Extended Black Market Pipeline</name>
+            <karma>12</karma>
+            <category>Positive</category>
+            <bonus>
+                <blackmarketdiscount/>
+                <selectcontact/>
+            </bonus>
+            <requires>
+                <quality>Black Market Pipeline</quality>
+            </requires>
+            <source>RF</source>
+            <page>145</page>
+        </quality>
+
+        <quality>
+            <id>7c1d8678-12a8-402b-97eb-97c39bac90b2</id>
+            <name>Blood Magic Resistance</name>
+            <karma>3</karma>
+            <category>Positive</category>
+            <bonus>
+                <blackmarketdiscount/>
+                <selectcontact/>
+            </bonus>
+            <source>4PR</source>
+            <page>1</page>
+        </quality>
+
 
     </qualities>
 </chummer>
