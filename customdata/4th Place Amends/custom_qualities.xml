@@ -3320,6 +3320,11 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+            <required>
+                <allof>
+                    <magenabled/>
+                </allof>
+            </required>
             <notes></notes>
         </quality>
         <quality>
@@ -3331,7 +3336,20 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+
+            <required>
+                <allof>
+                    <magenabled/>
+
+                    <skill>
+                        <name>Armorer</name>
+                        <val>4</val>
+                    </skill>
+                </allof>
+            </required>
             <notes></notes>
+
+
         </quality>
         <quality>
             <id>29afd51b-7e63-4f6f-a87f-e95e08c2f47c</id>
@@ -3342,6 +3360,16 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+            <required>
+                <allof>
+                    <magenabled/>
+                    <skill>
+                        <name>Industrial Mechanic</name>
+                        <val>4</val>
+                    </skill>
+                </allof>
+            </required>
+
             <notes></notes>
         </quality>
 
@@ -3354,6 +3382,16 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+            <required>
+                <allof>
+                    <magenabled/>
+                    <skill>
+                        <name>Armorer</name>
+                        <val>3</val>
+                    </skill>
+                </allof>
+            </required>
+
             <notes></notes>
         </quality>
         <quality>
@@ -3365,6 +3403,11 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+            <required>
+                <allof>
+                    <magenabled/>
+                </allof>
+            </required>
             <notes></notes>
         </quality>
 
@@ -3377,6 +3420,16 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+
+            <required>
+                <allof>
+                    <magenabled/>
+                    <skill>
+                        <name>Industrial Mechanic</name>
+                        <val>4</val>
+                    </skill>
+                </allof>
+            </required>
             <notes></notes>
         </quality>
 
@@ -3389,6 +3442,17 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+            <required>
+                <allof>
+                    <magenabled/>
+                    <skill>
+                        <name>Alchemy</name>
+                        <val>6</val>
+                    </skill>
+                </allof>
+            </required>
+
+
             <notes></notes>
         </quality>
 
@@ -3402,6 +3466,23 @@
             <source>4PR</source>
             <page>1</page>
             <notes></notes>
+            <required>
+                <allof>
+                    <magenabled/>
+                    <skill>
+                        <name>Armorer</name>
+                        <val>3</val>
+                    </skill>
+                    <skill>
+                        <name>Small Unit Tactics</name>
+                        <val>5</val>
+                        <type>Knowledge</type>
+                    </skill>
+
+                </allof>
+            </required>
+
+
         </quality>
         <quality>
             <id>99279a20-0a39-4028-8a16-e62a082f76ad</id>
@@ -3413,6 +3494,23 @@
             <source>4PR</source>
             <page>1</page>
             <notes></notes>
+            <required>
+                <allof>
+                    <magenabled/>
+                    <skill>
+                        <name>Medicine</name>
+                        <val>6</val>
+                    </skill>
+                    <skill>
+                        <name>Anatomy</name>
+                        <val>6</val>
+                        <type>Knowledge</type>
+                    </skill>
+
+                </allof>
+            </required>
+
+
         </quality>
         <quality>
             <id>964c6ee4-4213-455a-9d4c-0479e4ff4ac4</id>
@@ -3423,6 +3521,19 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+            <required>
+                <allof>
+                    <magenabled/>
+                    <skill>
+                        <name>Artificing</name>
+                        <val>7</val>
+                    </skill>
+                    <skill>
+                        <name>Arcana</name>
+                        <val>6</val>
+                    </skill>
+                </allof>
+            </required>
             <notes></notes>
         </quality>
 
@@ -3435,6 +3546,12 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+                 <required>
+                <allof>
+                    <magenabled/>
+                </allof>
+                 </required>
+
             <notes></notes>
         </quality>
 
@@ -3447,6 +3564,11 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+                        <required>
+                <allof>
+                    <magenabled/>
+                </allof>
+                 </required>
             <notes></notes>
         </quality>
         <quality>
@@ -3459,6 +3581,11 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+                        <required>
+                <allof>
+                    <magenabled/>
+                </allof>
+                 </required>
             <notes></notes>
         </quality>
 
@@ -3471,6 +3598,11 @@
             <bonus/>
             <source>4PR</source>
             <page>1</page>
+                        <required>
+                <allof>
+                    <magenabled/>
+                </allof>
+                 </required>
             <notes></notes>
         </quality>
         <quality>
@@ -3494,10 +3626,7 @@
             <name>Blood Magic Resistance</name>
             <karma>3</karma>
             <category>Positive</category>
-            <bonus>
-                <blackmarketdiscount/>
-                <selectcontact/>
-            </bonus>
+  
             <source>4PR</source>
             <page>1</page>
         </quality>
