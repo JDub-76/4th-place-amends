@@ -3390,7 +3390,7 @@
             <source>4PR</source>
             <avail>Rating*8</avail>
             <category>Powertrain</category>
-            <cost>(accel+speed)*25000 * Rating</cost>
+            <cost>(accel+speed)*20000 * Rating</cost>
             <rating>0</rating>
             <slots>FixedValues(8,20)</slots>
             <bonus>
