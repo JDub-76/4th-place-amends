@@ -24,6 +24,7 @@
 		<category>Programmable ASIST Biofeedback</category>
 		<category>Grenade Mods</category>
 		<category blackmarket="BTLs">BTL Grades</category>
+		<category blackmarket="Electronics">Military Programs</category>
 	</categories>
 	<gears>
 		<!-- More Ammo Stuff -->
@@ -1541,6 +1542,100 @@
 		  <avail>(Rating * 4)R</avail>
 		  <cost>Rating * 3000</cost>
 		</gear>
+		<gear>
+      <id>c0d2044e-d69c-413b-a4a6-f87e7e5692e7</id>
+      <name>AA/ATA Targeting</name>
+      <category>Military Programs</category>
+      <rating>3</rating>
+      <source>4PR</source>
+      <page>1</page>
+      <avail>12F</avail>
+      <cost>5000</cost>
+    </gear>
+
+		<gear>
+      <id>e56e67b2-572f-4dd3-9557-20aa4cf03d8e</id>
+      <name>Link Fire</name>
+      <category>Military Programs</category>
+      <rating>3</rating>
+      <source>4PR</source>
+      <page>1</page>
+      <avail>12R</avail>
+      <cost>5000</cost>
+    </gear>
+
+		<gear>
+      <id>693d7142-8079-4523-bd00-92d5e527f5a4</id>
+      <name>MRSI</name>
+      <category>Military Programs</category>
+      <rating>4</rating>
+      <source>4PR</source>
+      <page>1</page>
+      <avail>24F</avail>
+      <cost>15000</cost>
+    </gear>
+		<gear>
+      <id>178208df-dd5a-4f43-95ef-f76a62d565ae</id>
+      <name>Shoot-Shoot-Lock</name>
+      <category>Military Programs</category>
+      <rating>6</rating>
+      <source>4PR</source>
+      <page>1</page>
+      <avail>24F</avail>
+      <cost>15000</cost>
+    </gear>
+
+    <gear>
+      <id>4f521ef9-be62-4f23-b687-2299cb42c772</id>
+      <name>Microtrónica Azteca Spellslinger</name>
+      <category>Magical Supplies</category>
+      <rating>0</rating>
+      <source>4PR</source>
+      <page>14F</page>
+      <avail></avail>
+      <cost>24000</cost>
+    </gear>
+
+		<gear>
+      <id>64ba5882-e5ba-4f82-a9bd-8d57e94fa766</id>
+      <name>Advanced Jammer, Area</name>
+      <category>Communications and Countermeasures</category>
+      <rating>6</rating>
+      <source>4PR</source>
+      <page>1</page>
+      <avail>(Rating * 5)F</avail>
+      <armorcapacity>[5]</armorcapacity>
+      <cost>Rating * 4000</cost>
+      <devicerating>{Rating}</devicerating>
+    </gear>
+    <gear>
+      <id>a417ab21-c3e8-4210-89c9-8395886116b6</id>
+      <name>Advanced Jammer, Directional</name>
+      <category>Communications and Countermeasures</category>
+      <rating>6</rating>
+      <source>4PR</source>
+      <page>1</page>
+      <avail>(Rating * 2)F</avail>
+      <armorcapacity>[5]</armorcapacity>
+      <cost>Rating * 4000</cost>
+      <devicerating>{Rating}</devicerating>
+    </gear>
+
+		    <gear>
+      <id>5d187231-e38e-4b8f-bdd7-4979e1d6fbf5</id>
+      <name>Liquid Breathing Apparatus</name>
+      <category>Survival Gear</category>
+      <rating>0</rating>
+      <source>4PR</source>
+      <page>1</page>
+      <avail>12</avail>
+      <cost>35000</cost>
+      <bonus>
+        <toxininhalationimmune />
+        <pathogeninhalationimmune />
+      </bonus>
+    </gear>
+
     <!-- End Region -->
 	</gears>
 </chummer>

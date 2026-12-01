@@ -182,6 +182,20 @@
 			</forbidden>
 			<rating>0</rating>
 		</accessory>
+		<!-- Power pack capacity adjustments -->
+		<accessory>
+		<id>dda0b64a-6fa5-4e61-8631-f662f7066756</id>
+		 <ammoreplace>30</ammoreplace>
+		</accessory>
+		<id>5a7459f5-2d95-4866-a855-110c0bc4f158</id>
+		<ammoreplace>80</ammoreplace>
+		<accessory>
+
+
+		</accessory>
+
+
+
 	</accessories>
 	<weapons>
 		<weapon>

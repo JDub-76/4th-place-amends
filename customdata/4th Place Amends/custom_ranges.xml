@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+  <ranges>
+    <range>
+      <name>Tank Cannons</name>
+      <min>0</min>
+      <short>100</short>
+      <medium>700</medium>
+      <long>1600</long>
+      <extreme>3000</extreme>
+    </range>
+        <range>
+      <name>Vehicle Railguns</name>
+      <min>0</min>
+      <short>150</short>
+      <medium>1000</medium>
+      <long>2000</long>
+      <extreme>5000</extreme>
+    </range>
+
+  <range>
+      <name>PD Laser</name>
+      <min>0</min>
+      <short>1000</short>
+      <medium>2000</medium>
+      <long>3000</long>
+      <extreme>4000</extreme>
+    </range>
+
+    <range>
+      <name>AA Laser</name>
+      <min>0</min>
+      <short>3000</short>
+      <medium>6000</medium>
+      <long>9000</long>
+      <extreme>12000</extreme>
+    </range>
+
+    <range>
+      <name>Artillery</name>
+      <min>200</min>
+      <short>1500</short>
+      <medium>5000</medium>
+      <long>10000</long>
+      <extreme>20000/50000</extreme>
+    </range>
+
+</ranges>

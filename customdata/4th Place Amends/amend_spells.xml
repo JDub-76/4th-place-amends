@@ -18,88 +18,102 @@
     https://github.com/chummer5a/chummer5a
 -->
 <chummer>
-	<spells>
-		<spell>
-			<name>Shape [Material]</name>
-			<bonus amendoperation="replace">
-				<selecttext xml="strings.xml" xpath="/chummer/materials/material" />
-			</bonus>
-		</spell>
-		<spell>
-			<name>Manablade</name>
-			<hide />
-		</spell>
-		<spell>
-			<name>Convert Blood to Ichor</name>
-			<hide />
-		</spell>
-		<spell>
-			<name>Multiply Food</name>
-			<hide />
-		</spell>
-		<spell>
-			<!-- Double of Sound Barrier -->
-			<name>8b3edb22-35ab-44a3-aa9d-0553a1af4da4</name>
-			<hide />
-		</spell>
-		<spell>
-			<!-- Double of Fashion -->
-			<id>547c0959-7a9b-487c-adec-54f639585695</id>
-			<hide />
-		</spell>
-		<spell>
-			<!-- Double of Vehicle Mask -->
-			<id>58331f62-e907-4a4a-a59c-f9303d16dcbe</id>
-			<hide />
-		</spell>
-		<spell>
-			<!-- Double of Pulse -->
-			<id>02b38262-db06-4698-b4b2-7a9e7f2452a9</id>
-			<hide />
-		</spell>
-		<spell>
-			<name>Radiation Beam</name>
-			<hide />
-		</spell>
-		<spell>
-			<name>Radiation Burst</name>
-			<hide />
-		</spell>
-		<spell>
-			<name>Pollutant Stream</name>
-			<hide />
-		</spell>
-		<spell>
-			<name>Pollutant Wave</name>
-			<hide />
-		</spell>
-		<spell>
-			<name>Necro Summoning</name>
-			<hide />
-		</spell>
+    <spells>
+        <spell>
+            <name>Shape [Material]</name>
+            <bonus amendoperation="replace">
+                <selecttext xml="strings.xml" xpath="/chummer/materials/material"/>
+            </bonus>
+        </spell>
+        <spell>
+            <name>Manablade</name>
+            <hide/>
+        </spell>
+        <spell>
+            <name>Convert Blood to Ichor</name>
+            <hide/>
+        </spell>
+        <spell>
+            <name>Multiply Food</name>
+            <hide/>
+        </spell>
+        <spell>
+            <!-- Double of Sound Barrier -->
+            <name>8b3edb22-35ab-44a3-aa9d-0553a1af4da4</name>
+            <hide/>
+        </spell>
+        <spell>
+            <!-- Double of Fashion -->
+            <id>547c0959-7a9b-487c-adec-54f639585695</id>
+            <hide/>
+        </spell>
+        <spell>
+            <!-- Double of Vehicle Mask -->
+            <id>58331f62-e907-4a4a-a59c-f9303d16dcbe</id>
+            <hide/>
+        </spell>
+        <spell>
+            <!-- Double of Pulse -->
+            <id>02b38262-db06-4698-b4b2-7a9e7f2452a9</id>
+            <hide/>
+        </spell>
+        <spell>
+            <name>Radiation Beam</name>
+            <hide/>
+        </spell>
+        <spell>
+            <name>Radiation Burst</name>
+            <hide/>
+        </spell>
+        <spell>
+            <name>Pollutant Stream</name>
+            <hide/>
+        </spell>
+        <spell>
+            <name>Pollutant Wave</name>
+            <hide/>
+        </spell>
+        <spell>
+            <name>Necro Summoning</name>
+            <hide/>
+        </spell>
 
-		<spell>
-			<!-- Lash -->
-			<id>d5312f77-833f-4942-93e5-0a109996bca6</id>
-			<dv>F-3</dv>
-		</spell>
-		<!-- Slash-->
-			<spell>
-			<id>271cbaa4-c7fe-450a-b7e2-65ad90621b6f</id>
-			<dv>F-1</dv>
-		</spell>
-		<!-- Claw -->
-		<spell>
-			<id>b28accd7-e2b5-491e-ab0c-00a74be62f1a</id>
-			<dv>F-3</dv>
-		</spell>
-		<spell>
-		<!-- Barrage -->
-			<id>a63280c2-3bf8-4007-9578-58580a684b03</id>
-			<dv>F-1</dv>
-		</spell>
+        <spell>
+            <id>243313e6-a9af-456a-9631-6581d869aa02</id>
+            <name>Alter Ballistics</name>
+            <page>51</page>
+            <source>FA</source>
+            <category>Manipulation</category>
+            <damage>0</damage>
+            <descriptor>Physical</descriptor>
+            <duration>I</duration>
+            <dv>F-2</dv>
+            <range>T</range>
+            <type>P</type>
+        </spell>
+
+        <spell>
+            <!-- Lash -->
+            <id>d5312f77-833f-4942-93e5-0a109996bca6</id>
+            <dv>F-3</dv>
+        </spell>
+        <!-- Slash-->
+        <spell>
+            <id>271cbaa4-c7fe-450a-b7e2-65ad90621b6f</id>
+            <dv>F-1</dv>
+        </spell>
+        <!-- Claw -->
+        <spell>
+            <id>b28accd7-e2b5-491e-ab0c-00a74be62f1a</id>
+            <dv>F-3</dv>
+        </spell>
+        <spell>
+            <!-- Barrage -->
+            <id>a63280c2-3bf8-4007-9578-58580a684b03</id>
+            <dv>F-1</dv>
+        </spell>
 
 
-	</spells>
+    </spells>
 </chummer>
 

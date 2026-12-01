@@ -20,1344 +20,3999 @@
 <chummer>
     <categories>
         <category blackmarket="Vehicles">Gravdrive</category>
+        <category blackmarket="Vehicles">Military Groundcraft</category>
+        <category blackmarket="Vehicles">Military Aircraft</category>
     </categories>
-	<vehicles>
-		<vehicle>
-			<id>6bd505e1-f6c1-4f7e-8eaf-505df646a23b</id>
-			<name>BMW M8</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>3</accel>
-			<armor>11</armor>
-			<avail>10</avail>
-			<body>12</body>
-			<category>Cars</category>
-			<cost>76000</cost>
-			<handling>4/3</handling>
-			<pilot>1</pilot>
-			<sensor>2</sensor>
-			<speed>6</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>7</maxrating>
-				</gear>
-			</gears>
-			<seats>4</seats>
-		</vehicle>
-		<vehicle>
-			<id>0704c268-fb51-4bc9-b59b-f508a47cd4c1</id>
-			<name>Mercury Cruiser</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>3</accel>
-			<armor>11</armor>
-			<avail>0</avail>
-			<body>14</body>
-			<category>Cars</category>
-			<cost>21000</cost>
-			<handling>4/3</handling>
-			<pilot>1</pilot>
-			<sensor>2</sensor>
-			<speed>3</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<seats>5</seats>
-		</vehicle>
-		<vehicle>
-			<id>67294a2d-2c43-4594-9ca9-3d9fece2ba23</id>
-			<name>Mercedes-Benz CityMog</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>10</armor>
-			<avail>0</avail>
-			<body>18</body>
-			<category>Cars</category>
-			<cost>44000</cost>
-			<handling>5/4</handling>
-			<pilot>2</pilot>
-			<sensor>2</sensor>
-			<speed>3</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<seats>3</seats>
-		</vehicle>
-		<vehicle>
-			<id>35a86b38-f481-4add-8c4a-3f001dbcf501</id>
-			<name>Mercedes-Benz CityMog CM-X (Pickup)</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>10</armor>
-			<avail>0</avail>
-			<body>18</body>
-			<category>Cars</category>
-			<cost>42000</cost>
-			<handling>5/4</handling>
-			<pilot>2</pilot>
-			<sensor>2</sensor>
-			<speed>3</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<seats>5</seats>
-		</vehicle>
-		<vehicle>
-			<id>a2146995-9356-4cff-b04c-f40eecfb2b70</id>
-			<name>Mercedes-Benz CityMog Traveler</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>10</armor>
-			<avail>0</avail>
-			<body>18</body>
-			<category>Cars</category>
-			<cost>56000</cost>
-			<handling>5/4</handling>
-			<pilot>3</pilot>
-			<sensor>2</sensor>
-			<speed>3</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<mods>
-				<name>Amenities (Middle)</name>
-			</mods>
-			<seats>20</seats>
-		</vehicle>
-		<vehicle>
-			<id>5a996dd4-7ef4-4fa2-9955-9b37f066a8ba</id>
-			<name>Mercedes-Benz CityMog Elite</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>12</armor>
-			<avail>0</avail>
-			<body>18</body>
-			<category>Cars</category>
-			<cost>96000</cost>
-			<handling>5/3</handling>
-			<pilot>3</pilot>
-			<sensor>4</sensor>
-			<speed>3</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>4</rating>
-					<maxrating>4</maxrating>
-				</gear>
-			</gears>
-			<mods>
-				<name>Amenities (High)</name>
-			</mods>
-			<seats>12</seats>
-		</vehicle>
-		<vehicle>
-			<id>87adc68b-08c3-4b00-bf2b-968ad538ac69</id>
-			<name>Volkswagen Multicity</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>4</armor>
-			<avail>0</avail>
-			<body>12</body>
-			<category>Cars</category>
-			<cost>18000</cost>
-			<handling>3/2</handling>
-			<pilot>1</pilot>
-			<sensor>1</sensor>
-			<speed>4</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>1</rating>
-					<maxrating>1</maxrating>
-				</gear>
-			</gears>
-			<seats>3</seats>
-		</vehicle>
-		<vehicle>
-			<id>1db7288d-d16e-4070-a72e-1fdbc0bd3d7a</id>
-			<name>Volkswagen Urban Explorer</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>6</armor>
-			<avail>0</avail>
-			<body>13</body>
-			<category>Cars</category>
-			<cost>28000</cost>
-			<handling>3/3</handling>
-			<pilot>2</pilot>
-			<sensor>2</sensor>
-			<speed>3</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<mods>
-				<name>Amenities (Middle)</name>
-				<name>SunCell</name>
-			</mods>
-			<seats>4</seats>
-		</vehicle>
-		<vehicle>
-			<id>285838a5-dcc8-4860-a6f2-2e738a57b6b0</id>
-			<name>Volkswagen Urban Transporter</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>6</armor>
-			<avail>0</avail>
-			<body>13</body>
-			<category>Cars</category>
-			<cost>19500</cost>
-			<handling>3/3</handling>
-			<pilot>2</pilot>
-			<sensor>2</sensor>
-			<speed>3</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<seats>2</seats>
-		</vehicle>
-		<vehicle>
-			<id>e4e42033-18ba-42bc-8be1-d5e1fca8b3bb</id>
-			<name>Volkswagen Urban Traveler</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>6</armor>
-			<avail>0</avail>
-			<body>13</body>
-			<category>Cars</category>
-			<cost>29500</cost>
-			<handling>3/3</handling>
-			<pilot>2</pilot>
-			<sensor>2</sensor>
-			<speed>3</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<seats>9</seats>
-		</vehicle>
-		<vehicle>
-			<id>02085635-57cb-4233-bcbe-7416390cc874</id>
-			<name>Volkswagen Urban Watcher</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>10</armor>
-			<avail>12R</avail>
-			<body>16</body>
-			<category>Cars</category>
-			<cost>65000</cost>
-			<handling>3/3</handling>
-			<pilot>2</pilot>
-			<sensor>2</sensor>
-			<speed>3</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<mods>
-				<name>Landing Drone Rack (Medium)</name>
-				<name>Landing Drone Rack (Medium)</name>
-				<name>Landing Drone Rack (Medium)</name>
-				<name>Landing Drone Rack (Medium)</name>
-				<name>Retrans Unit</name>
-			</mods>
-			<seats>4</seats>
-		</vehicle>
-		<vehicle>
-			<id>c7b89502-0d5e-4f84-8df3-1e9b2f3ba33c</id>
-			<name>Dodge Hurricane</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>2</accel>
-			<armor>12</armor>
-			<avail>0</avail>
-			<body>15</body>
-			<category>Cars</category>
-			<cost>37000</cost>
-			<handling>4/4</handling>
-			<pilot>1</pilot>
-			<sensor>2</sensor>
-			<speed>4</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<seats>3</seats>
-		</vehicle>
-		<vehicle>
-			<id>e4ac3c5b-4895-49dc-80dd-bbdadc2d7474</id>
-			<name>Dodge Hurricane Crew Model</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>2</accel>
-			<armor>12</armor>
-			<avail>0</avail>
-			<body>16</body>
-			<category>Cars</category>
-			<cost>43000</cost>
-			<handling>3/3</handling>
-			<pilot>1</pilot>
-			<sensor>2</sensor>
-			<speed>4</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-			<seats>6</seats>
-		</vehicle>
-		<vehicle>
-			<id>bee4ac2b-b640-4626-9756-9125bd3b9c53</id>
-			<name>Dodge Hurricane Security Model</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>2</accel>
-			<armor>14</armor>
-			<avail>0</avail>
-			<body>16</body>
-			<category>Cars</category>
-			<cost>67000</cost>
-			<handling>4/3</handling>
-			<pilot>3</pilot>
-			<sensor>3</sensor>
-			<speed>4</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>3</rating>
-					<maxrating>3</maxrating>
-				</gear>
-			</gears>
-			<seats>5</seats>
-		</vehicle>
-		<vehicle>
-			<id>9e68a12e-7ffa-459c-b82c-e1959ad79e5b</id>
-			<name>BMW X Infinity</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>2</accel>
-			<armor>13</armor>
-			<avail>10</avail>
-			<body>14</body>
-			<category>Cars</category>
-			<cost>72000</cost>
-			<handling>5/5</handling>
-			<pilot>2</pilot>
-			<sensor>4</sensor>
-			<speed>4</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>4</rating>
-					<maxrating>4</maxrating>
-				</gear>
-			</gears>
-			<seats>6</seats>
-		</vehicle>
-		<vehicle>
-		<id>3522bd55-da9b-45cd-869b-be7749446178</id>
-		<name>Container Trailer</name>
-		<page>1</page>
-		<source>4PR</source>
-		<accel>0</accel>
-		<armor>10</armor>
-		<avail>8</avail>
-		<body>18</body>
-		<category>Trucks</category>
-		<cost>15000</cost>
-		<handling>0</handling>
-		<pilot>1</pilot>
-		<sensor>1</sensor>
-		<speed>0</speed>
-		<gears>
-			<gear>
-			<name>Sensor Array</name>
-			<rating>1</rating>
-			<maxrating>7</maxrating>
-			</gear>
-		</gears>
-		<seats>4</seats>
-		<notes>
-		The trailer only has seats if modified with Increased Seating. 
-		Reduce the towing vehicle's Acceleration and Handling by 1.
-		If the towing vehicle has a Body of 15 or less, reduce its Acceleration and Handling by an additional (16-BOD)/2. 
-		</notes>
-		</vehicle>
-		<vehicle>
-			<id>b837d216-37a2-4140-8b13-26078d015d00</id>
-			<name>Ares Shadowdancer Armor</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>2</accel>
-			<armor>18</armor>
-			<avail>24F</avail>
-			<body>6</body>
-			<category>Corpsec/Police/Military</category>
-			<cost>231000</cost>
-			<handling>3</handling>
-			<pilot>1</pilot>
-			<seats>1</seats>
-			<sensor>4</sensor>
-			<speed>4</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>4</rating>
-					<maxrating>6</maxrating>
-				</gear>
-			</gears>
-			<mods>
-				<name>Drone Arm</name>
-				<name>Drone Arm</name>
-				<name rating="3">Signature Masking</name>
-				<name rating="2">Life Support</name>
-				<name>Rigger Interface</name>
-				<name>Suncell</name>
-			</mods>
-			<notes>The Shadowdancer's Drone Arms have Agility 8 and Strength 9.
-
-			When worn by a metahuman and moving at speeds the pilot could achieve on foot, it behaves like a character in combat rather than a vehicle.
-
-			Attacks will normally hit the pilot. Vehicular called shots will hit and damage the Shadowdancer. AoE attacks hit both.
-
-			Shadowdancers are custom fit for their pilots, and cannot be piloted by trolls. A pilot may wear a helmet and armor with an armor rating of 9 or lower while inside.
-			</notes>
-		</vehicle>
-		<vehicle>
-			<id>355071ef-2726-4bcf-aac3-ae6f7a132938</id>
-			<name>Crotch Rocker</name>
-			<page>62</page>
-			<source>SL</source>
-			<accel>1/2</accel>
-			<armor>12</armor>
-			<avail>20R</avail>
-			<body>6</body>
-			<category>Bikes</category>
-			<cost>250000</cost>
-			<handling>6/4</handling>
-			<pilot>2</pilot>
-			<seats>1</seats>
-			<sensor>4</sensor>
-			<speed>1/2</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>4</rating>
-					<maxrating>6</maxrating>
-				</gear>
-			</gears>
-			<notes>The Speed and Accel are typically controlled by a governor
-  system. When disengaged, these Attributes both become 2 instead but the handling gets reduced to 4. Its speed tier is always 5
-</notes>
-		</vehicle>
-		<vehicle>
-			<id>55250d67-8409-4737-8d1a-129a87c01b89</id>
-			<name>CV-9 "Devil Rat APC</name>
-			<source>4PR</source>
-			<page>1</page>
-			<accel>2</accel>
-			<armor>18</armor>
-			<body>18</body>
-			<category>Corpsec/Police/Military</category>
-			<avail>18R</avail>
-			<cost>77500</cost>
-			<handling>3/3</handling>
-			<pilot>2</pilot>
-			<sensor>2</sensor>
-			<speed>4</speed>
-			<gears>
-				<gear>
-					<name>Sensor Array</name>
-					<rating>2</rating>
-					<maxrating>2</maxrating>
-				</gear>
-			</gears>
-		<mods>
-			<name>Gun Port</name>
-			<name>Gun Port</name>
-			<name>Gun Port</name>
-			<name>Gun Port</name>
-			<name>Secondary Propulsion (Amphibious, Surface)</name>
-		</mods>
-		<weaponmounts>
-			<weaponmount>
-				<control>Remote</control>
-				<flexibility>Turret</flexibility>
-				<size>Heavy</size>
-				<visibility>External</visibility>
-			</weaponmount>
-		</weaponmounts>
-			<seats>12</seats>
-		</vehicle>
-		<vehicle>
-			<id>64bc748f-e440-4f08-88ff-1d07a3b6a30e</id>
-			<name>Evo Nightwing (Small Drone)</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>0</armor>
-			<avail>15R</avail>
-			<body>1</body>
-			<category>Drones: Small</category>
-			<cost>12500</cost>
-			<handling>2</handling>
-			<pilot>4</pilot>
-			<sensor>6</sensor>
-			<speed>1</speed>
-			<gears>
-				<gear rating="6">Electronic Warfare Autosoft</gear>
-				<gear>
-				<name>Sensor Array</name>
-				<rating>6</rating>
-				<maxrating>6</maxrating>
-				</gear>
-			</gears>
-			<mods>
-				<name>Improved Economy</name>
-				<name rating="6">Signature Masking</name>
-				<name>Rigger Interface</name>
-			</mods>
-		</vehicle>
-		<vehicle>
-			<id>69bbb768-210d-4d91-a8dc-11e9bf9b7463</id>
-			<name>Renraku Kitsune (Medium Drone)</name>
-			<page>1</page>
-			<source>4PR</source>
-			<accel>1</accel>
-			<armor>4</armor>
-			<avail>24F</avail>
-			<body>4</body>
-			<category>Drones: Medium</category>
-			<cost>62500</cost>
-			<handling>5</handling>
-			<pilot>6</pilot>
-			<sensor>6</sensor>
-			<speed>1</speed>
-			<gears>
-        		<gear select="Kitsune Bite" rating="6">[Weapon] Melee Autosoft</gear>
-      			<gear select="Renraku Kitsune (Medium Drone)" rating="6">[Model] Stealth Autosoft</gear>
-        		<gear rating="6" select="Locksmith">Skill Autosoft</gear>
-        		<gear rating="6">Clearsight Autosoft</gear>
-				<gear rating="6">Electronic Warfare Autosoft</gear>
-				<gear rating="4">Maglock Passkey</gear>
-        		<gear rating="6">Autopicker</gear>
-				<gear>
-				<name>Sensor Array</name>
-				<rating>6</rating>
-				<maxrating>6</maxrating>
-				</gear>
-			</gears>
-			<mods>
-				<mod>
-				<name>Drone Arm</name>
-				<subsystems>
-					<cyberware>
-      				<name>Cyberfinger (Glass Cutter)</name>
-					</cyberware>
-				</subsystems>
-				</mod>
-				<mod>
-				<name>Drone Arm</name>
-				<subsystems>
-					<cyberware>
-      				<name>Cyberfinger (Glass Cutter)</name>
-					</cyberware>
-				</subsystems>
-				</mod>
-				<name>Drone Arm</name>
-				<name>Drone Arm</name>
-				<name rating="6">Signature Masking</name>
-				<name>Chameleon Coating</name>
-			</mods>
-			<weaponmounts>
-				<weaponmount>
-				<control>Remote</control>
-				<flexibility>Fixed</flexibility>
-				<size>Built-In</size>
-				<visibility>Concealed</visibility>
-				<allowedweapons>Kitsune Bite</allowedweapons>
-				</weaponmount>
-			</weaponmounts>
-			<weapons>
-				<weapon>
-				<name>Kitsune Bite</name>
-				</weapon>
-			</weapons>
-		</vehicle>
-		<vehicle>
-      <id>7618b065-e211-4eef-8aad-21e9697d624d</id>
-      <name>RRR-Eyes Sting</name>
-      <page>466</page>
-      <source>SR5</source>
-      <accel>2</accel>
-      <armor>0</armor>
-      <avail>16F</avail>
-      <body>1</body>
-      <category>Drones: Mini</category>
-      <cost>3500</cost>
-      <handling>3</handling>
-      <pilot>3</pilot>
-      <sensor>2</sensor>
-      <speed>2</speed>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>2</rating>
-          <maxrating>2</maxrating>
-          <gear rating="3" select="Injector Pen">[Weapon] Targeting Autosoft</gear>
-        </gear>
-      </gears>
-      <mods>
-        <name rating="2">Realistic Features</name>
-        <name>Rigger Interface</name>
-        <name>Chameleon Coating</name>
-        <name rating="2">Signature Masking</name>
-      </mods>
-       <weaponmounts>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Fixed</flexibility>
-          <size>Mini (Drone)</size>
-          <visibility>External</visibility>
-          <allowedweapons>Injector Pen</allowedweapons>
-        </weaponmount>
-      </weaponmounts>
-      <weapons>
-        <weapon>
-          <name>Injector Pen</name>
-        </weapon>
-      </weapons>
-    </vehicle>
-    <vehicle>
-      <id>16d4e660-7014-434e-a437-08bc869c6200</id>
-      <name>Aztechnology Crawler (Small)</name>
-      <page>466</page>
-      <source>SR5</source>
-      <accel>1</accel>
-      <armor>3</armor>
-      <avail>4</avail>
-      <body>3</body>
-      <category>Drones: Small</category>
-      <cost>4000</cost>
-      <handling>4</handling>
-      <pilot>4</pilot>
-      <sensor>3</sensor>
-      <speed>3</speed>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>3</rating>
-          <maxrating>3</maxrating>
-        </gear>
-      </gears>
-      <mods>
-        <name>Rigger Interface</name>
-      </mods>
-    </vehicle>
-    <vehicle>
-      <id>645dbb57-ff9b-433b-a59d-09bd84dcf0a0</id>
-      <name>Benevolent</name>
-      <page>1</page>
-      <source>4PR</source>
-      <accel>1</accel>
-      <armor>10</armor>
-      <avail>36R</avail>
-      <body>20</body>
-      <category>Gravdrive</category>
-      <cost>850000</cost>
-      <handling>4</handling>
-      <pilot>5</pilot>
-      <sensor>3</sensor>
-      <speed>2</speed>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>3</rating>
-          <maxrating>7</maxrating>
-        </gear>
-      </gears>
-      <mods>
-          <name rating="2">Life Support</name>
-          <name>Rigger Interface</name>
-          <name>Winch (Enhanced)</name>
-          <name>Landing Drone Rack (Medium)</name>
-      </mods>
-      <seats>12</seats>
-      <weaponmounts>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Standard</size>
-          <visibility>External</visibility>
-        </weaponmount>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Standard</size>
-          <visibility>External</visibility>
-        </weaponmount>
-      </weaponmounts>
-    </vehicle>
-    <vehicle>
-      <id>fb653265-d691-49bb-b11c-7236bdd1cc54</id>
-      <name>Malevolent</name>
-      <page>1</page>
-      <source>4PR</source>
-      <accel>1</accel>
-      <armor>20</armor>
-      <avail>36R</avail>
-      <body>16</body>
-      <category>Gravdrive</category>
-      <cost>850000</cost>
-      <handling>4</handling>
-      <pilot>5</pilot>
-      <sensor>3</sensor>
-      <speed>2</speed>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>3</rating>
-          <maxrating>7</maxrating>
-        </gear>
-      </gears>
-      <mods>
-          <name rating="2">Life Support</name>
-          <name>Rigger Interface</name>
-          <name>Landing Drone Rack (Medium)</name>
-          <name>Ejection seat</name>
-      </mods>
-      <seats>12</seats>
-      <weaponmounts>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Standard</size>
-          <visibility>External</visibility>
-        </weaponmount>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Standard</size>
-          <visibility>External</visibility>
-        </weaponmount>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Heavy</size>
-          <visibility>External</visibility>
-        </weaponmount>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Heavy</size>
-          <visibility>External</visibility>
-        </weaponmount>
-      </weaponmounts>
-    </vehicle>
-	<vehicle>
-      <id>79a9e89a-ec54-4725-9244-5157e73efdf2</id>
-      <name>Evocative</name>
-      <page>1</page>
-      <source>4PR</source>
-      <accel>2</accel>
-      <armor>14</armor>
-      <avail>36R</avail>
-      <body>16</body>
-      <category>Gravdrive</category>
-      <cost>900000</cost>
-      <handling>4</handling>
-      <pilot>5</pilot>
-      <sensor>3</sensor>
-      <speed>4</speed>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>3</rating>
-          <maxrating>7</maxrating>
-        </gear>
-      </gears>
-      <mods>
-          <name rating="2">Life Support</name>
-          <name>Rigger Interface</name>
-          <name>Amenities (Luxury)</name>
-      </mods>
-      <seats>10</seats>
-      <weaponmounts>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Standard</size>
-          <visibility>External</visibility>
-        </weaponmount>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Standard</size>
-          <visibility>External</visibility>
-        </weaponmount>
-      </weaponmounts>
-    </vehicle>
-    <vehicle>
-      <id>7a8c01cb-6817-41d2-bffc-4f433153e7e6</id>
-      <name>GTI Revolution</name>
-      <page>1</page>
-      <source>4PR</source>
-      <accel>5</accel>
-      <armor>22</armor>
-      <avail>50F</avail>
-      <body>26</body>
-      <category>Gravdrive</category>
-      <cost>2500000</cost>
-      <handling>6</handling>
-      <pilot>4</pilot>
-      <sensor>6</sensor>
-      <speed>8</speed>
-        <powertrainmodslots>4</powertrainmodslots>
-        <bodymodslots>4</bodymodslots>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>6</rating>
-          <maxrating>7</maxrating>
-        </gear>
-      </gears>
-      <mods>
-          <name rating="2">Life Support</name>
-          <name>Rigger Interface</name>
-          <name>Landing Drone Rack (Small)</name>
-          <name>Landing Drone Rack (Medium)</name>
-          <name>Landing Drone Rack (Large)</name>
-          <name>Rigger Cocoon</name>
-          <name rating="6">Signature Masking</name>
-      </mods>
-      <seats>15</seats>
-      <weaponmounts>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Standard</size>
-          <visibility>External</visibility>
-        </weaponmount>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Standard</size>
-          <visibility>External</visibility>
-        </weaponmount>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Heavy</size>
-          <visibility>External</visibility>
-        </weaponmount>
-        <weaponmount>
-          <control>Remote</control>
-          <flexibility>Flexible</flexibility>
-          <size>Heavy</size>
-          <visibility>External</visibility>
-        </weaponmount>
-      </weaponmounts>
-    </vehicle>
-		<vehicle>
-      <id>743de2f9-2c9d-4410-b316-52430aa0f80d</id>
-      <name>Spinrad Global Artemis</name>
-      <page>1</page>
-      <source>4PR</source>
-      <accel>3</accel>
-      <armor>6</armor>
-      <avail>28F</avail>
-      <body>5</body>
-      <category>Drones: Anthro</category>
-      <cost>200000</cost>
-      <handling>5</handling>
-      <pilot>6</pilot>
-      <sensor>5</sensor>
-      <speed>4</speed>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>5</rating>
-          <maxrating>6</maxrating>
-        </gear>
-		  <gear rating="6" select="Ettiquette">Skill Autosoft</gear>
-      </gears>
-      <mods>
-        <name>Drone Arm</name>
-        <name>Drone Arm</name>
-        <name>Drone Leg</name>
-        <name>Drone Leg</name>
-        <name>Rigger Interface</name>
-		  <name>Touch Sensors</name>
-		  <name rating="4">Realistic Features (Drone)</name>
-		  <name>Multifuel Engine</name>
-
-      </mods>
-
-    </vehicle>
-
-	<vehicle>
-		<id>0f1eeb20-398a-4522-aeaf-fb4e0c5fb54e</id>
-		<name>Sky Whale</name>
-		<page>60</page>
-		<source>SL</source>
-		<accel>3</accel>
-		<armor>14</armor>
-		<avail>36R</avail>
-		<body>14</body>
-		<category>Gravdrive</category>
-		<cost>1000000</cost>
-		<handling>4</handling>
-		<pilot>6</pilot>
-		<sensor>6</sensor>
-		<speed>4</speed>
-		<gears>
-			<gear>
-				<name>Sensor Array</name>
-				<rating>6</rating>
-				<maxrating>6</maxrating>
-			</gear>
-		</gears>
-		<seats>4</seats>
-	</vehicle>
-	<vehicle>
-		<id>d60ee5a4-e2d5-452d-b428-880a4384e5fd</id>
-		<name>Sprawl Wanderer</name>
-		<page>61</page>
-		<source>SL</source>
-		<accel>2</accel>
-		<armor>8</armor>
-		<avail>24R</avail>
-		<body>14</body>
-		<category>Gravdrive</category>
-		<cost>350000</cost>
-		<handling>6</handling>
-		<pilot>4</pilot>
-		<sensor>4</sensor>
-		<speed>2</speed>
-		<gears>
-			<gear>
-				<name>Sensor Array</name>
-				<rating>4</rating>
-				<maxrating>6</maxrating>
-			</gear>
-		</gears>
-		<seats>4</seats>
-	</vehicle>
-
-	    <vehicle>
-      <id>eeee5a33-2c97-43ab-b941-810fb1bcb6ca</id>
-      <name>Hummingbird(Small)</name>
-      <page>63</page>
-      <source>SL</source>
-      <accel>2</accel>
-      <armor>2</armor>
-      <avail>20R</avail>
-      <body>4</body>
-      <category>Drones: Small</category>
-      <cost>50000</cost>
-      <handling>5</handling>
-      <pilot>3</pilot>
-      <sensor>3</sensor>
-      <speed>3</speed>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>3</rating>
-          <maxrating>4</maxrating>
-        </gear>
-      </gears>
-      <mods>
-        <name>Rigger Interface</name>
-      </mods>
-    </vehicle>
-	    <vehicle>
-      <id>f917506e-b207-4a44-8c7d-fb1309cd9100</id>
-      <name>Hummingbird(Medium)</name>
-      <page>63</page>
-      <source>SL</source>
-      <accel>4</accel>
-      <armor>6</armor>
-      <avail>20R</avail>
-      <body>7</body>
-      <category>Drones: Medium</category>
-      <cost>75000</cost>
-      <handling>4</handling>
-      <pilot>3</pilot>
-      <sensor>3</sensor>
-      <speed>4</speed>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>3</rating>
-          <maxrating>4</maxrating>
-        </gear>
-      </gears>
-      <mods>
-        <name>Rigger Interface</name>
-      </mods>
-    </vehicle>
-  <vehicle>
-      <id>b1b614b1-bd8c-4e89-b5b8-663f4dda988d</id>
-      <name>Hummingbird(Large)</name>
-      <page>63</page>
-      <source>SL</source>
-      <accel>3</accel>
-      <armor>8</armor>
-      <avail>20R</avail>
-      <body>10</body>
-      <category>Drones: Large</category>
-      <cost>100000</cost>
-      <handling>4</handling>
-      <pilot>3</pilot>
-      <sensor>3</sensor>
-      <speed>5</speed>
-      <gears>
-        <gear>
-          <name>Sensor Array</name>
-          <rating>3</rating>
-          <maxrating>4</maxrating>
-        </gear>
-      </gears>
-      <mods>
-        <name>Rigger Interface</name>
-      </mods>
-    </vehicle>
-
-
-	</vehicles>
-	<mods>
-		<mod>
-			<id>f78d7330-a71d-4aa2-bea9-e741ed5561e9</id>
-			<name>Ejection seat</name>
-			<page>1</page>
-			<source>4PR</source>
-			<avail>8R</avail>
-			<category>Protection</category>
-			<cost>750</cost>
-			<rating>0</rating>
-			<slots>1</slots>
-			<required>
-				<vehicledetails>
-					<OR>
-						<category>Bikes</category>
-						<category>Cars</category>
-						<category>Trucks</category>
-						<category>Municipal/Construction</category>
-						<category>Corpsec/Police/Military</category>
-						<category>Boats</category>
-						<category>Submarines</category>
-						<category>Fixed-Wing Aircraft</category>
-						<category>LTAV</category>
-						<category>Rotorcraft</category>
-						<category>VTOL/VSTOL</category>
-					</OR>
-				</vehicledetails>
-			</required>
-		</mod>
-		<mod>
-			<id>6e0c3052-86d9-42a3-a14e-498d4713b863</id>
-			<name>Secondary Propulsion (Vector Thrust, LAV)</name>
-			<page>1</page>
-			<source>4PR</source>
-			<avail>14R</avail>
-			<category>Powertrain</category>
-			<cost>number(Body = 0) * 4500 + Body * 9000</cost>
-			<rating>0</rating>
-			<slots>10</slots>
-		</mod>
-		<mod>
-			<id>8bf5c081-2005-4602-8c29-d7210e5c54fb</id>
-			<name>Secondary Propulsion (Wheeled)</name>
-			<page>1</page>
-			<source>4PR</source>
-			<avail>6</avail>
-			<category>Powertrain</category>
-			<cost>number(Body = 0) * 500 + Body * 1000</cost>
-			<rating>0</rating>
-			<slots>4</slots>
-		</mod>
-		<mod>
-			<id>27ba042f-b3da-4426-9725-e27c77f46bd0</id>
-			<name>Secondary Propulsion (Winged)</name>
-			<page>1</page>
-			<source>4PR</source>
-			<avail>10R</avail>
-			<category>Powertrain</category>
-			<cost>number(Body = 0) * 200 + Body * 4000</cost>
-			<rating>0</rating>
-			<slots>8</slots>
-		</mod>
-		<mod>
-			<id>cb1fbeaa-78a7-4be0-8e3c-773057ea2b85</id>
-			<name>Secondary Propulsion (Gravdrive)</name>
-			<page>1</page>
-			<source>4PR</source>
-			<avail>36R</avail>
-			<category>Powertrain</category>
-			<cost>number(Body = 0) * 12500 + Body * 25000</cost>
-			<rating>0</rating>
-			<slots>8</slots>
-		</mod>
-		<mod>
-			<id>beacb326-e9ea-4231-91f1-0308d8d32bba</id>
-			<name>Engine Replacement (Gravdrive)</name>
-			<page>1</page>
-			<source>4PR</source>
-			<avail>36R</avail>
-			<category>Powertrain</category>
-			<cost>450000</cost>
-			<rating>0</rating>
-			<slots>0</slots>
-			<required>
-				<vehicledetails>
-					<OR>
-						<category>VTOL/VSTOL</category>
-						<category>Fixed-Wing Aircraft</category>
-					</OR>
-				</vehicledetails>
-			</required>
-		</mod>
-		<mod>
-			<id>2f1c7335-c2a0-4b62-89bc-da436b269729</id>
-			<name>Self Built (It just has to fit)</name>
-			<page>1</page>
-			<source>4PR</source>
-			<avail>0</avail>
-			<category>Powertrain</category>
-			<cost>Variable(0-1000000)</cost>
-			<rating>body</rating>
-			<slots>-Rating</slots>
-			<required>
-				<oneof>
-					<quality>It Just Has To Fit</quality>
-				</oneof>
-			</required>
-		</mod>
-		<mod>
-		  <id>0e6bd2ca-e369-45e8-9593-b78816e0f87f</id>
-		  <name>Grey Mana Shielding</name>
-		  <page>1</page>
-		  <source>4PR</source>
-		  <avail>Rating * 4</avail>
-		  <category>Protection</category>
-		  <cost>FixedValues(Rating * 2000,Rating * 2000,Rating * 2000,Rating * 4000,Rating * 4000,Rating * 4000)</cost>
-		  <rating>6</rating>
-		  <slots>Rating</slots>
-		</mod>
-		<mod>
-		  <id>82aa2896-205c-4d4f-a254-c69522ea01c1</id>
-		  <name>Milspec Frame</name>
-		  <page>1</page>
-		  <source>4PR</source>
-		  <avail>16F</avail>
-		  <category>Protection</category>
-		  <cost>30000</cost>
-		  <rating>0</rating>
-		  <slots>2</slots>
-		</mod>
-		<mod>
-		  <id>877bc5c8-ad37-4401-83c7-ae3eba2ea20d</id>
-		  <name>Mage Port</name>
-		  <page>1</page>
-		  <source>4PR</source>
-		  <avail>12R</avail>
-		  <category>Weapons</category>
-		  <cost>8000</cost>
-		  <rating>0</rating>
-		  <slots>1</slots>
-		</mod>
-		    <mod>
-      <id>0a1cbc69-94ad-4424-a3dc-fb278ef67c8a</id>
-      <name>ECCM</name>
-      <page>1</page>
-      <source>4PR</source>
-      <avail>(Rating * 3)F</avail>
-      <category>Electromagnetic</category>
-      <cost>Rating * 2000</cost>
-      <rating>6</rating>
-      <slots>2</slots>
-    </mod>
-	<mod>
-      <id>fdd69c25-3b4f-428b-9e4f-1776c65bac6e</id>
-      <name>Milspec Plates</name>
-      <page>1</page>
-      <source>4PR</source>
-      <avail>24F</avail>
-      <category>Protection</category>
-      <cost>Rating * 20000</cost>
-      <rating>ceiling(Body *0.33)</rating>
-      <slots>Rating</slots>
-			<bonus>
-        <armor>Rating</armor>
-      </bonus>
-      <forbidden>
-        <vehicledetails>
+    <vehicles>
+        <vehicle>
+            <id>6bd505e1-f6c1-4f7e-8eaf-505df646a23b</id>
+            <name>BMW M8</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>3</accel>
+            <armor>11</armor>
+            <avail>10</avail>
+            <body>12</body>
+            <category>Cars</category>
+            <cost>76000</cost>
+            <handling>4/3</handling>
+            <pilot>1</pilot>
+            <sensor>2</sensor>
+            <speed>6</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <seats>4</seats>
+        </vehicle>
+        <vehicle>
+            <id>0704c268-fb51-4bc9-b59b-f508a47cd4c1</id>
+            <name>Mercury Cruiser</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>3</accel>
+            <armor>11</armor>
+            <avail>0</avail>
+            <body>14</body>
+            <category>Cars</category>
+            <cost>21000</cost>
+            <handling>4/3</handling>
+            <pilot>1</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <seats>5</seats>
+        </vehicle>
+        <vehicle>
+            <id>67294a2d-2c43-4594-9ca9-3d9fece2ba23</id>
+            <name>Mercedes-Benz CityMog</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>10</armor>
+            <avail>0</avail>
+            <body>18</body>
+            <category>Cars</category>
+            <cost>44000</cost>
+            <handling>5/4</handling>
+            <pilot>2</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <seats>3</seats>
+        </vehicle>
+        <vehicle>
+            <id>35a86b38-f481-4add-8c4a-3f001dbcf501</id>
+            <name>Mercedes-Benz CityMog CM-X (Pickup)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>10</armor>
+            <avail>0</avail>
+            <body>18</body>
+            <category>Cars</category>
+            <cost>42000</cost>
+            <handling>5/4</handling>
+            <pilot>2</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <seats>5</seats>
+        </vehicle>
+        <vehicle>
+            <id>a2146995-9356-4cff-b04c-f40eecfb2b70</id>
+            <name>Mercedes-Benz CityMog Traveler</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>10</armor>
+            <avail>0</avail>
+            <body>18</body>
+            <category>Cars</category>
+            <cost>56000</cost>
+            <handling>5/4</handling>
+            <pilot>3</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Amenities (Middle)</name>
+            </mods>
+            <seats>20</seats>
+        </vehicle>
+        <vehicle>
+            <id>5a996dd4-7ef4-4fa2-9955-9b37f066a8ba</id>
+            <name>Mercedes-Benz CityMog Elite</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>12</armor>
+            <avail>0</avail>
+            <body>18</body>
+            <category>Cars</category>
+            <cost>96000</cost>
+            <handling>5/3</handling>
+            <pilot>3</pilot>
+            <sensor>4</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>4</rating>
+                    <maxrating>4</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Amenities (High)</name>
+            </mods>
+            <seats>12</seats>
+        </vehicle>
+        <vehicle>
+            <id>87adc68b-08c3-4b00-bf2b-968ad538ac69</id>
+            <name>Volkswagen Multicity</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>4</armor>
+            <avail>0</avail>
+            <body>12</body>
+            <category>Cars</category>
+            <cost>18000</cost>
+            <handling>3/2</handling>
+            <pilot>1</pilot>
+            <sensor>1</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>1</rating>
+                    <maxrating>1</maxrating>
+                </gear>
+            </gears>
+            <seats>3</seats>
+        </vehicle>
+        <vehicle>
+            <id>1db7288d-d16e-4070-a72e-1fdbc0bd3d7a</id>
+            <name>Volkswagen Urban Explorer</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>6</armor>
+            <avail>0</avail>
+            <body>13</body>
+            <category>Cars</category>
+            <cost>28000</cost>
+            <handling>3/3</handling>
+            <pilot>2</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Amenities (Middle)</name>
+                <name>SunCell</name>
+            </mods>
+            <seats>4</seats>
+        </vehicle>
+        <vehicle>
+            <id>285838a5-dcc8-4860-a6f2-2e738a57b6b0</id>
+            <name>Volkswagen Urban Transporter</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>6</armor>
+            <avail>0</avail>
+            <body>13</body>
+            <category>Cars</category>
+            <cost>19500</cost>
+            <handling>3/3</handling>
+            <pilot>2</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <seats>2</seats>
+        </vehicle>
+        <vehicle>
+            <id>e4e42033-18ba-42bc-8be1-d5e1fca8b3bb</id>
+            <name>Volkswagen Urban Traveler</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>6</armor>
+            <avail>0</avail>
+            <body>13</body>
+            <category>Cars</category>
+            <cost>29500</cost>
+            <handling>3/3</handling>
+            <pilot>2</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <seats>9</seats>
+        </vehicle>
+        <vehicle>
+            <id>02085635-57cb-4233-bcbe-7416390cc874</id>
+            <name>Volkswagen Urban Watcher</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>10</armor>
+            <avail>12R</avail>
+            <body>16</body>
+            <category>Cars</category>
+            <cost>65000</cost>
+            <handling>3/3</handling>
+            <pilot>2</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Retrans Unit</name>
+            </mods>
+            <seats>4</seats>
+        </vehicle>
+        <vehicle>
+            <id>c7b89502-0d5e-4f84-8df3-1e9b2f3ba33c</id>
+            <name>Dodge Hurricane</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>12</armor>
+            <avail>0</avail>
+            <body>15</body>
+            <category>Cars</category>
+            <cost>37000</cost>
+            <handling>4/4</handling>
+            <pilot>1</pilot>
+            <sensor>2</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <seats>3</seats>
+        </vehicle>
+        <vehicle>
+            <id>e4ac3c5b-4895-49dc-80dd-bbdadc2d7474</id>
+            <name>Dodge Hurricane Crew Model</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>12</armor>
+            <avail>0</avail>
+            <body>16</body>
+            <category>Cars</category>
+            <cost>43000</cost>
+            <handling>3/3</handling>
+            <pilot>1</pilot>
+            <sensor>2</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <seats>6</seats>
+        </vehicle>
+        <vehicle>
+            <id>bee4ac2b-b640-4626-9756-9125bd3b9c53</id>
+            <name>Dodge Hurricane Security Model</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>14</armor>
+            <avail>0</avail>
+            <body>16</body>
+            <category>Cars</category>
+            <cost>67000</cost>
+            <handling>4/3</handling>
+            <pilot>3</pilot>
+            <sensor>3</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>3</maxrating>
+                </gear>
+            </gears>
+            <seats>5</seats>
+        </vehicle>
+        <vehicle>
+            <id>9e68a12e-7ffa-459c-b82c-e1959ad79e5b</id>
+            <name>BMW X Infinity</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>13</armor>
+            <avail>10</avail>
+            <body>14</body>
+            <category>Cars</category>
+            <cost>72000</cost>
+            <handling>5/5</handling>
+            <pilot>2</pilot>
+            <sensor>4</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>4</rating>
+                    <maxrating>4</maxrating>
+                </gear>
+            </gears>
+            <seats>6</seats>
+        </vehicle>
+        <vehicle>
+            <id>3522bd55-da9b-45cd-869b-be7749446178</id>
+            <name>Container Trailer</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>0</accel>
+            <armor>10</armor>
+            <avail>8</avail>
+            <body>18</body>
+            <category>Trucks</category>
+            <cost>15000</cost>
+            <handling>0</handling>
+            <pilot>1</pilot>
+            <sensor>1</sensor>
+            <speed>0</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>1</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <seats>4</seats>
+            <notes>
+                The trailer only has seats if modified with Increased Seating.
+                Reduce the towing vehicle's Acceleration and Handling by 1.
+                If the towing vehicle has a Body of 15 or less, reduce its Acceleration and Handling by an additional
+                (16-BOD)/2.
+            </notes>
+        </vehicle>
+        <vehicle>
+            <id>b837d216-37a2-4140-8b13-26078d015d00</id>
             <name>Ares Shadowdancer Armor</name>
-        </vehicledetails>
-      </forbidden>
-    </mod>
-	<mod>
-      <id>6cd81699-6940-48de-a383-89a232c7673b</id>
-      <name>Reinforced Frame</name>
-      <page>1</page>
-      <source>4PR</source>
-      <avail>Rating * 5</avail>
-      <category>Protection</category>
-      <cost>Rating * 5000</cost>
-      <rating>3</rating>
-      <slots>Rating</slots>
-    </mod>
-	<mod>
-      <id>3f9c6d0f-03e2-4453-88b0-1669d8202ea0</id>
-      <name>Shadowdancer Heavy Equipment Mount</name>
-      <page>1</page>
-      <source>4PR</source>
-      <avail>24F</avail>
-      <category>Weapons</category>
-      <cost>5000</cost>
-      <rating>0</rating>
-      <slots>0</slots>
-        <vehicledetails>
-        	<name>Ares Shadowdancer Armor</name>
-        </vehicledetails>
-	  <notes>Allows one-handed operation of a weapon of medium machine gun/sniper rifle size or smaller. Can have 1 per arm.</notes>
-    </mod>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>18</armor>
+            <avail>24F</avail>
+            <body>6</body>
+            <category>Corpsec/Police/Military</category>
+            <cost>231000</cost>
+            <handling>3</handling>
+            <pilot>1</pilot>
+            <seats>1</seats>
+            <sensor>4</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>4</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Drone Arm</name>
+                <name>Drone Arm</name>
+                <name rating="3">Signature Masking</name>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Suncell</name>
+            </mods>
+            <notes>The Shadowdancer's Drone Arms have Agility 8 and Strength 9.
 
-	<mod>
-      <id>7a6ffb15-814b-47e6-a5e9-3dd19b840f75</id>
-      <name>Living Space (Squatter)</name>
-      <page>1</page>
-      <source>4PR</source>
-      <avail>0</avail>
-      <category>Body</category>
-      <cost>500</cost>
-      <rating>0</rating>
-      <slots>2</slots>
-		<bonus>
-        <seats>-1</seats>
-      </bonus>
-    </mod>
-    <mod>
-      <id>50725bdd-7ee4-4e59-9d1a-b0d2baed5c08</id>
-      <name>Living Space (Low)</name>
-      <page>1</page>
-      <source>4PR</source>
-      <avail>0</avail>
-      <category>Body</category>
-      <cost>2000</cost>
-      <rating>0</rating>
-      <slots>4</slots>
-		<bonus>
-        <seats>-2</seats>
-      </bonus>
-    </mod>
-    <mod>
-      <id>aa52ac79-fb88-41bb-b376-e636ab4fbae3</id>
-      <name>Living Space (Middle)</name>
-		<page>1</page>
-      <source>4PR</source>
-      <avail>2</avail>
-      <category>Body</category>
-      <cost>5000</cost>
-      <rating>0</rating>
-      <slots>6</slots>
-		<bonus>
-        <seats>-3</seats>
-      </bonus>
-    </mod>
-    <mod>
-      <id>afffc5d4-9cdd-4bf9-8494-029e9a996d28</id>
-      <name>Living Space (High)</name>
-  		<page>1</page>
-      <source>4PR</source>
-      <avail>8</avail>
-      <category>Body</category>
-      <cost>10000</cost>
-      <rating>0</rating>
-      <slots>8</slots>
-		<bonus>
-        <seats>-4</seats>
-      </bonus>
-    </mod>
-    <mod>
-      <id>fd18596b-e26d-44f2-8dc2-8555fc5ea8e2</id>
-      <name>Living Space (Luxury)</name>
-       <page>1</page>
-      <source>4PR</source>
-      <avail>16</avail>
-      <category>Body</category>
-      <cost>100000</cost>
-      <rating>0</rating>
-      <slots>10</slots>
-		<bonus>
-        <seats>-5</seats>
-      </bonus>
+                When worn by a metahuman and moving at speeds the pilot could achieve on foot, it behaves like a
+                character in combat rather than a vehicle.
 
-     </mod>
-		<mod>
-			<id>1ca1e8f7-bb12-4280-9bc5-7ecdb12f78b6</id>
-			<name>Mobile Architect Seats</name>
-			<page>1</page>
-			<source>4PR</source>
-			<avail>0</avail>
-			<category>Powertrain</category>
-			<cost>0</cost>
-			<rating>5</rating>
-			<slots>0</slots>
-			<bonus>
-				<seats>+Rating</seats>
-			</bonus>
-			<required>
-				<oneof>
-					<quality>Mobile Architect</quality>
-				</oneof>
-			</required>
-		</mod>
+                Attacks will normally hit the pilot. Vehicular called shots will hit and damage the Shadowdancer. AoE
+                attacks hit both.
 
-	</mods>
+                Shadowdancers are custom fit for their pilots, and cannot be piloted by trolls. A pilot may wear a
+                helmet and armor with an armor rating of 9 or lower while inside.
+            </notes>
+        </vehicle>
+        <vehicle>
+            <id>22fc9aea-9154-44c3-b910-df93a7fe6548</id>
+            <name>Ares Shadow Strider</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>24</armor>
+            <avail>24F</avail>
+            <body>14</body>
+            <category>Corpsec/Police/Military</category>
+            <cost>421000</cost>
+            <handling>6</handling>
+            <pilot>3</pilot>
+            <seats>1</seats>
+            <sensor>4</sensor>
+            <speed>6</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>4</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Drone Leg</name>
+                <name>Drone Leg</name>
+                <name rating="3">Signature Masking</name>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Suncell</name>
+                <name>Multifuel Engine</name>
+                <name>MIL-STD (ground)</name>
+                <name>Milspec Frame</name>
+                <name>Assembly/Disassembly</name>
+                <name rating="4">Milspec Plates</name>
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+
+            <notes>The Drone Legs have Agility 3 and Strength 12, the agility may not be improved past 6 even if a
+                better pilot system is installed.
+            </notes>
+        </vehicle>
+        <vehicle>
+            <id>355071ef-2726-4bcf-aac3-ae6f7a132938</id>
+            <name>Crotch Rocker</name>
+            <page>62</page>
+            <source>SL</source>
+            <accel>1/2</accel>
+            <armor>12</armor>
+            <avail>20R</avail>
+            <body>8</body>
+            <category>Bikes</category>
+            <cost>250000</cost>
+            <handling>6/4</handling>
+            <pilot>2</pilot>
+            <seats>1</seats>
+            <sensor>4</sensor>
+            <speed>1/2</speed>
+            <powertrainmodslots>4</powertrainmodslots>
+            <bodymodslots>4</bodymodslots>
+            <protectionmodslots>4</protectionmodslots>
+            <weaponmodslots>4</weaponmodslots>
+            <electromagneticmodslots>4</electromagneticmodslots>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>4</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <notes>The Speed and Accel are typically controlled by a governor
+                system. When disengaged, these Attributes both become 2 instead but the handling gets reduced to 4. Its
+                speed tier is always 5
+            </notes>
+        </vehicle>
+        <vehicle>
+            <id>55250d67-8409-4737-8d1a-129a87c01b89</id>
+            <name>CV-9 Devil Rat APC</name>
+            <source>4PR</source>
+            <page>1</page>
+            <accel>2</accel>
+            <armor>18</armor>
+            <body>18</body>
+            <category>Corpsec/Police/Military</category>
+            <avail>18R</avail>
+            <cost>77500</cost>
+            <handling>3/3</handling>
+            <pilot>2</pilot>
+            <sensor>2</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Gun Port</name>
+                <name>Gun Port</name>
+                <name>Gun Port</name>
+                <name>Gun Port</name>
+                <name>Secondary Propulsion (Amphibious, Surface)</name>
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+            <seats>12</seats>
+        </vehicle>
+        <vehicle>
+            <id>64bc748f-e440-4f08-88ff-1d07a3b6a30e</id>
+            <name>Evo Nightwing (Small Drone)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>0</armor>
+            <avail>15R</avail>
+            <body>1</body>
+            <category>Drones: Small</category>
+            <cost>12500</cost>
+            <handling>2</handling>
+            <pilot>4</pilot>
+            <sensor>6</sensor>
+            <speed>1</speed>
+            <gears>
+                <gear rating="6">Electronic Warfare Autosoft</gear>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>6</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Improved Economy</name>
+                <name rating="6">Signature Masking</name>
+                <name>Rigger Interface</name>
+            </mods>
+        </vehicle>
+        <vehicle>
+            <id>69bbb768-210d-4d91-a8dc-11e9bf9b7463</id>
+            <name>Renraku Kitsune (Medium Drone)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>4</armor>
+            <avail>24F</avail>
+            <body>4</body>
+            <category>Drones: Medium</category>
+            <cost>62500</cost>
+            <handling>5</handling>
+            <pilot>6</pilot>
+            <sensor>6</sensor>
+            <speed>1</speed>
+            <gears>
+                <gear select="Kitsune Bite" rating="6">[Weapon] Melee Autosoft</gear>
+                <gear select="Renraku Kitsune (Medium Drone)" rating="6">[Model] Stealth Autosoft</gear>
+                <gear rating="6" select="Locksmith">Skill Autosoft</gear>
+                <gear rating="6">Clearsight Autosoft</gear>
+                <gear rating="6">Electronic Warfare Autosoft</gear>
+                <gear rating="4">Maglock Passkey</gear>
+                <gear rating="6">Autopicker</gear>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>6</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <mod>
+                    <name>Drone Arm</name>
+                    <subsystems>
+                        <cyberware>
+                            <name>Cyberfinger (Glass Cutter)</name>
+                        </cyberware>
+                    </subsystems>
+                </mod>
+                <mod>
+                    <name>Drone Arm</name>
+                    <subsystems>
+                        <cyberware>
+                            <name>Cyberfinger (Glass Cutter)</name>
+                        </cyberware>
+                    </subsystems>
+                </mod>
+                <name>Drone Arm</name>
+                <name>Drone Arm</name>
+                <name rating="6">Signature Masking</name>
+                <name>Chameleon Coating</name>
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Built-In</size>
+                    <visibility>Concealed</visibility>
+                    <allowedweapons>Kitsune Bite</allowedweapons>
+                </weaponmount>
+            </weaponmounts>
+            <weapons>
+                <weapon>
+                    <name>Kitsune Bite</name>
+                </weapon>
+            </weapons>
+        </vehicle>
+        <vehicle>
+            <id>7618b065-e211-4eef-8aad-21e9697d624d</id>
+            <name>RRR-Eyes Sting</name>
+            <page>466</page>
+            <source>SR5</source>
+            <accel>2</accel>
+            <armor>0</armor>
+            <avail>16F</avail>
+            <body>1</body>
+            <category>Drones: Mini</category>
+            <cost>3500</cost>
+            <handling>3</handling>
+            <pilot>3</pilot>
+            <sensor>2</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>2</maxrating>
+                    <gear rating="3" select="Injector Pen">[Weapon] Targeting Autosoft</gear>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Realistic Features</name>
+                <name>Rigger Interface</name>
+                <name>Chameleon Coating</name>
+                <name rating="2">Signature Masking</name>
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Mini (Drone)</size>
+                    <visibility>External</visibility>
+                    <allowedweapons>Injector Pen</allowedweapons>
+                </weaponmount>
+            </weaponmounts>
+            <weapons>
+                <weapon>
+                    <name>Injector Pen</name>
+                </weapon>
+            </weapons>
+        </vehicle>
+        <vehicle>
+            <id>16d4e660-7014-434e-a437-08bc869c6200</id>
+            <name>Aztechnology Crawler (Small)</name>
+            <page>466</page>
+            <source>SR5</source>
+            <accel>1</accel>
+            <armor>3</armor>
+            <avail>4</avail>
+            <body>3</body>
+            <category>Drones: Small</category>
+            <cost>4000</cost>
+            <handling>4</handling>
+            <pilot>4</pilot>
+            <sensor>3</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>3</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Rigger Interface</name>
+            </mods>
+        </vehicle>
+        <vehicle>
+            <id>645dbb57-ff9b-433b-a59d-09bd84dcf0a0</id>
+            <name>Benevolent</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>10</armor>
+            <avail>36R</avail>
+            <body>20</body>
+            <category>Gravdrive</category>
+            <cost>850000</cost>
+            <handling>4</handling>
+            <pilot>5</pilot>
+            <sensor>3</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Winch (Enhanced)</name>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Valkyrie Module</name>
+            </mods>
+            <seats>12</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Standard</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Standard</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+        <vehicle>
+            <id>fb653265-d691-49bb-b11c-7236bdd1cc54</id>
+            <name>Malevolent</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>20</armor>
+            <avail>36R</avail>
+            <body>16</body>
+            <category>Gravdrive</category>
+            <cost>850000</cost>
+            <handling>4</handling>
+            <pilot>5</pilot>
+            <sensor>3</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Ejection seat</name>
+            </mods>
+            <seats>12</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Standard</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Standard</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+        <vehicle>
+            <id>79a9e89a-ec54-4725-9244-5157e73efdf2</id>
+            <name>Evocative</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>14</armor>
+            <avail>36R</avail>
+            <body>16</body>
+            <category>Gravdrive</category>
+            <cost>900000</cost>
+            <handling>4</handling>
+            <pilot>5</pilot>
+            <sensor>3</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Amenities (Luxury)</name>
+            </mods>
+            <seats>10</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Standard</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Standard</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+        <vehicle>
+            <id>7a8c01cb-6817-41d2-bffc-4f433153e7e6</id>
+            <name>GTI Revolution</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>5</accel>
+            <armor>22</armor>
+            <avail>50F</avail>
+            <body>26</body>
+            <category>Gravdrive</category>
+            <cost>2500000</cost>
+            <handling>6</handling>
+            <pilot>4</pilot>
+            <sensor>6</sensor>
+            <speed>8</speed>
+            <powertrainmodslots>4</powertrainmodslots>
+            <bodymodslots>4</bodymodslots>
+            <protectionmodslots>4</protectionmodslots>
+            <weaponmodslots>4</weaponmodslots>
+            <electromagneticmodslots>4</electromagneticmodslots>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>6</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Landing Drone Rack (Small)</name>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Landing Drone Rack (Large)</name>
+                <name>Rigger Cocoon</name>
+                <name rating="6">Signature Masking</name>
+            </mods>
+            <seats>15</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Standard</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Standard</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+        <vehicle>
+            <id>743de2f9-2c9d-4410-b316-52430aa0f80d</id>
+            <name>Spinrad Global Artemis</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>3</accel>
+            <armor>6</armor>
+            <avail>28F</avail>
+            <body>5</body>
+            <category>Drones: Anthro</category>
+            <cost>200000</cost>
+            <handling>5</handling>
+            <pilot>6</pilot>
+            <sensor>5</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>5</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+                <gear rating="6" select="Ettiquette">Skill Autosoft</gear>
+            </gears>
+            <mods>
+                <name>Drone Arm</name>
+                <name>Drone Arm</name>
+                <name>Drone Leg</name>
+                <name>Drone Leg</name>
+                <name>Rigger Interface</name>
+                <name>Touch Sensors</name>
+                <name rating="4">Realistic Features (Drone)</name>
+                <name>Multifuel Engine</name>
+            </mods>
+        </vehicle>
+        <vehicle>
+            <id>0f1eeb20-398a-4522-aeaf-fb4e0c5fb54e</id>
+            <name>Sky Whale</name>
+            <page>60</page>
+            <source>SL</source>
+            <accel>2</accel>
+            <armor>14</armor>
+            <avail>36R</avail>
+            <body>14</body>
+            <category>Gravdrive</category>
+            <cost>1000000</cost>
+            <handling>4</handling>
+            <pilot>6</pilot>
+            <sensor>6</sensor>
+            <speed>2</speed>
+            <bodymodslots>4</bodymodslots>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>6</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <seats>4</seats>
+        </vehicle>
+        <vehicle>
+            <id>d60ee5a4-e2d5-452d-b428-880a4384e5fd</id>
+            <name>Sprawl Wanderer</name>
+            <page>61</page>
+            <source>SL</source>
+            <accel>1</accel>
+            <armor>8</armor>
+            <avail>24R</avail>
+            <body>14</body>
+            <category>Gravdrive</category>
+            <cost>350000</cost>
+            <handling>6</handling>
+            <pilot>4</pilot>
+            <sensor>4</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>4</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <seats>4</seats>
+        </vehicle>
+        <vehicle>
+            <id>eeee5a33-2c97-43ab-b941-810fb1bcb6ca</id>
+            <name>Hummingbird(Small)</name>
+            <page>63</page>
+            <source>SL</source>
+            <accel>2</accel>
+            <armor>2</armor>
+            <avail>20R</avail>
+            <body>4</body>
+            <category>Drones: Small</category>
+            <cost>50000</cost>
+            <handling>5</handling>
+            <pilot>3</pilot>
+            <sensor>3</sensor>
+            <speed>3</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>4</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Rigger Interface</name>
+            </mods>
+        </vehicle>
+        <vehicle>
+            <id>f917506e-b207-4a44-8c7d-fb1309cd9100</id>
+            <name>Hummingbird(Medium)</name>
+            <page>63</page>
+            <source>SL</source>
+            <accel>4</accel>
+            <armor>6</armor>
+            <avail>20R</avail>
+            <body>7</body>
+            <category>Drones: Medium</category>
+            <cost>75000</cost>
+            <handling>4</handling>
+            <pilot>3</pilot>
+            <sensor>3</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>4</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Rigger Interface</name>
+            </mods>
+        </vehicle>
+        <vehicle>
+            <id>b1b614b1-bd8c-4e89-b5b8-663f4dda988d</id>
+            <name>Hummingbird(Large)</name>
+            <page>63</page>
+            <source>SL</source>
+            <accel>3</accel>
+            <armor>8</armor>
+            <avail>20R</avail>
+            <body>10</body>
+            <category>Drones: Large</category>
+            <cost>100000</cost>
+            <handling>4</handling>
+            <pilot>3</pilot>
+            <sensor>3</sensor>
+            <speed>5</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>4</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name>Rigger Interface</name>
+            </mods>
+        </vehicle>
+
+
+        <!-- Wayfarer models -->
+
+        <vehicle>
+            <id>38f205ad-56c3-4bd5-b919-0c5d7ec52395</id>
+            <name>Benevolent (Wayfarer)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>10</armor>
+            <avail>42R</avail>
+            <body>20</body>
+            <category>Gravdrive</category>
+            <cost>1600000</cost>
+            <handling>4</handling>
+            <pilot>7</pilot>
+            <sensor>5</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>5</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Winch (Enhanced)</name>
+                <name>Landing Drone Rack (Medium)</name>
+
+                <name>Valkyrie Module</name>
+                <name>SunCell</name>
+                <name>Improved Economy</name>
+                <name>Multifuel Engine</name>
+                <name rating="5">Nanomaintenance System</name>
+                <name>Extreme Cold Adaptation</name>
+                <name>Space Adaptation</name>
+                <name>Special Armor Modification (Radiation)</name>
+                <name>Special Armor Modification (Insulation)</name>
+                <name>Special Armor Modification (Fire)</name>
+                <name>Glide Package</name>
+                <name rating="3">Anti-Theft System</name>
+                <name rating="10">Personal Armor</name>
+
+
+                <name>Missile Defense System</name>
+                <name>AEGIS</name>
+                <name>Search Radar</name>
+                <name rating="6">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+
+            </mods>
+            <seats>12</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Internal</visibility>
+                    <allowedweapons>Ares Medusa Vehicle PD Laser</allowedweapons>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Concealed</visibility>
+                    <allowedweapons>Medium Hardpoint</allowedweapons>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+
+                <weapons>
+                    <weapon>
+                        <name>Ares Medusa Vehicle PD Laser</name>
+                    </weapon>
+                    <weapon>
+                        <name>Medium Hardpoint</name>
+                    </weapon>
+
+                </weapons>
+
+            </weaponmounts>
+        </vehicle>
+        <vehicle>
+            <id>2b5731c9-5f7f-41a9-8d61-3f4084b0383e</id>
+            <name>Malevolent (Wayfarer)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>20</armor>
+            <avail>42R</avail>
+            <body>16</body>
+            <category>Gravdrive</category>
+            <cost>1600000</cost>
+            <handling>4</handling>
+            <pilot>7</pilot>
+            <sensor>5</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>5</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Ejection seat</name>
+
+                <name>Valkyrie Module</name>
+                <name>SunCell</name>
+                <name>Improved Economy</name>
+                <name>Multifuel Engine</name>
+                <name rating="5">Nanomaintenance System</name>
+                <name>Extreme Cold Adaptation</name>
+                <name>Space Adaptation</name>
+                <name>Special Armor Modification (Radiation)</name>
+                <name>Special Armor Modification (Insulation)</name>
+                <name>Special Armor Modification (Fire)</name>
+                <name>Glide Package</name>
+                <name rating="3">Anti-Theft System</name>
+                <name rating="10">Personal Armor</name>
+
+                <name>Missile Defense System</name>
+                <name>AEGIS</name>
+                <name>Search Radar</name>
+                <name rating="6">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+
+            </mods>
+            <seats>12</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Internal</visibility>
+                    <allowedweapons>Ares Medusa Vehicle PD Laser</allowedweapons>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Concealed</visibility>
+                    <allowedweapons>Medium Hardpoint</allowedweapons>
+                </weaponmount>
+
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+
+                <weapons>
+                    <weapon>
+                        <name>Ares Medusa Vehicle PD Laser</name>
+                    </weapon>
+                    <weapon>
+                        <name>Medium Hardpoint</name>
+                    </weapon>
+
+                </weapons>
+
+            </weaponmounts>
+        </vehicle>
+        <vehicle>
+            <id>c4e8160e-54c3-4bf6-b9be-7f6c8d88b297</id>
+            <name>Evocative (Wayfarer)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>14</armor>
+            <avail>38R</avail>
+            <body>16</body>
+            <category>Gravdrive</category>
+            <cost>1600000</cost>
+            <handling>4</handling>
+            <pilot>7</pilot>
+            <sensor>5</sensor>
+            <speed>4</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>5</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Amenities (Luxury)</name>
+
+                <name>Valkyrie Module</name>
+                <name>SunCell</name>
+                <name>Improved Economy</name>
+                <name>Multifuel Engine</name>
+                <name rating="5">Nanomaintenance System</name>
+                <name>Extreme Cold Adaptation</name>
+                <name>Space Adaptation</name>
+                <name>Special Armor Modification (Radiation)</name>
+                <name>Special Armor Modification (Insulation)</name>
+                <name>Special Armor Modification (Fire)</name>
+                <name>Glide Package</name>
+                <name rating="3">Anti-Theft System</name>
+                <name rating="10">Personal Armor</name>
+
+                <name>Missile Defense System</name>
+                <name>AEGIS</name>
+                <name>Search Radar</name>
+                <name rating="6">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+
+
+            </mods>
+            <seats>10</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Internal</visibility>
+                    <allowedweapons>Ares Medusa Vehicle PD Laser</allowedweapons>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Concealed</visibility>
+                    <allowedweapons>Medium Hardpoint</allowedweapons>
+                </weaponmount>
+
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+
+            </weaponmounts>
+            <weapons>
+                <weapon>
+                    <name>Ares Medusa Vehicle PD Laser</name>
+                </weapon>
+                <weapon>
+                    <name>Medium Hardpoint</name>
+                </weapon>
+
+            </weapons>
+
+        </vehicle>
+        <vehicle>
+            <id>b258d308-69b4-4f0e-a2e2-92fd1bbad35d</id>
+            <name>GTI Revolution (Wayfarer)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>5</accel>
+            <armor>22</armor>
+            <avail>56F</avail>
+            <body>26</body>
+            <category>Gravdrive</category>
+            <cost>3500000</cost>
+            <handling>6</handling>
+            <pilot>7</pilot>
+            <sensor>8</sensor>
+            <speed>8</speed>
+            <powertrainmodslots>4</powertrainmodslots>
+            <bodymodslots>4</bodymodslots>
+            <protectionmodslots>4</protectionmodslots>
+            <weaponmodslots>4</weaponmodslots>
+            <electromagneticmodslots>4</electromagneticmodslots>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>8</rating>
+                    <maxrating>8</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Landing Drone Rack (Small)</name>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Landing Drone Rack (Large)</name>
+                <name>Rigger Cocoon</name>
+                <name rating="6">Signature Masking</name>
+
+                <name>Valkyrie Module</name>
+                <name>SunCell</name>
+                <name>Improved Economy</name>
+                <name>Multifuel Engine</name>
+                <name rating="5">Nanomaintenance System</name>
+                <name>Extreme Cold Adaptation</name>
+                <name>Space Adaptation</name>
+                <name>Special Armor Modification (Radiation)</name>
+                <name>Special Armor Modification (Insulation)</name>
+                <name>Special Armor Modification (Fire)</name>
+                <name>Glide Package</name>
+                <name rating="3">Anti-Theft System</name>
+                <name rating="10">Personal Armor</name>
+
+                <name>Missile Defense System</name>
+                <name>AEGIS</name>
+                <name>Search Radar</name>
+                <name rating="6">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+
+            </mods>
+            <seats>15</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Primary</size>
+                    <visibility>Internal</visibility>
+                    <allowedweapons>Ares Fire Blossom AA Laser</allowedweapons>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Primary</size>
+                    <visibility>Concealed</visibility>
+                    <allowedweapons>Large Hardpoint</allowedweapons>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Primary</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+            </weaponmounts>
+            <weapons>
+                <weapon>
+                    <name>Ares Fire Blossom AA Laser</name>
+                </weapon>
+                <weapon>
+                    <name>Large Hardpoint</name>
+                </weapon>
+
+            </weapons>
+
+
+        </vehicle>
+
+        <vehicle>
+            <id>50610cdc-1d7c-4c3a-9c80-14ee6bfbd921</id>
+            <name>Sky Whale (Wayfarer)</name>
+            <page>60</page>
+            <source>SL</source>
+            <accel>2</accel>
+            <armor>14</armor>
+            <avail>42R</avail>
+            <body>14</body>
+            <category>Gravdrive</category>
+            <cost>1600000</cost>
+            <handling>4</handling>
+            <pilot>7</pilot>
+            <sensor>8</sensor>
+            <speed>2</speed>
+            <bodymodslots>4</bodymodslots>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>8</rating>
+                    <maxrating>8</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>Valkyrie Module</name>
+                <name>SunCell</name>
+                <name>Improved Economy</name>
+                <name>Multifuel Engine</name>
+                <name rating="5">Nanomaintenance System</name>
+                <name>Extreme Cold Adaptation</name>
+                <name>Space Adaptation</name>
+                <name>Special Armor Modification (Radiation)</name>
+                <name>Special Armor Modification (Insulation)</name>
+                <name>Special Armor Modification (Fire)</name>
+                <name>Glide Package</name>
+                <name rating="3">Anti-Theft System</name>
+                <name rating="10">Personal Armor</name>
+
+
+                <name>Missile Defense System</name>
+                <name>AEGIS</name>
+                <name>Search Radar</name>
+                <name rating="6">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+
+            </mods>
+            <seats>4</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Internal</visibility>
+                    <allowedweapons>Ares Medusa Vehicle PD Laser</allowedweapons>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Concealed</visibility>
+                    <allowedweapons>Medium Hardpoint</allowedweapons>
+                </weaponmount>
+            </weaponmounts>
+
+
+        </vehicle>
+
+        <vehicle>
+            <id>e9406609-b1db-4bf6-994f-eb7aea2ea707</id>
+            <name>Crotch Rocker (Wayfarer)</name>
+            <page>62</page>
+            <source>SL</source>
+            <accel>1/2</accel>
+            <armor>12</armor>
+            <avail>30R</avail>
+            <body>8</body>
+            <category>Bikes</category>
+            <cost>600000</cost>
+            <handling>6/4</handling>
+            <pilot>7</pilot>
+            <seats>1</seats>
+            <sensor>6</sensor>
+            <speed>1/2</speed>
+            <powertrainmodslots>4</powertrainmodslots>
+            <bodymodslots>4</bodymodslots>
+            <protectionmodslots>4</protectionmodslots>
+            <weaponmodslots>4</weaponmodslots>
+            <electromagneticmodslots>4</electromagneticmodslots>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>6</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Life Support</name>
+                <name>Rigger Interface</name>
+                <name>SunCell</name>
+                <name>Improved Economy</name>
+                <name>Multifuel Engine</name>
+                <name rating="5">Nanomaintenance System</name>
+                <name>Extreme Cold Adaptation</name>
+                <name>Space Adaptation</name>
+                <name>Special Armor Modification (Radiation)</name>
+                <name>Special Armor Modification (Insulation)</name>
+                <name>Special Armor Modification (Fire)</name>
+                <name>Glide Package</name>
+                <name rating="3">Anti-Theft System</name>
+                <name>Rigger Cocoon</name>
+                <name>Missile Defense System</name>
+            </mods>
+
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>Internal</visibility>
+                </weaponmount>
+            </weaponmounts>
+
+
+            <notes>The Speed and Accel are typically controlled by a governor
+                system. When disengaged, these Attributes both become 2.
+            </notes>
+        </vehicle>
+
+        <!-- Military Vehicles -->
+        <vehicle>
+            <id>bf9e6bbf-c2f4-4f9f-8733-0cf093222214</id>
+            <name>GMC Banshee (Military)</name>
+            <page>465</page>
+            <source>SR5</source>
+            <accel>4</accel>
+            <armor>14</armor>
+            <body>24</body>
+            <powertrainmodslots>-12</powertrainmodslots>
+            <protectionmodslots>-12</protectionmodslots>
+            <weaponmodslots>-12</weaponmodslots>
+            <bodymodslots>-12</bodymodslots>
+            <electromagneticmodslots>-12</electromagneticmodslots>
+            <cosmeticmodslots>-12</cosmeticmodslots>
+            <avail>24F</avail>
+            <category>Military Aircraft</category>
+            <cost>2500000</cost>
+            <handling>6</handling>
+            <pilot>4</pilot>
+            <sensor>6</sensor>
+            <speed>8</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>6</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="6">Milspec Plates</name>
+                <name rating="4">Grey Mana Shielding</name>
+                <name>Rigger Cocoon</name>
+                <name>Rigger Cocoon</name>
+                <name>Copilot Station</name>
+                <name rating="4">Countermeasure Suite</name>
+                <name>Ejection seat</name>
+                <name>Ejection seat</name>
+                <name>Battletac System</name>
+                <name>Search LIDAR</name>
+                <name rating="2">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+
+                <name>MIL-STD (air)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="2">Life Support</name>
+                <weaponmounts>
+                    <weaponmount>
+                        <control>Remote</control>
+                        <flexibility>Flexible</flexibility>
+                        <size>Superheavy</size>
+                        <visibility>External</visibility>
+                    </weaponmount>
+                    <weaponmount>
+                        <control>Remote</control>
+                        <flexibility>Fixed</flexibility>
+                        <size>Heavy</size>
+                        <visibility>External</visibility>
+                    </weaponmount>
+                    <weaponmount>
+                        <control>Remote</control>
+                        <flexibility>Fixed</flexibility>
+                        <size>Heavy</size>
+                        <visibility>External</visibility>
+                    </weaponmount>
+                </weaponmounts>
+            </mods>
+            <seats>12</seats>
+        </vehicle>
+        <vehicle>
+            <id>b614c9b0-414e-437a-874c-5cd02687dbba</id>
+            <name>GMC Gryphon (Military)</name>
+            <page>103</page>
+            <source>R5</source>
+            <accel>7</accel>
+            <armor>24</armor>
+            <avail>28F</avail>
+            <body>24</body>
+            <powertrainmodslots>-12</powertrainmodslots>
+            <protectionmodslots>-12</protectionmodslots>
+            <weaponmodslots>-12</weaponmodslots>
+            <bodymodslots>-12</bodymodslots>
+            <electromagneticmodslots>-12</electromagneticmodslots>
+            <cosmeticmodslots>-12</cosmeticmodslots>
+            <category>Military Aircraft</category>
+            <cost>3200000</cost>
+            <handling>5</handling>
+            <pilot>4</pilot>
+            <sensor>5</sensor>
+            <speed>8</speed>
+            <seats>2</seats>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>5</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="8">Milspec Plates</name>
+                <name rating="5">Grey Mana Shielding</name>
+                <name>Rigger Cocoon</name>
+                <name>Rigger Cocoon</name>
+                <name>Copilot Station</name>
+                <name rating="6">Countermeasure Suite</name>
+                <name>AEGIS</name>
+                <name>Ejection seat</name>
+                <name>Ejection seat</name>
+                <name>Battletac System</name>
+                <name>Search LIDAR</name>
+                <name rating="3">Advanced Targeting</name>
+                <name rating="2">Active Fire Control</name>
+
+                <name>MIL-STD (air)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="2">Life Support</name>
+            </mods>
+
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+
+
+        <vehicle>
+            <id>65e088ca-9887-4056-872e-bc13287b3c30</id>
+            <name>Malevolent (Military)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>22</armor>
+            <avail>36R</avail>
+            <body>16</body>
+            <powertrainmodslots>-8</powertrainmodslots>
+            <protectionmodslots>-8</protectionmodslots>
+            <weaponmodslots>-8</weaponmodslots>
+            <bodymodslots>-8</bodymodslots>
+            <electromagneticmodslots>-8</electromagneticmodslots>
+            <cosmeticmodslots>-8</cosmeticmodslots>
+            <category>Military Aircraft</category>
+            <cost>2500000</cost>
+            <handling>4</handling>
+            <pilot>5</pilot>
+            <sensor>3</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="6">Milspec Plates</name>
+                <name rating="6">Grey Mana Shielding</name>
+                <name>Rigger Cocoon</name>
+                <name>Rigger Cocoon</name>
+                <name>Copilot Station</name>
+                <name>Ejection seat</name>
+                <name>Ejection seat</name>
+                <name rating="4">Countermeasure Suite</name>
+                <name rating="2">Signature Masking</name>
+
+
+                <name>Battletac System</name>
+                <name>Search LIDAR</name>
+                <name rating="4">Advanced Targeting</name>
+                <name rating="2">Active Fire Control</name>
+
+
+                <name>MIL-STD (air)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="2">Life Support</name>
+            </mods>
+            <seats>12</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+
+        <vehicle>
+            <id>38c50a27-b32c-4385-95ce-4958d213cd32</id>
+            <name>GTI Revolution (Military)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>5</accel>
+            <armor>23</armor>
+            <avail>50F</avail>
+            <body>26</body>
+            <powertrainmodslots>-13</powertrainmodslots>
+            <protectionmodslots>-13</protectionmodslots>
+            <weaponmodslots>-13</weaponmodslots>
+            <bodymodslots>-13</bodymodslots>
+            <electromagneticmodslots>-13</electromagneticmodslots>
+            <cosmeticmodslots>-13</cosmeticmodslots>
+            <category>Military Aircraft</category>
+            <cost>4600000</cost>
+            <handling>6</handling>
+            <pilot>4</pilot>
+            <sensor>6</sensor>
+            <speed>8</speed>
+            <powertrainmodslots>4</powertrainmodslots>
+            <bodymodslots>4</bodymodslots>
+            <protectionmodslots>4</protectionmodslots>
+            <weaponmodslots>4</weaponmodslots>
+            <electromagneticmodslots>4</electromagneticmodslots>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>6</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="7">Milspec Plates</name>
+                <name rating="6">Grey Mana Shielding</name>
+                <name>Rigger Cocoon</name>
+                <name>Rigger Cocoon</name>
+                <name>EWO Station</name>
+
+                <name>Ejection seat</name>
+                <name>Ejection seat</name>
+                <name rating="6">Countermeasure Suite</name>
+                <name rating="4">Signature Masking</name>
+
+                <name>Battletac System</name>
+                <name>Search LIDAR</name>
+                <name rating="6">Advanced Targeting</name>
+                <name rating="2">Active Fire Control</name>
+
+
+                <name>MIL-STD (air)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="2">Life Support</name>
+            </mods>
+            <seats>15</seats>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+
+        <vehicle>
+            <id>76ee30e1-d331-429e-abe7-ebd897dd6a75</id>
+            <name>Aztechnology Agular GX-2 (Military)</name>
+            <page>97</page>
+            <source>R5</source>
+            <accel>5</accel>
+            <armor>18</armor>
+            <avail>28F</avail>
+            <body>20</body>
+            <powertrainmodslots>-10</powertrainmodslots>
+            <protectionmodslots>-10</protectionmodslots>
+            <weaponmodslots>-10</weaponmodslots>
+            <bodymodslots>-10</bodymodslots>
+            <electromagneticmodslots>-10</electromagneticmodslots>
+            <cosmeticmodslots>-10</cosmeticmodslots>
+            <category>Military Aircraft</category>
+            <cost>1100000</cost>
+            <handling>5</handling>
+            <pilot>4</pilot>
+            <sensor>5</sensor>
+            <speed>7</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>5</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="4">Milspec Plates</name>
+                <name rating="2">Grey Mana Shielding</name>
+                <name>Rigger Cocoon</name>
+                <name>Rigger Cocoon</name>
+                <name>Copilot Station</name>
+                <name>Battletac System</name>
+                <name rating="3">Countermeasure Suite</name>
+                <name>Ejection seat</name>
+                <name>Ejection seat</name>
+                <name>Landing Drone Rack (Medium)</name>
+                <name>Landing Drone Rack (Medium)</name>
+
+                <name>Search LIDAR</name>
+                <name rating="2">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+
+                <name>MIL-STD (air)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="2">Life Support</name>
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+
+            <seats>2</seats>
+        </vehicle>
+
+        <vehicle>
+            <id>8e137526-17e6-4cc3-b361-4efce1cd0f9f</id>
+            <name>Aztechnology Agular GX-3AT (Military)</name>
+            <page>97</page>
+            <source>R5</source>
+            <accel>4</accel>
+            <armor>20</armor>
+            <avail>28F</avail>
+            <body>22</body>
+            <powertrainmodslots>-11</powertrainmodslots>
+            <protectionmodslots>-11</protectionmodslots>
+            <weaponmodslots>-11</weaponmodslots>
+            <bodymodslots>-11</bodymodslots>
+            <electromagneticmodslots>-11</electromagneticmodslots>
+            <cosmeticmodslots>-11</cosmeticmodslots>
+            <category>Military Aircraft</category>
+            <cost>1250000</cost>
+            <handling>4</handling>
+            <pilot>4</pilot>
+            <sensor>4</sensor>
+            <speed>6</speed>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>4</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="4">Milspec Plates</name>
+                <name rating="2">Grey Mana Shielding</name>
+                <name>Ejection seat</name>
+                <name>Ejection seat</name>
+                <name>Rigger Cocoon</name>
+                <name>Rigger Cocoon</name>
+                <name>Battletac System</name>
+                <name>Copilot Station</name>
+                <name rating="1">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+
+                <name>MIL-STD (air)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="2">Life Support</name>
+            </mods>
+
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+
+            <seats>10</seats>
+        </vehicle>
+
+        <vehicle>
+            <id>93a36884-b130-4833-b555-94a2717bbf06</id>
+            <name>Ares KN-Y2: Deimos (Huge, Military)</name>
+            <page>144</page>
+            <source>R5</source>
+            <accel>1</accel>
+            <armor>18</armor>
+            <avail>20F</avail>
+            <body>6</body>
+            <category>Drones: Huge</category>
+            <cost>220000</cost>
+            <handling>3</handling>
+            <pilot>5</pilot>
+            <sensor>3</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear rating="5">[Weapon] Targeting Autosoft</gear>
+                <gear>Smartsoft</gear>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <modslots>0</modslots>
+            <mods>
+
+                <name rating="2">Milspec Plates</name>
+                <name rating="3">Grey Mana Shielding</name>
+                <name>Battletac System</name>
+                <name>Search LIDAR</name>
+                <name rating="3">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+                <name>MIL-STD (ground)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+        <vehicle>
+            <id>d15dcf2a-e3d5-44ee-981e-947a1da12520</id>
+            <name>Ares KN-Y1: Phobos (Huge, Military)</name>
+            <page>144</page>
+            <source>R5</source>
+            <accel>1</accel>
+            <armor>18</armor>
+            <avail>16F</avail>
+            <body>6</body>
+            <category>Drones: Huge</category>
+            <cost>250000</cost>
+            <handling>3</handling>
+            <pilot>5</pilot>
+            <sensor>3</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear rating="5">[Weapon] Targeting Autosoft</gear>
+                <gear>Smartsoft</gear>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <modslots>0</modslots>
+            <mods>
+                <name rating="2">Milspec Plates</name>
+                <name rating="3">Grey Mana Shielding</name>
+                <name>Battletac System</name>
+                <name>Search LIDAR</name>
+                <name rating="3">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+                <name>MIL-STD (ground)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+        <vehicle>
+            <id>82dda345-2a9f-4d56-aff1-686f5789937d</id>
+            <name>Ares KN-Y4: Eris (Huge, Military)</name>
+            <page>144</page>
+            <source>R5</source>
+            <accel>1</accel>
+            <armor>18</armor>
+            <avail>24F</avail>
+            <body>6</body>
+            <category>Drones: Huge</category>
+            <cost>270000</cost>
+            <handling>3</handling>
+            <pilot>5</pilot>
+            <sensor>3</sensor>
+            <speed>2</speed>
+            <gears>
+                <gear rating="5">[Weapon] Targeting Autosoft</gear>
+                <gear>Smartsoft</gear>
+                <gear rating="6">Jammer, Area</gear>
+                <gear rating="6">Jammer, Directional</gear>
+                <gear rating="5">Electronic Warfare Autosoft</gear>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>6</maxrating>
+                </gear>
+            </gears>
+            <modslots>0</modslots>
+            <mods>
+                <name rating="2">Milspec Plates</name>
+                <name rating="3">Grey Mana Shielding</name>
+                <name>Battletac System</name>
+                <name>Search LIDAR</name>
+                <name rating="3">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+                <name>MIL-STD (ground)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="5">IEWS</name>
+
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy (Drone)</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+
+
+        <vehicle>
+            <id>9cc52f44-1905-45e4-bf9e-d74dc1d065d9</id>
+            <name>BMP-3</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>4</accel>
+            <armor>18</armor>
+            <avail>18F</avail>
+            <body>22</body>
+            <powertrainmodslots>-16</powertrainmodslots>
+            <protectionmodslots>-16</protectionmodslots>
+            <weaponmodslots>-16</weaponmodslots>
+            <bodymodslots>-16</bodymodslots>
+            <electromagneticmodslots>-16</electromagneticmodslots>
+            <cosmeticmodslots>-16</cosmeticmodslots>
+            <category>Military Groundcraft</category>
+            <cost>230000</cost>
+            <handling>4</handling>
+            <pilot>0</pilot>
+            <sensor>1</sensor>
+            <speed>3</speed>
+            <seats>4</seats>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>1</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="1">Advanced Targeting</name>
+                <name rating="6">Directional Armor</name>
+                <name>Active Protection System</name>
+                <name>Network Incompatible</name>
+
+                <name>MIL-STD (ground)</name>
+                <name>Obsolete Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="1">Life Support</name>
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Manual</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Manual</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Manual</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Manual</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Manual</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+            <weapons>
+                <weapon>
+                    <name>Light Cannon(P)</name>
+                </weapon>
+                <weapon>
+                    <name>30mm Autocannon(P)</name>
+                </weapon>
+                <weapon>
+                    <name>M240</name>
+                </weapon>
+                <weapon>
+                    <name>M240</name>
+                </weapon>
+                <weapon>
+                    <name>M240</name>
+                </weapon>
+            </weapons>
+        </vehicle>
+
+        <vehicle>
+            <id>da56d836-b73f-4ff4-b83f-d7ff90c9c706</id>
+            <name>M1A4 Abrams</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>25</armor>
+            <avail>24F</avail>
+            <body>30</body>
+            <powertrainmodslots>-22</powertrainmodslots>
+            <protectionmodslots>-22</protectionmodslots>
+            <weaponmodslots>-22</weaponmodslots>
+            <bodymodslots>-22</bodymodslots>
+            <electromagneticmodslots>-22</electromagneticmodslots>
+            <cosmeticmodslots>-22</cosmeticmodslots>
+            <category>Military Groundcraft</category>
+            <cost>575000</cost>
+            <handling>2</handling>
+            <pilot>0</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <seats>4</seats>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+
+                <name rating="1">Advanced Targeting</name>
+                <name rating="10">Directional Armor</name>
+                <name>Active Protection System</name>
+                <name>Network Incompatible</name>
+                <name rating="7">Milspec Plates</name>
+                <name rating="3">Smart Armor</name>
+                <name rating="8">Redundant Process Manufacturing</name>
+                <name rating="1">Autoloader</name>
+
+                <name>MIL-STD (ground)</name>
+                <name>Obsolete Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="1">Life Support</name>
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Primary</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+
+            </weaponmounts>
+            <weapons>
+                <weapon>
+                    <name>Tank Cannon(P)</name>
+                </weapon>
+
+                <weapon>
+                    <name>M2HB</name>
+                </weapon>
+                <weapon>
+                    <name>M240</name>
+                </weapon>
+                <weapon>
+                    <name>M240</name>
+                </weapon>
+            </weapons>
+        </vehicle>
+
+
+        <vehicle>
+            <id>8c64d0d7-8ce8-4916-90a5-552cf22748ea</id>
+            <name>M2A4 Bradley</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>1</accel>
+            <armor>20</armor>
+            <avail>22F</avail>
+            <body>25</body>
+            <powertrainmodslots>-18</powertrainmodslots>
+            <protectionmodslots>-18</protectionmodslots>
+            <weaponmodslots>-18</weaponmodslots>
+            <bodymodslots>-18</bodymodslots>
+            <electromagneticmodslots>-18</electromagneticmodslots>
+            <cosmeticmodslots>-18</cosmeticmodslots>
+            <category>Military Groundcraft</category>
+            <cost>325000</cost>
+            <handling>2</handling>
+            <pilot>0</pilot>
+            <sensor>2</sensor>
+            <speed>3</speed>
+            <seats>9</seats>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>2</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="1">Advanced Targeting</name>
+                <name rating="6">Directional Armor</name>
+                <name rating="3">Smart Armor</name>
+                <name rating="3">Milspec Plates</name>
+                <name>Active Protection System</name>
+                <name>Network Incompatible</name>
+
+                <name>MIL-STD (ground)</name>
+                <name>Obsolete Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="1">Life Support</name>
+
+                <name>Gun Port</name>
+                <name>Gun Port</name>
+                <name>Gun Port</name>
+                <name>Gun Port</name>
+
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+            <weapons>
+                <weapon>
+                    <name>25mm Autocannon(P)</name>
+                </weapon>
+                <weapon>
+                    <name>TOW Launcher</name>
+                </weapon>
+                <weapon>
+                    <name>M240</name>
+                </weapon>
+            </weapons>
+        </vehicle>
+
+
+        <vehicle>
+            <id>d3eb1e9a-5782-4b7e-8208-4799dfa02353</id>
+            <name>M1126A2 Stryker</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>3</accel>
+            <armor>15</armor>
+            <avail>12R</avail>
+            <body>16</body>
+            <powertrainmodslots>-12</powertrainmodslots>
+            <protectionmodslots>-12</protectionmodslots>
+            <weaponmodslots>-12</weaponmodslots>
+            <bodymodslots>-12</bodymodslots>
+            <electromagneticmodslots>-12</electromagneticmodslots>
+            <cosmeticmodslots>-12</cosmeticmodslots>
+            <category>Military Groundcraft</category>
+            <cost>125000</cost>
+            <handling>4</handling>
+            <pilot>0</pilot>
+            <sensor>1</sensor>
+            <speed>4</speed>
+            <seats>11</seats>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>1</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="2">Directional Armor</name>
+                <name rating="2">Milspec Plates</name>
+                <name rating="3">Blast Shielding</name>
+                <name>Network Incompatible</name>
+
+                <name>MIL-STD (ground)</name>
+                <name>Obsolete Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="1">Life Support</name>
+
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+            <weapons>
+                <weapon>
+                    <name>M2HB</name>
+                </weapon>
+            </weapons>
+        </vehicle>
+
+
+        <vehicle>
+            <id>e40d94e4-6c56-4856-b8ae-acacfd495469</id>
+            <name>M1128A2 Stryker MGS</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>3</accel>
+            <armor>17</armor>
+            <avail>22F</avail>
+            <body>16</body>
+            <powertrainmodslots>-12</powertrainmodslots>
+            <protectionmodslots>-12</protectionmodslots>
+            <weaponmodslots>-12</weaponmodslots>
+            <bodymodslots>-12</bodymodslots>
+            <electromagneticmodslots>-12</electromagneticmodslots>
+            <cosmeticmodslots>-12</cosmeticmodslots>
+            <category>Military Groundcraft</category>
+            <cost>255000</cost>
+            <handling>3</handling>
+            <pilot>0</pilot>
+            <sensor>1</sensor>
+            <speed>4</speed>
+            <seats>3</seats>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>1</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="4">Directional Armor</name>
+                <name rating="3">Blast Shielding</name>
+                <name>Network Incompatible</name>
+                <name rating="1">Autoloader</name>
+                <name rating="2">Advanced Targeting</name>
+
+                <name>MIL-STD (ground)</name>
+                <name>Obsolete Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="1">Life Support</name>
+
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Flexible</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+
+            </weaponmounts>
+            <weapons>
+                <weapon>
+                    <name>Light Cannon(P)</name>
+                </weapon>
+                <weapon>
+                    <name>M2HB</name>
+                </weapon>
+                <weapon>
+                    <name>M240</name>
+                </weapon>
+            </weapons>
+        </vehicle>
+
+
+        <vehicle>
+            <id>82356d0b-f2fd-4acb-bbe2-a3873bbce51b</id>
+            <name>Mitsuhama Okami</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>3</accel>
+            <armor>25</armor>
+            <avail>24F</avail>
+            <body>24</body>
+            <powertrainmodslots>-12</powertrainmodslots>
+            <protectionmodslots>-12</protectionmodslots>
+            <weaponmodslots>-12</weaponmodslots>
+            <bodymodslots>-12</bodymodslots>
+            <electromagneticmodslots>-12</electromagneticmodslots>
+            <cosmeticmodslots>-12</cosmeticmodslots>
+            <category>Military Groundcraft</category>
+            <cost>750000</cost>
+            <handling>4</handling>
+            <pilot>2</pilot>
+            <sensor>3</sensor>
+            <speed>3</speed>
+
+            <seats>10</seats>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>3</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="5">Directional Armor</name>
+                <name rating="8">Milspec Plates</name>
+                <name rating="4">Smart Armor</name>
+                <name rating="2">FAB Cladding</name>
+
+                <name>Rigger Cocoon</name>
+                <name>Rigger Cocoon</name>
+                <name>Copilot Station</name>
+                <name>Missile Defense System</name>
+
+                <name>Battletac System</name>
+                <name>Search LIDAR</name>
+                <name rating="2">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+                <name>MIL-STD (ground)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="2">Life Support</name>
+
+                <name>Gun Port</name>
+                <name>Gun Port</name>
+                <name>Gun Port</name>
+                <name>Gun Port</name>
+
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Superheavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+            </weaponmounts>
+        </vehicle>
+
+
+        <vehicle>
+            <id>9edd8be1-3caa-4bc0-b6a0-6e727cd812f0</id>
+            <name>Aztechnology Lobo Tank Destroyer</name>
+            <page>1</page>
+            <source>4PR</source>
+            <accel>2</accel>
+            <armor>24</armor>
+            <avail>28F</avail>
+            <body>20</body>
+            <powertrainmodslots>-10</powertrainmodslots>
+            <protectionmodslots>-10</protectionmodslots>
+            <weaponmodslots>-10</weaponmodslots>
+            <bodymodslots>-10</bodymodslots>
+            <electromagneticmodslots>-10</electromagneticmodslots>
+            <cosmeticmodslots>-10</cosmeticmodslots>
+            <category>Military Aircraft</category>
+            <cost>2300000</cost>
+            <handling>5</handling>
+            <pilot>2</pilot>
+            <sensor>4</sensor>
+            <speed>2</speed>
+
+            <seats>2</seats>
+            <gears>
+                <gear>
+                    <name>Sensor Array</name>
+                    <rating>4</rating>
+                    <maxrating>7</maxrating>
+                </gear>
+            </gears>
+            <mods>
+                <name rating="8">Directional Armor</name>
+                <name rating="6">Milspec Plates</name>
+                <name rating="2">FAB Cladding</name>
+
+                <name>Rigger Cocoon</name>
+                <name>Rigger Cocoon</name>
+                <name>Copilot Station</name>
+
+
+                <name>Battletac System</name>
+                <name>Search LIDAR</name>
+                <name rating="2">Advanced Targeting</name>
+                <name rating="1">Active Fire Control</name>
+                <name rating="1">Autoloader</name>
+
+
+                <name>MIL-STD (air)</name>
+                <name>Military</name>
+                <name>Rigger Interface</name>
+                <name>Milspec Frame</name>
+                <name>Milspec Controls</name>
+                <name rating="2">Life Support</name>
+
+
+            </mods>
+            <weaponmounts>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Primary</size>
+                    <visibility>External</visibility>
+                </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                    <mods>
+                        <mod>Ammo Bin</mod>
+                    </mods>
+                </weaponmount>
+
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Turret</flexibility>
+                    <size>Heavy</size>
+                    <visibility>External</visibility>
+                    <mods>
+                        <mod>Ammo Bin</mod>
+                    </mods>
+                </weaponmount>
+
+            </weaponmounts>
+        </vehicle>
+
+
+    </vehicles>
+    <mods>
+        <mod>
+            <id>f78d7330-a71d-4aa2-bea9-e741ed5561e9</id>
+            <name>Ejection seat</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>8R</avail>
+            <category>Protection</category>
+            <cost>750</cost>
+            <rating>0</rating>
+            <slots>1</slots>
+            <required>
+                <vehicledetails>
+                    <OR>
+                        <category>Bikes</category>
+                        <category>Cars</category>
+                        <category>Trucks</category>
+                        <category>Municipal/Construction</category>
+                        <category>Corpsec/Police/Military</category>
+                        <category>Boats</category>
+                        <category>Submarines</category>
+                        <category>Fixed-Wing Aircraft</category>
+                        <category>LTAV</category>
+                        <category>Rotorcraft</category>
+                        <category>VTOL/VSTOL</category>
+                        <category>Military Groundcraft</category>
+                        <category>Military Aircraft</category>
+
+                    </OR>
+                </vehicledetails>
+            </required>
+        </mod>
+        <mod>
+            <id>6e0c3052-86d9-42a3-a14e-498d4713b863</id>
+            <name>Secondary Propulsion (Vector Thrust, LAV)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>14R</avail>
+            <category>Powertrain</category>
+            <cost>number(Body = 0) * 4500 + Body * 9000</cost>
+            <rating>0</rating>
+            <slots>10</slots>
+        </mod>
+        <mod>
+            <id>8bf5c081-2005-4602-8c29-d7210e5c54fb</id>
+            <name>Secondary Propulsion (Wheeled)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>6</avail>
+            <category>Powertrain</category>
+            <cost>number(Body = 0) * 500 + Body * 1000</cost>
+            <rating>0</rating>
+            <slots>4</slots>
+        </mod>
+        <mod>
+            <id>27ba042f-b3da-4426-9725-e27c77f46bd0</id>
+            <name>Secondary Propulsion (Winged)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>10R</avail>
+            <category>Powertrain</category>
+            <cost>number(Body = 0) * 200 + Body * 4000</cost>
+            <rating>0</rating>
+            <slots>8</slots>
+        </mod>
+        <mod>
+            <id>cb1fbeaa-78a7-4be0-8e3c-773057ea2b85</id>
+            <name>Secondary Propulsion (Gravdrive)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>36R</avail>
+            <category>Powertrain</category>
+            <cost>number(Body = 0) * 12500 + Body * 25000</cost>
+            <rating>0</rating>
+            <slots>8</slots>
+        </mod>
+        <mod>
+            <id>beacb326-e9ea-4231-91f1-0308d8d32bba</id>
+            <name>Engine Replacement (Gravdrive)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>36R</avail>
+            <category>Powertrain</category>
+            <cost>450000</cost>
+            <rating>0</rating>
+            <slots>0</slots>
+            <required>
+                <vehicledetails>
+                    <OR>
+                        <category>VTOL/VSTOL</category>
+                        <category>Fixed-Wing Aircraft</category>
+                    </OR>
+                </vehicledetails>
+            </required>
+        </mod>
+        <mod>
+            <id>2f1c7335-c2a0-4b62-89bc-da436b269729</id>
+            <name>Self Built (Body)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Powertrain</category>
+            <cost>Variable(0-5000000)</cost>
+            <rating>body</rating>
+            <slots>-Rating</slots>
+            <required>
+                <oneof>
+                    <quality>Mobile Architect</quality>
+                    <quality>It Just Has To Fit</quality>
+                </oneof>
+            </required>
+        </mod>
+
+        <mod>
+            <id>11d128bf-8ea6-42f7-a836-254f511541cf</id>
+            <name>Self Built (Electronics)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Electronics</category>
+            <cost>Variable(0-5000000)</cost>
+            <rating>body</rating>
+            <slots>-Rating</slots>
+            <required>
+                <oneof>
+                    <quality>Armaments Expert</quality>
+                </oneof>
+            </required>
+        </mod>
+
+        <mod>
+            <id>ef2a20c5-c42f-4bfb-9c55-8cebc28c292c</id>
+            <name>Self Built (Weapons)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Weapons</category>
+            <cost>Variable(0-5000000)</cost>
+            <rating>body</rating>
+            <slots>-Rating</slots>
+            <required>
+                <oneof>
+                    <quality>Armaments Expert</quality>
+                </oneof>
+            </required>
+        </mod>
+
+
+        <mod>
+            <id>0e6bd2ca-e369-45e8-9593-b78816e0f87f</id>
+            <name>Grey Mana Shielding</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>Rating * 4</avail>
+            <category>Protection</category>
+            <cost>FixedValues(Rating * 2000,Rating * 2000,Rating * 2000,Rating * 4000,Rating * 4000,Rating * 4000)
+            </cost>
+            <rating>6</rating>
+            <slots>Rating</slots>
+        </mod>
+        <mod>
+            <id>82aa2896-205c-4d4f-a254-c69522ea01c1</id>
+            <name>Milspec Frame</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>16F</avail>
+            <category>Protection</category>
+            <cost>30000</cost>
+            <rating>0</rating>
+            <slots>2</slots>
+        </mod>
+        <mod>
+            <id>877bc5c8-ad37-4401-83c7-ae3eba2ea20d</id>
+            <name>Mage Port</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>12R</avail>
+            <category>Weapons</category>
+            <cost>8000</cost>
+            <rating>0</rating>
+            <slots>1</slots>
+        </mod>
+        <mod>
+            <id>0a1cbc69-94ad-4424-a3dc-fb278ef67c8a</id>
+            <name>ECCM</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>(Rating * 3)F</avail>
+            <category>Electromagnetic</category>
+            <cost>Rating * 2000</cost>
+            <rating>6</rating>
+            <slots>2</slots>
+        </mod>
+        <mod>
+            <id>fdd69c25-3b4f-428b-9e4f-1776c65bac6e</id>
+            <name>Milspec Plates</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>24F</avail>
+            <category>Protection</category>
+            <cost>Rating * 20000</cost>
+            <rating>ceiling(Body *0.33)</rating>
+            <slots>Rating</slots>
+            <bonus>
+                <armor>Rating</armor>
+            </bonus>
+            <forbidden>
+                <vehicledetails>
+                    <name>Ares Shadowdancer Armor</name>
+                </vehicledetails>
+            </forbidden>
+        </mod>
+        <mod>
+            <id>6cd81699-6940-48de-a383-89a232c7673b</id>
+            <name>Reinforced Frame</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>Rating * 5</avail>
+            <category>Protection</category>
+            <cost>Rating * 5000</cost>
+            <rating>3</rating>
+            <slots>Rating</slots>
+        </mod>
+        <mod>
+            <id>3f9c6d0f-03e2-4453-88b0-1669d8202ea0</id>
+            <name>Shadowdancer Heavy Equipment Mount</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>24F</avail>
+            <category>Weapons</category>
+            <cost>5000</cost>
+            <rating>0</rating>
+            <slots>0</slots>
+            <vehicledetails>
+                <name>Ares Shadowdancer Armor</name>
+            </vehicledetails>
+            <notes>Allows one-handed operation of a weapon of medium machine gun/sniper rifle size or smaller. Can have
+                1 per arm.
+            </notes>
+        </mod>
+
+        <mod>
+            <id>7a6ffb15-814b-47e6-a5e9-3dd19b840f75</id>
+            <name>Living Space (Squatter)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>500</cost>
+            <rating>0</rating>
+            <slots>2</slots>
+            <bonus>
+                <seats>-1</seats>
+            </bonus>
+        </mod>
+        <mod>
+            <id>50725bdd-7ee4-4e59-9d1a-b0d2baed5c08</id>
+            <name>Living Space (Low)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>2000</cost>
+            <rating>0</rating>
+            <slots>4</slots>
+            <bonus>
+                <seats>-2</seats>
+            </bonus>
+        </mod>
+        <mod>
+            <id>aa52ac79-fb88-41bb-b376-e636ab4fbae3</id>
+            <name>Living Space (Middle)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>2</avail>
+            <category>Body</category>
+            <cost>5000</cost>
+            <rating>0</rating>
+            <slots>6</slots>
+            <bonus>
+                <seats>-3</seats>
+            </bonus>
+        </mod>
+        <mod>
+            <id>afffc5d4-9cdd-4bf9-8494-029e9a996d28</id>
+            <name>Living Space (High)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>8</avail>
+            <category>Body</category>
+            <cost>10000</cost>
+            <rating>0</rating>
+            <slots>8</slots>
+            <bonus>
+                <seats>-4</seats>
+            </bonus>
+        </mod>
+        <mod>
+            <id>fd18596b-e26d-44f2-8dc2-8555fc5ea8e2</id>
+            <name>Living Space (Luxury)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>16</avail>
+            <category>Body</category>
+            <cost>100000</cost>
+            <rating>0</rating>
+            <slots>10</slots>
+            <bonus>
+                <seats>-5</seats>
+            </bonus>
+
+        </mod>
+        <mod>
+            <id>1ca1e8f7-bb12-4280-9bc5-7ecdb12f78b6</id>
+            <name>Mobile Architect Seats</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Powertrain</category>
+            <cost>0</cost>
+            <rating>5</rating>
+            <slots>0</slots>
+            <bonus>
+                <seats>+Rating</seats>
+            </bonus>
+            <required>
+                <oneof>
+                    <quality>Mobile Architect</quality>
+                </oneof>
+            </required>
+        </mod>
+        <mod>
+            <id>c507a5c6-4c9b-4e45-92cf-c7bcb4a47a97</id>
+            <name>Self built (PowerTrain)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>Variable(0-5000000)</cost>
+            <rating>body</rating>
+            <slots>-Rating</slots>
+            <required>
+                <oneof>
+                    <quality>It Just Has To Fit</quality>
+                </oneof>
+            </required>
+        </mod>
+
+        <mod>
+            <id>6ecfe192-aeb5-4a02-be3a-e6a984e6ffd8</id>
+            <name>Recertified (Bod+arm)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>0</cost>
+            <bonus>
+                <body>-2</body>
+                <armor>-2</armor>
+            </bonus>
+        </mod>
+        <mod>
+            <id>4d60f1b9-5a11-4b95-9e93-8a10ca3e975a</id>
+            <name>Recertified (Attributes)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>0</cost>
+            <bonus>
+                <speed>-1</speed>
+                <accel>-1</accel>
+                <handling>-1</handling>
+                <pilot>-1</pilot>
+                <seats>-1</seats>
+                <sensor>-1</sensor>
+            </bonus>
+        </mod>
+        <mod>
+            <id>15a29562-bfd3-4cc3-905d-2b38a05adb1e</id>
+            <name>Recertified (Manual)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>0</cost>
+        </mod>
+        <mod>
+            <id>0457f598-4517-4842-a030-ab01f552e6a4</id>
+            <name>Recertified (Exterior)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>0</cost>
+        </mod>
+
+        <mod>
+            <id>3d7ad647-6b1a-44a6-889b-f2ffcf03981f</id>
+            <name>Lower Body(DIY Engineer)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <rating>Body</rating>
+            <category>Body</category>
+            <body>-Rating</body>
+            <cost>0</cost>
+            <required>
+                <oneof>
+                    <quality>DIY Engineer</quality>
+                </oneof>
+            </required>
+
+        </mod>
+        <mod>
+            <id>ac011229-8c8c-463c-82eb-891299e9a30f</id>
+            <name>Structural integrity</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>Rating * 6</avail>
+            <rating>ceiling(Body *0.25)</rating>
+            <category>Body</category>
+            <slots>Rating * 2</slots>
+            <cost>Rating * 6000</cost>
+            <forbidden>
+                <oneof>
+                    <vehicledetails>
+                        <body operation="greaterthanequals">30</body>
+                    </vehicledetails>
+
+                    <vehicledetails>
+                        <name>Ares Shadow Strider</name>
+                    </vehicledetails>
+                </oneof>
+            </forbidden>
+            <bonus>
+                <body>+Rating</body>
+                <powertrainmodslots>-Rating</powertrainmodslots>
+                <bodymodslots>-Rating</bodymodslots>
+                <protectionmodslots>-Rating</protectionmodslots>
+                <weaponmodslots>-Rating</weaponmodslots>
+                <electromagneticmodslots>-Rating</electromagneticmodslots>
+                <cosmeticmodslots>-Rating</cosmeticmodslots>
+            </bonus>
+        </mod>
+
+        <mod>
+            <id>d911ae20-cdc6-4162-a715-9f989fc93e40</id>
+            <name>MIL-STD (air)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>+5</avail>
+
+            <category>Powertrain</category>
+            <slots>0</slots>
+            <cost>Body*Body*2500</cost>
+        </mod>
+        <mod>
+            <id>3851c502-7f54-4cb8-863c-fb84c9c69a4d</id>
+            <name>MIL-STD (ground)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>+5</avail>
+            <category>Powertrain</category>
+            <slots>0</slots>
+            <cost>Body*Body*250</cost>k
+        </mod>
+
+        <mod>
+            <id>1a1e5dff-5c19-4f2b-9811-ff9ffe8574ca</id>
+            <name>Smart Armor</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>Rating * 3</avail>
+            <rating>6</rating>
+            <category>Protection</category>
+            <slots>Rating * 3</slots>
+            <cost>Rating * 15000</cost>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+        <mod>
+            <id>ef1e9759-82e6-43c3-8289-2bbb8fe0db00</id>
+            <name>Overdrive Module</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>14R</avail>
+            <category>Powertrain</category>
+            <cost>Body * 10000</cost>
+            <rating>0</rating>
+            <slots>5</slots>
+        </mod>
+        <mod>
+            <id>39d416d3-40df-45c1-98e7-41e8b50f0964</id>
+            <name>Secondary Engine</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>Rating*8</avail>
+            <category>Powertrain</category>
+            <cost>(accel+speed)*20000 * Rating</cost>
+            <rating>0</rating>
+            <slots>FixedValues(8,20)</slots>
+            <bonus>
+                <accel>+Rating</accel>
+                <offroadaccel>+Rating</offroadaccel>
+                <offroadspeed>+Rating</offroadspeed>
+                <speed>+Rating</speed>
+            </bonus>
+        </mod>
+
+        <mod>
+            <id>f464f238-35e9-4f5d-bfb4-db4d96781359</id>
+            <name>Sidecar</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>6</avail>
+            <category>Body</category>
+            <cost>2000</cost>
+            <rating>0</rating>
+            <bonus>
+                <handling>-1</handling>
+                <body>+3</body>
+            </bonus>
+            <slots>0</slots>
+        </mod>
+
+
+        <mod>
+            <id>98504134-2c25-4dfe-98be-6ea61b5eb3a3</id>
+            <name>Mobile Lodge</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>12+(Rating * 2)</avail>
+            <category>Body</category>
+            <cost>2000</cost>
+            <rating>40</rating>
+            <slots>8</slots>
+        </mod>
+
+        <mod>
+            <id>8dbed45d-d973-4726-8135-a8dc25974ee3</id>
+            <name>Extreme Cold Adaptation</name>
+            <page>164</page>
+            <source>R5</source>
+            <avail>6</avail>
+            <category>Body</category>
+            <cost>500 * Body</cost>
+            <slots>1</slots>
+        </mod>
+
+        <mod>
+            <id>0a255e0d-b3f6-4d1d-98fa-286581b22faf</id>
+            <name>Extreme Heat Adaptation</name>
+            <page>164</page>
+            <source>R5</source>
+            <avail>6</avail>
+            <category>Body</category>
+            <cost>500 * Body</cost>
+            <slots>1</slots>
+        </mod>
+
+        <mod>
+            <id>43f22dfb-178a-4def-950f-c5fc9b5e96b0</id>
+            <name>Extreme Hazards Adaptation</name>
+            <page>164</page>
+            <source>R5</source>
+            <avail>6</avail>
+            <category>Body</category>
+            <cost>1000 * Body</cost>
+            <slots>2</slots>
+        </mod>
+        <mod>
+            <id>d5a02662-f022-440b-a77b-0d643d383832</id>
+            <name>Extreme Pressure Adaptation</name>
+            <page>164</page>
+            <source>R5</source>
+            <avail>15</avail>
+            <category>Body</category>
+            <cost>2000 * Body</cost>
+            <slots>2</slots>
+        </mod>
+
+        <mod>
+            <id>b962b53d-87eb-4808-ae21-ff142c80749d</id>
+            <name>Space Adaptation</name>
+            <page>164</page>
+            <source>R5</source>
+            <avail>15</avail>
+            <category>Body</category>
+            <cost>10000 * Body</cost>
+            <slots>6</slots>
+        </mod>
+
+        <mod>
+            <id>1ed19d57-9b95-477c-a1c2-7538264e6d06</id>
+            <name>Space Adaptation(Drone)</name>
+            <page>164</page>
+            <source>R5</source>
+            <avail>15</avail>
+            <category>Body</category>
+            <cost>10000 * Body</cost>
+            <slots>2</slots>
+            <optionaldrone/>
+            <required>
+                <vehicledetails>
+                    <category operation="contains">Drones</category>
+                </vehicledetails>
+            </required>
+        </mod>
+        <mod>
+            <id>b34bb054-b98d-418c-a06a-41e3b00c628e</id>
+            <name>Electromagnetic Layered Reactive Armor (ELRA)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>18R</avail>
+            <category>Protection</category>
+            <cost>Rating * 25000</cost>
+            <rating>4</rating>
+            <slots>Rating * 2</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>48a714f9-34c3-499a-bfb1-e0611fed2310</id>
+            <name>Nanite Overdrive System</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>6 * Rating</avail>
+            <category>Body</category>
+            <Rating>6</Rating>
+            <cost>6000 * Rating</cost>
+            <slots>0</slots>
+        </mod>
+
+        <mod>
+            <id>9d08b91d-7f33-4209-8add-709e12e40280</id>
+            <name>Smart Ram Plate</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>12R</avail>
+            <category>Weapons</category>
+            <cost>1000* Body</cost>
+            <slots>2</slots>
+        </mod>
+
+        <mod>
+            <id>3e68fd03-3e4b-4e93-9e5c-1bb79a8ee1aa</id>
+            <name>Mana Resistant Sensors</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>14R</avail>
+            <category>Weapons</category>
+            <cost>6000*Sensor</cost>
+            <slots>2</slots>
+        </mod>
+
+        <mod>
+            <id>c2715867-bc2b-40a0-8af7-1e298d08a960</id>
+            <name>Reflective Hull</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>18R</avail>
+            <category>Protection</category>
+            <cost>2000*Body</cost>
+            <slots>3</slots>
+        </mod>
+
+
+        <mod>
+            <id>a4a45888-d2b8-4db4-a976-60b4786264ad</id>
+            <name>Active Fire Control</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>FixedValues(24F,26F,30F)</avail>
+            <category>Electromagnetic</category>
+            <cost>Rating*Rating*Rating*50000</cost>
+            <rating>3</rating>
+            <slots>Rating*6</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>a8cbcb71-3e0b-41a2-b016-93426552296a</id>
+            <name>Advanced Targeting</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>24F</avail>
+            <category>Weapons</category>
+            <cost>Rating * 25000</cost>
+            <rating>6</rating>
+            <slots>4</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>96470fec-3192-4d46-b299-30b65af087c6</id>
+            <name>Advanced Targeting(Drone)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>24F</avail>
+            <category>Weapons</category>
+            <cost>Rating * 25000</cost>
+            <rating>6</rating>
+            <slots>1</slots>
+            <optionaldrone/>
+            <required>
+                <allof>
+                    <parentdetails>
+                        <oneof>
+                            <mod sameparent="True">MIL-STD (air)</mod>
+                            <mod sameparent="True">MIL-STD (ground)</mod>
+                        </oneof>
+                    </parentdetails>
+                    <vehicledetails>
+                        <category operation="contains">Drones</category>
+                    </vehicledetails>
+                </allof>
+
+            </required>
+        </mod>
+        <mod>
+            <id>6133af42-7557-4aa7-8626-3ff45abe0d90</id>
+            <name>AEGIS</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>30F</avail>
+            <category>Weapons</category>
+            <cost>100000</cost>
+            <slots>2</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+        <mod>
+            <id>11d68a89-370f-4977-bd0e-6da57ce8caec</id>
+            <name>Autoloader</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>12F</avail>
+            <category>Weapons</category>
+            <rating>10</rating>
+            <cost>Rating*20000</cost>
+            <slots>Rating*5</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+        <mod>
+            <id>5b898873-72b2-41a1-b1b8-bd99b06c8679</id>
+            <name>Battletac System</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>24F</avail>
+            <category>Electromagnetic</category>
+            <cost>200000</cost>
+            <rating>3</rating>
+            <slots>2</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>19820088-626c-4caf-aa50-4096afb09bc3</id>
+            <name>Copilot Station</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>8</avail>
+            <category>Powertrain</category>
+            <cost>Rating*Rating*Rating*50000</cost>
+            <slots>1</slots>
+        </mod>
+        <mod>
+            <id>739a3395-5442-4ff9-b372-a92c7f7d8345</id>
+            <name>Countermeasure Suite</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>24F</avail>
+            <category>Electromagnetic</category>
+            <cost>Rating*20000</cost>
+            <rating>6</rating>
+            <slots>Rating*2</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>bf8f5f68-90b8-4098-ae24-fac0d4d57d11</id>
+            <name>Directional Armor</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>4</avail>
+            <category>Protection</category>
+            <cost>1500</cost>
+            <rating>Armor</rating>
+            <slots>1</slots>
+            <!-- <bonus> <selecttext/>  </bonus> -->
+        </mod>
+
+        <mod>
+            <id>95c33196-bcde-492c-aa8b-2d025c1e9102</id>
+            <name>EWO Station</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>24F</avail>
+            <category>Powertrain</category>
+            <cost>15000</cost>
+            <slots>1</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+        <mod>
+            <id>b5e3f9b4-5219-4960-8cee-db11bf86037f</id>
+            <name>FAB Cladding</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>24R</avail>
+            <category>Protection</category>
+            <cost>Rating*5000*Body</cost>
+            <rating>6</rating>
+            <slots>Rating*4</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>3a5b7bc3-afc8-4155-9fe9-d36e5414a718</id>
+            <name>IEWS</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>Rating*6F</avail>
+            <category>Electromagnetic</category>
+            <cost>Rating*10000</cost>
+            <rating>6</rating>
+            <slots>4</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+        <mod>
+            <id>774debc9-2e28-4b6b-8b24-c58b88e34323</id>
+            <name>Milspec Controls</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>8R</avail>
+            <category>Electromagnetic</category>
+            <cost>Body*750</cost>
+            <slots>1</slots>
+        </mod>
+        <mod>
+            <id>aaa0b373-ecd1-481d-af47-c1d89bb91a58</id>
+            <name>Network Incompatible</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>8R</avail>
+            <category>Electromagnetic</category>
+            <cost>0</cost>
+            <slots>1</slots>
+            <hide/>
+        </mod>
+
+        <mod>
+            <id>431ca0d0-0976-4532-817a-f57be9b87f60</id>
+            <name>Military</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>0</cost>
+            <slots>0</slots>
+            <bonus>
+                <powertrainmodslots>-floor(body/2)</powertrainmodslots>
+                <bodymodslots>-floor(body/2)</bodymodslots>
+                <protectionmodslots>-floor(body/2)</protectionmodslots>
+                <weaponmodslots>-floor(body/2)</weaponmodslots>
+                <electromagneticmodslots>-floor(body/2)</electromagneticmodslots>
+                <cosmeticmodslots>-floor(body/2)</cosmeticmodslots>
+            </bonus>
+            <hide/>
+        </mod>
+
+        <mod>
+            <id>18ef8b64-57ec-4d64-b5b1-b28435c09d12</id>
+            <name>Obsolete Military</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>0</avail>
+            <category>Body</category>
+            <cost>0</cost>
+            <slots>0</slots>
+            <bonus>
+                <powertrainmodslots>-floor(3*body/4)</powertrainmodslots>
+                <bodymodslots>-floor(3*body/4)</bodymodslots>
+                <protectionmodslots>-floor(3*body/4)</protectionmodslots>
+                <weaponmodslots>-floor(3*body/4)</weaponmodslots>
+                <electromagneticmodslots>-floor(3*body/4)</electromagneticmodslots>
+                <cosmeticmodslots>-floor(3*body/4)</cosmeticmodslots>
+            </bonus>
+            <hide/>
+        </mod>
+
+
+        <mod>
+            <id>2af7cac3-9f59-4984-9126-f60281f570a7</id>
+            <name>Redundant Process Manufacturing</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>+2</avail>
+            <category>Body</category>
+            <cost>Rating*10000</cost>
+            <slots>0</slots>
+        </mod>
+
+        <mod>
+            <id>4a2be3e3-389e-4fcf-a84f-3ae217c6d9bf</id>
+            <name>Search LIDAR</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>8R</avail>
+            <category>Electromagnetic</category>
+            <cost>Rating*1000</cost>
+            <slots>2</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>b86dbfb0-ab6b-4c0b-a57e-9ef6c7e97812</id>
+            <name>Search Radar</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>36F</avail>
+            <category>Electromagnetic</category>
+            <cost>Sensor*20000</cost>
+            <slots>8</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>bb507032-99ae-471f-b9b0-5699f0630f8a</id>
+            <name>Active Protection System</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>12F</avail>
+            <category>Weapons</category>
+            <cost>16000</cost>
+            <slots>4</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>ebd19450-101e-445d-b90f-6c5e82abf296</id>
+            <name>Active Protection System(Concealed)</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>12F</avail>
+            <category>Weapons</category>
+            <cost>24000</cost>
+            <slots>6</slots>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+        <mod>
+            <id>69593764-e1a3-4753-b3cd-d0433f4d3d9a</id>
+            <name>Blast Shielding</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>Rating * 6</avail>
+            <rating>4</rating>
+            <category>Protection</category>
+            <slots>Rating</slots>
+            <cost>Rating * 12000</cost>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <mod sameparent="True">MIL-STD (air)</mod>
+                        <mod sameparent="True">MIL-STD (ground)</mod>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </mod>
+
+
+    </mods>
+    <weaponmounts>
+        <weaponmount>
+            <id>bdbfff4d-20d9-49f2-9a85-b3ea77f02a18</id>
+            <name>Superheavy</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>20F</avail>
+            <category>Size</category>
+            <cost>25000</cost>
+            <slots>10</slots>
+            <forbidden>
+                <weaponmountdetails>
+                    <control>Manual [SR5]</control>
+                    <control>Remote [SR5]</control>
+                    <flexibility>Flexible [SR5]</flexibility>
+                    <visibility>External [SR5]</visibility>
+                    <control>None</control>
+                    <flexibility>None</flexibility>
+                    <visibility>None</visibility>
+                </weaponmountdetails>
+            </forbidden>
+            <!-- @formatter:off -->
+            <weaponcategories>Tasers,Holdouts,Light Pistols,Heavy Pistols,Assault Rifles,Sniper Rifles,Shotguns,Exotic Ranged Weapons,Flamethrowers,Special Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Assault Cannons,Grenade Launchers,Missile Launchers,Laser Weapons,Light Vehicle Weapons,Vehicle Weapons</weaponcategories>
+            <!-- @formatter:on -->
+        </weaponmount>
+        <weaponmount>
+            <id>ae881c18-35e9-421b-b89c-207bf476ca96</id>
+            <name>Primary</name>
+            <page>1</page>
+            <source>4PR</source>
+            <avail>20F</avail>
+            <category>Size</category>
+            <cost>0</cost>
+            <slots>1</slots>
+            <forbidden>
+                <weaponmountdetails>
+                    <control>Manual [SR5]</control>
+                    <control>Remote [SR5]</control>
+                    <flexibility>Flexible [SR5]</flexibility>
+                    <visibility>External [SR5]</visibility>
+                    <control>None</control>
+                    <flexibility>None</flexibility>
+                    <visibility>None</visibility>
+                </weaponmountdetails>
+            </forbidden>
+            <!-- @formatter:off -->
+            <weaponcategories>Tasers,Holdouts,Light Pistols,Heavy Pistols,Assault Rifles,Sniper Rifles,Shotguns,Exotic Ranged Weapons,Flamethrowers,Special Weapons,Light Machine Guns,Medium Machine Guns,Heavy Machine Guns,Assault Cannons,Grenade Launchers,Missile Launchers,Laser Weapons,Light Vehicle Weapons,Vehicle Weapons,Primary Vehicle Weapons</weaponcategories>
+            <!-- @formatter:on -->
+        </weaponmount>
+
+
+    </weaponmounts>
+
+
 </chummer>

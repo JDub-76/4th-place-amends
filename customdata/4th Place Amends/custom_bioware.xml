@@ -996,5 +996,24 @@
 		In addition, if the user possesses Skillwires, any physical skills granted by a chip are increased by +1, as the residual halo effect of the recorded skill is picked up via the Skillwires, letting the user get more from the chip. 
 	  </notes>
 	</bioware>
+
+		<bioware>
+			<id>a66ff687-3894-439d-8c7d-c31692b40f2f</id>
+			<name>Myovascular Optimization</name>
+			<limit>False</limit>
+			<category>Cultured</category>
+			<bannedgrades>
+				<grade>Used</grade>
+				<grade>Used (Adapsin)</grade>
+			</bannedgrades>
+			<ess>0.2</ess>
+			<capacity>0</capacity>
+			<avail>16R</avail>
+			<cost>25000</cost>
+			<source>4PR</source>
+			<page>1</page>
+		</bioware>
+
+
 	</biowares>
 </chummer>
