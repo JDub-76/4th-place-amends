@@ -3222,7 +3222,7 @@
             <page>1</page>
             <source>4PR</source>
             <avail>0</avail>
-            <category>Body</category>
+            <category>Powertrain</category>
             <cost>Variable(0-5000000)</cost>
             <rating>body</rating>
             <slots>-Rating</slots>
@@ -3281,31 +3281,14 @@
             <category>Body</category>
             <cost>0</cost>
         </mod>
-
-        <mod>
-            <id>3d7ad647-6b1a-44a6-889b-f2ffcf03981f</id>
-            <name>Lower Body(DIY Engineer)</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>0</avail>
-            <rating>Body</rating>
-            <category>Body</category>
-            <body>-Rating</body>
-            <cost>0</cost>
-            <required>
-                <oneof>
-                    <quality>DIY Engineer</quality>
-                </oneof>
-            </required>
-
-        </mod>
+        
         <mod>
             <id>ac011229-8c8c-463c-82eb-891299e9a30f</id>
-            <name>Structural integrity</name>
+            <name>Structural Integrity</name>
             <page>1</page>
             <source>4PR</source>
             <avail>Rating * 6</avail>
-            <rating>ceiling(Body *0.25)</rating>
+            <rating>floor(Body *0.2)</rating>
             <category>Body</category>
             <slots>Rating * 2</slots>
             <cost>Rating * 6000</cost>
@@ -3314,20 +3297,13 @@
                     <vehicledetails>
                         <body operation="greaterthanequals">30</body>
                     </vehicledetails>
-
                     <vehicledetails>
                         <name>Ares Shadow Strider</name>
                     </vehicledetails>
                 </oneof>
             </forbidden>
             <bonus>
-                <body>+Rating</body>
-                <powertrainmodslots>-Rating</powertrainmodslots>
-                <bodymodslots>-Rating</bodymodslots>
-                <protectionmodslots>-Rating</protectionmodslots>
-                <weaponmodslots>-Rating</weaponmodslots>
-                <electromagneticmodslots>-Rating</electromagneticmodslots>
-                <cosmeticmodslots>-Rating</cosmeticmodslots>
+                <conditionmonitor>Rating</conditionmonitor>
             </bonus>
         </mod>
 
@@ -3390,8 +3366,8 @@
             <source>4PR</source>
             <avail>Rating*8</avail>
             <category>Powertrain</category>
-            <cost>(accel+speed)*20000 * Rating</cost>
-            <rating>0</rating>
+            <cost>(Acceleration+Speed)*20000 * Rating</cost>
+            <rating>2</rating>
             <slots>FixedValues(8,20)</slots>
             <bonus>
                 <accel>+Rating</accel>
