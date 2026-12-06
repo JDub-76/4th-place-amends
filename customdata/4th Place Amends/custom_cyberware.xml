@@ -18,2088 +18,2118 @@
     https://github.com/chummer5a/chummer5a
 -->
 <chummer>
-	<categories>
-		<category blackmarket="Codemods">Codemods</category>
-		<category>Skullware</category>
-	</categories>
-	<cyberwares>
-		<cyberware>
-			<id>70209a70-7cdb-4981-94cd-0015c2ee3308</id>
-      		<name>Hard Skin Mastery Armor</name>
-     		<limit>False</limit>
-      		<category>Bodyware</category>
-      		<ess>0</ess>
-      		<capacity>0</capacity>
-      		<avail>0</avail>
-      		<cost>0</cost>
-      		<source>4PR</source>
-      		<page>0</page>
-      		<bonus>
-        		<armor>Rating</armor>
-      		</bonus>
-      		<rating>3</rating>
-            <required>
-              <oneof>
-                <quality>Hard Skin</quality>
-              </oneof>
-            </required>
-		</cyberware>
-		<cyberware>
-			<id>95903737-067c-44d0-84fc-e4d5734b3614</id>
-			<name>One-Shot Dartgun</name>
-			<rating>False</rating>
-			<category>Cyber Implant Weapon</category>
-			<ess>0.1</ess>
-			<capacity>[2]</capacity>
-			<avail>8R</avail>
-			<cost>2000</cost>
-			<source>CF</source>
-			<page>91</page>
-			<addweapon>One-Shot Dartgun</addweapon>
-			<allowsubsystems>
-				<category>Cyber Implant Weapon Accessory</category>
-			</allowsubsystems>
-		</cyberware>
-		<!-- AI bullshit -->
-		<cyberware>
-			<id>0f6e3e19-57da-44e0-9946-3bdf0cc91c7e</id>
-			<name>Attribute Augmentation (Wilpower)</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.35</ess>
-			<avail>Rating * 6</avail>
-			<cost>Rating * 34000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<specificattribute>
-					<name>WIL</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>2a1ac371-20f3-4a2c-9209-17cd8d805028</id>
-			<name>Attribute Augmentation (Charisma)</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.35</ess>
-			<avail>Rating * 6</avail>
-			<cost>Rating * 34000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<specificattribute>
-					<name>CHA</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>e2083363-193f-43e5-917c-149b71759669</id>
-			<name>Attribute Augmentation (Intuition)</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.35</ess>
-			<avail>Rating * 6</avail>
-			<cost>Rating * 34000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<specificattribute>
-					<name>INT</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>bbed7808-2d3b-4e62-a828-545be9fa4315</id>
-			<name>Attribute Augmentation (Logic)</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.35</ess>
-			<avail>Rating * 6</avail>
-			<cost>Rating * 34000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<specificattribute>
-					<name>LOG</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>8a20c421-d621-4199-b55e-2df82f53c6f7</id>
-			<name>Attack Augmentation</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.2</ess>
-			<avail>Rating * 4</avail>
-			<cost>Rating * 12000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<specificattribute>
-					<name>STR</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>67c93a65-1d2a-4fb0-a5d0-628f1d869395</id>
-			<name>Sleaze Augmentation</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.2</ess>
-			<avail>Rating * 4</avail>
-			<cost>Rating * 12000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<specificattribute>
-					<name>AGI</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>f2df2c9b-4006-4f8c-ab49-996f86a63250</id>
-			<name>Data Processing Augmentation</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.2</ess>
-			<avail>Rating * 4</avail>
-			<cost>Rating * 12000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<specificattribute>
-					<name>REA</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>5cbdb30f-3fda-4eca-9844-2a794917fa8b</id>
-			<name>Firewall Augmentation</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.2</ess>
-			<avail>Rating * 4</avail>
-			<cost>Rating * 12000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<specificattribute>
-					<name>BOD</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>c3957dfe-b115-45a0-8170-4520c19dce6d</id>
-			<name>Quantum Processor</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.5</ess>
-			<avail>(Rating * 6)R</avail>
-			<cost>Rating * 30000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<initiativepass precedence="0">Rating</initiativepass>
-				<initiative precedence="0">Rating</initiative>
-				<matrixinitiativediceadd precedence="0">Rating</matrixinitiativediceadd>
-				<matrixinitiative precedence="0">Rating</matrixinitiative>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>4113de8f-e526-4aa6-a5e8-6ad5bf9a5b1f</id>
-			<name>Core Code Redundancy</name>
-			<rating>4</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.2</ess>
-			<avail>Rating * 3</avail>
-			<cost>Rating * 12000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-			<bonus>
-				<conditionmonitor>
-					<physical>1</physical>
-				</conditionmonitor>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>03f87452-c5c8-433c-b68c-30938fdc65e1</id>
-			<name>Core Code Shielding</name>
-			<rating>6</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.15</ess>
-			<avail>Rating * 3</avail>
-			<cost>Rating * 4000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>28a34097-5866-49d8-92bc-5cb3ba1cdf9a</id>
-			<name>Damage Mitigation Protocols</name>
-			<rating>6</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.2</ess>
-			<avail>(Rating * 16)R</avail>
-			<cost>Rating * 18500</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>a7645663-4a4e-4991-ad96-6d2609ce6d6b</id>
-			<name>Damage Response Overrides</name>
-			<rating>12</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.1</ess>
-			<avail>Rating * 3</avail>
-			<cost>Rating * 3000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<conditionmonitor>
-					<sharedthresholdoffset>Rating</sharedthresholdoffset>
-				</conditionmonitor>
-			</bonus>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>1dd91a52-1c46-4a6f-a33b-f2dee52e5470</id>
-			<name>RCC Emulator</name>
-			<rating>8</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.1</ess>
-			<avail>Rating * 3</avail>
-			<cost>Rating * 7500</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>e843bbc0-0e95-438d-a304-3e0e41feb94b</id>
-			<name>Sideload Processor</name>
-			<rating>12</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.1</ess>
-			<avail>Rating</avail>
-			<cost>Rating * 2000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>592ecc4e-bd90-46e6-b3e7-c9f95355fa00</id>
-			<name>Synthetic Skill Driver: Activesoft</name>
-			<rating>6</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.1</ess>
-			<avail>Rating * 3</avail>
-			<cost>Rating * 25000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<skillsoftaccess precedence="0">Rating</skillsoftaccess>
-				<skillwire precedence="0">Rating</skillwire>
-			</bonus>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>70ad2872-89d3-4532-8f4b-8da658142b8e</id>
-			<name>Synthetic Skill Driver: Knowsoft</name>
-			<category>Codemods</category>
-			<ess>0.1</ess>
-			<avail>5</avail>
-			<cost>5000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<skillsoftaccess precedence="0">FixedValues(6)</skillsoftaccess>
-			</bonus>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>b2966588-ff79-43c8-bcdf-d61157e0dd14</id>
-			<name>Synthetic Skill Driver: Linguasoft </name>
-			<rating>6</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.1</ess>
-			<avail>Rating * 5</avail>
-			<cost>Rating * 4000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<skillsoftaccess precedence="0">Rating</skillsoftaccess>
-			</bonus>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>00be17a8-1744-40f0-9132-899baa6b6adc</id>
-			<name>Active Signal Filter</name>
-			<rating>6</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.1</ess>
-			<avail>Rating * 3</avail>
-			<cost>Rating * 7000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>6324870c-de32-4ace-adf1-d73038e5ed51</id>
-			<name>ECM Integration</name>
-			<category>Codemods</category>
-			<rating>6</rating>
-			<ess>Rating * 0.1</ess>
-			<avail>4F</avail>
-			<cost>2500</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>46479b02-b8c8-43fd-92c3-3be23c73ece3</id>
-			<name>PAN Emulation</name>
-			<rating>3</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.2</ess>
-			<avail>Rating * 6</avail>
-			<cost>Rating * 10000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>4e6c0a4c-4c98-4486-be09-6719d5f305eb</id>
-			<name>Control Rig Integration</name>
-			<rating>3</rating>
-			<category>Codemods</category>
-			<ess>Rating * 0.8</ess>
-			<avail>(Rating * 5)R</avail>
-			<cost>Rating * 50000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>0bd96501-7a97-4d88-9ae4-a4af867f0e61</id>
-			<name>Simsense Integration</name>
-			<category>Codemods</category>
-			<ess>0.15</ess>
-			<avail>8R</avail>
-			<cost>6000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>4091cbd9-29da-4aea-8ed1-ea2601a00a8a</id>
-			<name>Smartlink Adapter</name>
-			<category>Codemods</category>
-			<ess>0.2</ess>
-			<avail>10R</avail>
-			<cost>4000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<smartlink>2</smartlink>
-			</bonus>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>b896a457-fed2-4df0-a18f-d0e46ff76851</id>
-			<name>Slashing Strike</name>
-			<category>Codemods</category>
-			<ess>0.25</ess>
-			<avail>8R</avail>
-			<cost>8000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>94deebbf-8bc5-4804-bab9-9da8e13891dc</id>
-			<name>Thunderstrike</name>
-			<category>Codemods</category>
-			<ess>0.5</ess>
-			<avail>12F</avail>
-			<cost>12000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<allof>
-					<metatype>A.I.</metatype>
-				</allof>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>96077749-714f-405d-a409-3ec106d52fbe</id>
-			<name>Liminal Body, Lamia</name>
-			<category>Cyberlimb</category>
-			<ess>3</ess>
-			<capacity>40</capacity>
-			<avail>12</avail>
-			<cost>60000</cost>
-			<source>CF</source>
-			<page>87</page>
-			<blocksmounts>ankle,knee,hip</blocksmounts>
-			<bonus>
-				<addlimb precedence="0">
-					<limbslot>arm</limbslot>
-					<val>2</val>
-				</addlimb>
-				<disablequality>Celerity</disablequality>
-				<sprintbonus>
-					<category>Swim</category>
-					<val>300</val>
-				</sprintbonus>
-			</bonus>
-			<forbidden>
-				<oneof>
-					<cyberwarecontains>Liminal</cyberwarecontains>
-					<cyberware>Smart Articulation</cyberware>
-				</oneof>
-			</forbidden>
-			<inheritattributes />
-			<limbslot>leg</limbslot>
-			<limbslotcount>all</limbslotcount>
-			<subsystems>
-				<cyberware>
-					<name>Lamia Left Arm</name>
-					<forced>Left</forced>
-				</cyberware>
-				<cyberware>
-					<name>Lamia Right Arm</name>
-					<forced>Right</forced>
-				</cyberware>
-			</subsystems>
-		</cyberware>
-		<cyberware>
-			<id>094e3c64-f909-402c-a520-dad3cb0d01cf</id>
-			<name>Lamia Left Arm</name>
-			<category>Cyberlimb</category>
-			<ess>3</ess>
-			<capacity>15</capacity>
-			<avail>12</avail>
-			<cost>0</cost>
-			<source>CF</source>
-			<page>87</page>
-			<allowgear>
-				<gearcategory>Custom</gearcategory>
-				<gearcategory>Sensors</gearcategory>
-			</allowgear>
-			<allowsubsystems>
-				<category>Bodyware</category>
-				<category>Cosmetic Enhancement</category>
-				<category>Cyberlimb</category>
-				<category>Cyberlimb Enhancement</category>
-				<category>Cyberlimb Accessory</category>
-				<category>Cyber Implant Weapon</category>
-				<category>Headware</category>
-			</allowsubsystems>
-			<selectside />
-			<bonus>
-				<conditionmonitor>
-					<physical>1</physical>
-				</conditionmonitor>
-			</bonus>
-			<hide />
-			<limbslot>leg</limbslot>
-		</cyberware>
-		<cyberware>
-			<id>b1f623f8-b45c-4e9d-a69c-27b612fa6571</id>
-			<name>Dermal Sheath</name>
-			<category>Bodyware</category>
-			<ess>FixedValues(0.6,1,1.6)</ess>
-			<capacity>0</capacity>
-			<avail>FixedValues(8,12,16)</avail>
-			<cost>FixedValues(12500,15500,18500)</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<armor>Rating + 1</armor>
-			</bonus>
-			<forbidden>
-				<oneof>
-					<cyberware>Dermal Plating</cyberware>
-					<bioware>Orthoskin</bioware>
-				</oneof>
-			</forbidden>
-			<minrating>1</minrating>
-			<rating>3</rating>
-		</cyberware>
-		<cyberware>
-			<id>2ee09c3d-9068-483f-a1c4-96e8f5768097</id>
-			<name>Blood Circuit Control System</name>
-			<category>Bodyware</category>
-			<ess>1</ess>
-			<capacity>0</capacity>
-			<avail>15</avail>
-			<cost>30000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<conditionmonitor>
-					<overflow>2</overflow>
-				</conditionmonitor>
-			</bonus>
-			<wirelessbonus>
-				<specificattribute>
-					<name>BOD</name>
-					<val>1</val>
-				</specificattribute>
-			</wirelessbonus>
-		</cyberware>
-		<cyberware>
-			<id>06761f3e-7cff-4504-a6e3-3d632aa7060d</id>
-			<name>Encephalon</name>
-			<category>Headware</category>
-			<ess>0.75</ess>
-			<capacity>0</capacity>
-			<avail>6</avail>
-			<cost>30000</cost>
-			<source>4e</source>
-			<page>1</page>
-			<bonus>
-				<skilllinkedattribute>
-					<name>LOG</name>
-					<bonus>1</bonus>
-				</skilllinkedattribute>
-				<mentallimit>1</mentallimit>
-			</bonus>
-			<wirelessbonus>
-				<skillgroup>
-					<name>Cracking</name>
-					<bonus>1</bonus>
-				</skillgroup>
-				<skillgroup>
-					<name>Electronics</name>
-					<bonus>1</bonus>
-				</skillgroup>
-			</wirelessbonus>
-			<notes>This can be taken by AIs. The wireless bonus represents the effects of the Encephalon while in VR.</notes>
-		</cyberware>
-		<cyberware>
-			<id>a4f11b4b-7b4f-42fb-8130-bcf898e70065</id>
-			<name>Lamia Right Arm</name>
-			<category>Cyberlimb</category>
-			<ess>3</ess>
-			<capacity>15</capacity>
-			<avail>12</avail>
-			<cost>0</cost>
-			<source>CF</source>
-			<page>87</page>
-			<allowgear>
-				<gearcategory>Custom</gearcategory>
-				<gearcategory>Sensors</gearcategory>
-			</allowgear>
-			<allowsubsystems>
-				<category>Bodyware</category>
-				<category>Cosmetic Enhancement</category>
-				<category>Cyberlimb</category>
-				<category>Cyberlimb Enhancement</category>
-				<category>Cyberlimb Accessory</category>
-				<category>Cyber Implant Weapon</category>
-				<category>Headware</category>
-			</allowsubsystems>
-			<selectside />
-			<bonus>
-				<conditionmonitor>
-					<physical>1</physical>
-				</conditionmonitor>
-			</bonus>
-			<hide />
-			<limbslot>leg</limbslot>
-		</cyberware>
-		<cyberware>
-			<id>ebbd9dc7-cadd-4d00-809d-79f5f95dcfa9</id>
-			<name>Mechanical Heart</name>
-			<category>Bodyware</category>
-			<ess>Rating * 0.3</ess>
-			<capacity>0</capacity>
-			<avail>(Rating * 5)</avail>
-			<cost>Rating * 30000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<specificattribute>
-					<name>BOD</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-			<rating>3</rating>
-		</cyberware>
-		<cyberware>
-			<id>7d885723-44c8-4060-af42-1d4c4406f392</id>
-			<name>Datajack</name>
-			<limit>False</limit>
-			<category>Skullware</category>
-			<capacity>[1]</capacity>
-			<avail>2</avail>
-			<cost>1000</cost>
-			<gears>
-				<usegear>
-					<name>Universal Connector Cord</name>
-					<category>Tools</category>
-					<rating>1</rating>
-				</usegear>
-			</gears>
-			<!--<wirelessbonus><noiserereduction>1</noiserereduction></wirelessbonus> -->
-			<source>SR5</source>
-			<page>452</page>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>24cddb22-fccb-45fa-925b-3ecdee196a91</id>
-			<name>Datajack Plus</name>
-			<limit>False</limit>
-			<category>Skullware</category>
-			<capacity>[2]</capacity>
-			<avail>4</avail>
-			<cost>Rating*3500</cost>
-			<rating>3</rating>
-			<programs>Rating</programs>
-			<gears>
-				<usegear>
-					<name>Universal Connector Cord</name>
-					<category>Tools</category>
-					<rating>1</rating>
-				</usegear>
-			</gears>
-			<allowgear>
-				<gearcategory>Common Programs</gearcategory>
-				<gearcategory>Hacking Programs</gearcategory>
-			</allowgear>
-			<source>KC</source>
-			<page>65</page>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>0ca23da6-d60b-4f0f-9091-9304daadec3b</id>
-			<name>Dream Link</name>
-			<category>Skullware</category>
-			<capacity>[1]</capacity>
-			<avail>8</avail>
-			<cost>1000</cost>
-			<source>CF</source>
-			<page>79</page>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>859596c8-23df-49b3-937a-5a34e2a2a450</id>
-			<name>Flashback System</name>
-			<category>Skullware</category>
-			<capacity>[3]</capacity>
-			<avail>8R</avail>
-			<cost>6000</cost>
-			<source>CF</source>
-			<page>151</page>
-			<bannedwaregrades>
-				<grade>Greyware</grade>
-				<grade>Greyware (Adapsin)</grade>
-			</bannedwaregrades>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>696c8909-1565-463e-a697-38a1eb3e3a36</id>
-			<name>Simrig</name>
-			<category>Skullware</category>
-			<capacity>[1]</capacity>
-			<avail>12R</avail>
-			<cost>4000</cost>
-			<source>SR5</source>
-			<page>452</page>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>529e7592-1d64-4ed6-b416-4f4a5a2857e7</id>
-			<name>Skilljack</name>
-			<category>Skullware</category>
-			<capacity>[1]</capacity>
-			<avail>Rating * 2</avail>
-			<cost>Rating * 1000</cost>
-			<source>SR5</source>
-			<page>452</page>
-			<bonus>
-				<skillsoftaccess precedence="0">Rating</skillsoftaccess>
-			</bonus>
-			<rating>6</rating>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>77aaa6bb-13c9-4354-b685-cddf1d7663be</id>
-			<name>Visualizer</name>
-			<category>Skullware</category>
-			<capacity>[1]</capacity>
-			<avail>8</avail>
-			<cost>2000</cost>
-			<source>CF</source>
-			<page>81</page>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>221d20be-3e8c-48fc-bab8-aefca056f665</id>
-			<name>Math SPU</name>
-			<category>Skullware</category>
-			<capacity>[1]</capacity>
-			<avail>8</avail>
-			<cost>2000</cost>
-			<source>CF</source>
-			<page>80</page>
-			<bonus>
-				<limitmodifier>
-					<limit>Mental</limit>
-					<value>1</value>
-					<condition>LimitCondition_SkillsKnowledgeScientificTechnical</condition>
-				</limitmodifier>
-				<specificskill>
-					<name>Mathematics</name>
-					<bonus>4</bonus>
-				</specificskill>
-			</bonus>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>5a5b81b6-4858-4e43-8bda-ad87e67f3d5e</id>
-			<name>Attention Coprocessor</name>
-			<category>Skullware</category>
-			<capacity>[1]</capacity>
-			<avail>8</avail>
-			<avail>8</avail>
-			<cost>3000</cost>
-			<source>CF</source>
-			<page>78</page>
-			<bonus>
-				<limitmodifier>
-					<limit>Mental</limit>
-					<value>1</value>
-					<condition>LimitCondition_SkillsActivePerception</condition>
-				</limitmodifier>
-			</bonus>
-			<wirelessbonus>
-				<specificskill>
-					<name>Perception</name>
-					<bonus>1</bonus>
-				</specificskill>
-			</wirelessbonus>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>6b4e8b5b-b09f-453c-8977-8f5348babdeb</id>
-			<name>Commlink Slot</name>
-			<limit>False</limit>
-			<category>Skullware</category>
-			<ess>0</ess>
-			<capacity>[0]</capacity>
-			<avail>0</avail>
-			<cost>0</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<allowgear>
-				<gearcategory>Commlinks</gearcategory>
-			</allowgear>
-			<required>
-				<parentdetails>
-					<name>Commlink</name>
-				</parentdetails>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>206b17d2-3b62-4f3f-b029-4f32e4f0328b</id>
-			<name>Cyberdeck Slot</name>
-			<limit>False</limit>
-			<category>Skullware</category>
-			<ess>0</ess>
-			<capacity>[0]</capacity>
-			<avail>0</avail>
-			<cost>0</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<allowgear>
-				<gearcategory>Cyberdecks</gearcategory>
-			</allowgear>
-			<required>
-				<parentdetails>
-					<name>Cyberdeck</name>
-				</parentdetails>
-			</required>
-		</cyberware>
-		<cyberware>
-			<id>66c059ec-b9a1-4110-9adf-7584f3eca383</id>
-			<name>Cyberwings</name>
-			<category>Bodyware</category>
-			<ess>2</ess>
-			<capacity>[7]</capacity>
-			<avail>18R</avail>
-			<cost>50000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<movementreplace>
-					<category>Fly</category>
-					<speed>walk</speed>
-					<val>2</val>
-				</movementreplace>
-				<movementreplace>
-					<category>Fly</category>
-					<speed>run</speed>
-					<val>8</val>
-				</movementreplace>
-				<movementreplace>
-					<category>Fly</category>
-					<speed>sprint</speed>
-					<val>300</val>
-				</movementreplace>
-			</bonus>
-		</cyberware>
-		<cyberware>
-			<id>928f18c8-3ed2-4d42-80cf-b0f059c33ad2</id>
-			<name>Speed Booster</name>
-			<category>Bodyware</category>
-			<ess>0.5</ess>
-			<capacity>0</capacity>
-			<avail>12R</avail>
-			<cost>25000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<notes>Running and Sprinting no longer take actions and do not penalize attacks. The first use of Dodge or RFYL in a combat turn does not cost Initiative.</notes>
-		</cyberware>
-		<cyberware>
-			<id>74d817a2-0184-4f22-8e23-b807eebc1c8d</id>
-			<name>Grey Mana Dermal Plating</name>
-			<category>Bodyware</category>
-			<ess>Rating * 0.1</ess>
-			<capacity>0</capacity>
-			<avail>15R</avail>
-			<cost>10000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<spellresistance>Rating</spellresistance>
-			</bonus>
-			<required>
-				<oneof>
-					<cyberware>Dermal Plating</cyberware>
-				</oneof>
-			</required>
-			<rating>6</rating>
-			<notes>Grey Mana Dermal Plating's rating and grade must match your Dermal Plating rating and grade.</notes>
-		</cyberware>
-		<cyberware>
-			<id>e97adf67-bc97-432c-8c0b-ec73449248a1</id>
-			<name>Grey Mana Bone Lacing</name>
-			<category>Bodyware</category>
-			<ess>0.2</ess>
-			<capacity>0</capacity>
-			<avail>15R</avail>
-			<cost>5000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<spellresistance>Rating</spellresistance>
-			</bonus>
-			<required>
-				<oneof>
-					<cyberwarecontains>Bone Lacing</cyberwarecontains>
-				</oneof>
-			</required>
-			<notes>Subtracts 1 hit from any Health, mana-based Illusion, or mental Manipulation spells that affect the character. Bare-handed unarmed attacks ignore ItNW. Must be of identical grade to the character's Bone Lacing.</notes>
-		</cyberware>
-		<cyberware>
-			<id>a84cea04-34f9-4cc5-abf5-52b916871b71</id>
-			<name>Active Control Rig</name>
-			<category>Headware</category>
-			<ess>Rating * 0.8</ess>
-			<capacity>0</capacity>
-			<avail>9</avail>
-			<cost>Rating * 37500</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<minrating>1</minrating>
-			<rating>2</rating>
-			<gears>
-				<usegear>
-					<name>Sim Module, Hot</name>
-					<category>Commlink Accessories</category>
-				</usegear>
-			</gears>
-			<subsystems>
-				<cyberware>
-					<name>Datajack</name>
-				</cyberware>
-			</subsystems>
-		</cyberware>
-
-		    <cyberware>
-      <id>16b45886-2916-48eb-aea5-ecb74da835bd</id>
-      <name>Universal Control Rig</name>
-      <category>Headware</category>
-      <ess>Rating * 1.1</ess>
-      <capacity>0</capacity>
-      <avail>(Rating * 8)R</avail>
-      <cost>FixedValues(60000,120000,240000)</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <minrating>1</minrating>
-      <rating>3</rating>
-      <gears>
-        <usegear>
-          <name>Sim Module, Hot</name>
-          <category>Commlink Accessories</category>
-        </usegear>
-      </gears>
-      <subsystems>
+    <categories>
+        <category blackmarket="Codemods">Codemods</category>
+        <category>Skullware</category>
+    </categories>
+    <cyberwares>
         <cyberware>
-          <name>Datajack</name>
+            <id>70209a70-7cdb-4981-94cd-0015c2ee3308</id>
+            <name>Hard Skin Mastery Armor</name>
+            <limit>False</limit>
+            <category>Bodyware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>0</avail>
+            <cost>0</cost>
+            <source>4PR</source>
+            <page>0</page>
+            <bonus>
+                <armor>Rating</armor>
+            </bonus>
+            <rating>3</rating>
+            <required>
+                <oneof>
+                    <quality>Hard Skin</quality>
+                </oneof>
+            </required>
         </cyberware>
-      </subsystems>
-    </cyberware>
+        <cyberware>
+            <id>95903737-067c-44d0-84fc-e4d5734b3614</id>
+            <name>One-Shot Dartgun</name>
+            <rating>False</rating>
+            <category>Cyber Implant Weapon</category>
+            <ess>0.1</ess>
+            <capacity>[2]</capacity>
+            <avail>8R</avail>
+            <cost>2000</cost>
+            <source>CF</source>
+            <page>91</page>
+            <addweapon>One-Shot Dartgun</addweapon>
+            <allowsubsystems>
+                <category>Cyber Implant Weapon Accessory</category>
+            </allowsubsystems>
+        </cyberware>
+        <!-- AI bullshit -->
+        <cyberware>
+            <id>0f6e3e19-57da-44e0-9946-3bdf0cc91c7e</id>
+            <name>Attribute Augmentation (Wilpower)</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.35</ess>
+            <avail>Rating * 6</avail>
+            <cost>Rating * 34000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <specificattribute>
+                    <name>WIL</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>2a1ac371-20f3-4a2c-9209-17cd8d805028</id>
+            <name>Attribute Augmentation (Charisma)</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.35</ess>
+            <avail>Rating * 6</avail>
+            <cost>Rating * 34000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <specificattribute>
+                    <name>CHA</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>e2083363-193f-43e5-917c-149b71759669</id>
+            <name>Attribute Augmentation (Intuition)</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.35</ess>
+            <avail>Rating * 6</avail>
+            <cost>Rating * 34000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <specificattribute>
+                    <name>INT</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>bbed7808-2d3b-4e62-a828-545be9fa4315</id>
+            <name>Attribute Augmentation (Logic)</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.35</ess>
+            <avail>Rating * 6</avail>
+            <cost>Rating * 34000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <specificattribute>
+                    <name>LOG</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>8a20c421-d621-4199-b55e-2df82f53c6f7</id>
+            <name>Attack Augmentation</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.2</ess>
+            <avail>Rating * 4</avail>
+            <cost>Rating * 12000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <specificattribute>
+                    <name>STR</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>67c93a65-1d2a-4fb0-a5d0-628f1d869395</id>
+            <name>Sleaze Augmentation</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.2</ess>
+            <avail>Rating * 4</avail>
+            <cost>Rating * 12000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <specificattribute>
+                    <name>AGI</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>f2df2c9b-4006-4f8c-ab49-996f86a63250</id>
+            <name>Data Processing Augmentation</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.2</ess>
+            <avail>Rating * 4</avail>
+            <cost>Rating * 12000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <specificattribute>
+                    <name>REA</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>5cbdb30f-3fda-4eca-9844-2a794917fa8b</id>
+            <name>Firewall Augmentation</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.2</ess>
+            <avail>Rating * 4</avail>
+            <cost>Rating * 12000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <specificattribute>
+                    <name>BOD</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>c3957dfe-b115-45a0-8170-4520c19dce6d</id>
+            <name>Quantum Processor</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.5</ess>
+            <avail>(Rating * 6)R</avail>
+            <cost>Rating * 30000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <initiativepass precedence="0">Rating</initiativepass>
+                <initiative precedence="0">Rating</initiative>
+                <matrixinitiativediceadd precedence="0">Rating</matrixinitiativediceadd>
+                <matrixinitiative precedence="0">Rating</matrixinitiative>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>4113de8f-e526-4aa6-a5e8-6ad5bf9a5b1f</id>
+            <name>Core Code Redundancy</name>
+            <rating>4</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.2</ess>
+            <avail>Rating * 3</avail>
+            <cost>Rating * 12000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+            <bonus>
+                <conditionmonitor>
+                    <physical>1</physical>
+                </conditionmonitor>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>03f87452-c5c8-433c-b68c-30938fdc65e1</id>
+            <name>Core Code Shielding</name>
+            <rating>6</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.15</ess>
+            <avail>Rating * 3</avail>
+            <cost>Rating * 4000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>28a34097-5866-49d8-92bc-5cb3ba1cdf9a</id>
+            <name>Damage Mitigation Protocols</name>
+            <rating>6</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.2</ess>
+            <avail>(Rating * 16)R</avail>
+            <cost>Rating * 18500</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>a7645663-4a4e-4991-ad96-6d2609ce6d6b</id>
+            <name>Damage Response Overrides</name>
+            <rating>12</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.1</ess>
+            <avail>Rating * 3</avail>
+            <cost>Rating * 3000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <conditionmonitor>
+                    <sharedthresholdoffset>Rating</sharedthresholdoffset>
+                </conditionmonitor>
+            </bonus>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>1dd91a52-1c46-4a6f-a33b-f2dee52e5470</id>
+            <name>RCC Emulator</name>
+            <rating>8</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.1</ess>
+            <avail>Rating * 3</avail>
+            <cost>Rating * 7500</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>e843bbc0-0e95-438d-a304-3e0e41feb94b</id>
+            <name>Sideload Processor</name>
+            <rating>12</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.1</ess>
+            <avail>Rating</avail>
+            <cost>Rating * 2000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>592ecc4e-bd90-46e6-b3e7-c9f95355fa00</id>
+            <name>Synthetic Skill Driver: Activesoft</name>
+            <rating>6</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.1</ess>
+            <avail>Rating * 3</avail>
+            <cost>Rating * 25000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <skillsoftaccess precedence="0">Rating</skillsoftaccess>
+                <skillwire precedence="0">Rating</skillwire>
+            </bonus>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>70ad2872-89d3-4532-8f4b-8da658142b8e</id>
+            <name>Synthetic Skill Driver: Knowsoft</name>
+            <category>Codemods</category>
+            <ess>0.1</ess>
+            <avail>5</avail>
+            <cost>5000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <skillsoftaccess precedence="0">FixedValues(6)</skillsoftaccess>
+            </bonus>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>b2966588-ff79-43c8-bcdf-d61157e0dd14</id>
+            <name>Synthetic Skill Driver: Linguasoft</name>
+            <rating>6</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.1</ess>
+            <avail>Rating * 5</avail>
+            <cost>Rating * 4000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <skillsoftaccess precedence="0">Rating</skillsoftaccess>
+            </bonus>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>00be17a8-1744-40f0-9132-899baa6b6adc</id>
+            <name>Active Signal Filter</name>
+            <rating>6</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.1</ess>
+            <avail>Rating * 3</avail>
+            <cost>Rating * 7000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>6324870c-de32-4ace-adf1-d73038e5ed51</id>
+            <name>ECM Integration</name>
+            <category>Codemods</category>
+            <rating>6</rating>
+            <ess>Rating * 0.1</ess>
+            <avail>4F</avail>
+            <cost>2500</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>46479b02-b8c8-43fd-92c3-3be23c73ece3</id>
+            <name>PAN Emulation</name>
+            <rating>3</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.2</ess>
+            <avail>Rating * 6</avail>
+            <cost>Rating * 10000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>4e6c0a4c-4c98-4486-be09-6719d5f305eb</id>
+            <name>Control Rig Integration</name>
+            <rating>3</rating>
+            <category>Codemods</category>
+            <ess>Rating * 0.8</ess>
+            <avail>(Rating * 5)R</avail>
+            <cost>Rating * 50000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>0bd96501-7a97-4d88-9ae4-a4af867f0e61</id>
+            <name>Simsense Integration</name>
+            <category>Codemods</category>
+            <ess>0.15</ess>
+            <avail>8R</avail>
+            <cost>6000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>4091cbd9-29da-4aea-8ed1-ea2601a00a8a</id>
+            <name>Smartlink Adapter</name>
+            <category>Codemods</category>
+            <ess>0.2</ess>
+            <avail>10R</avail>
+            <cost>4000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <smartlink>2</smartlink>
+            </bonus>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>b896a457-fed2-4df0-a18f-d0e46ff76851</id>
+            <name>Slashing Strike</name>
+            <category>Codemods</category>
+            <ess>0.25</ess>
+            <avail>8R</avail>
+            <cost>8000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>94deebbf-8bc5-4804-bab9-9da8e13891dc</id>
+            <name>Thunderstrike</name>
+            <category>Codemods</category>
+            <ess>0.5</ess>
+            <avail>12F</avail>
+            <cost>12000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <allof>
+                    <metatype>A.I.</metatype>
+                </allof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>96077749-714f-405d-a409-3ec106d52fbe</id>
+            <name>Liminal Body, Lamia</name>
+            <category>Cyberlimb</category>
+            <ess>3</ess>
+            <capacity>40</capacity>
+            <avail>12</avail>
+            <cost>60000</cost>
+            <source>CF</source>
+            <page>87</page>
+            <blocksmounts>ankle,knee,hip</blocksmounts>
+            <bonus>
+                <addlimb precedence="0">
+                    <limbslot>arm</limbslot>
+                    <val>2</val>
+                </addlimb>
+                <disablequality>Celerity</disablequality>
+                <sprintbonus>
+                    <category>Swim</category>
+                    <val>300</val>
+                </sprintbonus>
+            </bonus>
+            <forbidden>
+                <oneof>
+                    <cyberwarecontains>Liminal</cyberwarecontains>
+                    <cyberware>Smart Articulation</cyberware>
+                </oneof>
+            </forbidden>
+            <inheritattributes/>
+            <limbslot>leg</limbslot>
+            <limbslotcount>all</limbslotcount>
+            <subsystems>
+                <cyberware>
+                    <name>Lamia Left Arm</name>
+                    <forced>Left</forced>
+                </cyberware>
+                <cyberware>
+                    <name>Lamia Right Arm</name>
+                    <forced>Right</forced>
+                </cyberware>
+            </subsystems>
+        </cyberware>
+        <cyberware>
+            <id>094e3c64-f909-402c-a520-dad3cb0d01cf</id>
+            <name>Lamia Left Arm</name>
+            <category>Cyberlimb</category>
+            <ess>3</ess>
+            <capacity>15</capacity>
+            <avail>12</avail>
+            <cost>0</cost>
+            <source>CF</source>
+            <page>87</page>
+            <allowgear>
+                <gearcategory>Custom</gearcategory>
+                <gearcategory>Sensors</gearcategory>
+            </allowgear>
+            <allowsubsystems>
+                <category>Bodyware</category>
+                <category>Cosmetic Enhancement</category>
+                <category>Cyberlimb</category>
+                <category>Cyberlimb Enhancement</category>
+                <category>Cyberlimb Accessory</category>
+                <category>Cyber Implant Weapon</category>
+                <category>Headware</category>
+            </allowsubsystems>
+            <selectside/>
+            <bonus>
+                <conditionmonitor>
+                    <physical>1</physical>
+                </conditionmonitor>
+            </bonus>
+            <hide/>
+            <limbslot>leg</limbslot>
+        </cyberware>
+        <cyberware>
+            <id>b1f623f8-b45c-4e9d-a69c-27b612fa6571</id>
+            <name>Dermal Sheath</name>
+            <category>Bodyware</category>
+            <ess>FixedValues(0.6,1,1.6)</ess>
+            <capacity>0</capacity>
+            <avail>FixedValues(8,12,16)</avail>
+            <cost>FixedValues(12500,15500,18500)</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <armor>Rating + 1</armor>
+            </bonus>
+            <forbidden>
+                <oneof>
+                    <cyberware>Dermal Plating</cyberware>
+                    <bioware>Orthoskin</bioware>
+                </oneof>
+            </forbidden>
+            <minrating>1</minrating>
+            <rating>3</rating>
+        </cyberware>
+        <cyberware>
+            <id>2ee09c3d-9068-483f-a1c4-96e8f5768097</id>
+            <name>Blood Circuit Control System</name>
+            <category>Bodyware</category>
+            <ess>1</ess>
+            <capacity>0</capacity>
+            <avail>15</avail>
+            <cost>30000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <conditionmonitor>
+                    <overflow>2</overflow>
+                </conditionmonitor>
+            </bonus>
+            <wirelessbonus>
+                <specificattribute>
+                    <name>BOD</name>
+                    <val>1</val>
+                </specificattribute>
+            </wirelessbonus>
+        </cyberware>
+        <cyberware>
+            <id>06761f3e-7cff-4504-a6e3-3d632aa7060d</id>
+            <name>Encephalon</name>
+            <category>Headware</category>
+            <ess>0.75</ess>
+            <capacity>0</capacity>
+            <avail>6</avail>
+            <cost>30000</cost>
+            <source>4e</source>
+            <page>1</page>
+            <bonus>
+                <skilllinkedattribute>
+                    <name>LOG</name>
+                    <bonus>1</bonus>
+                </skilllinkedattribute>
+                <mentallimit>1</mentallimit>
+            </bonus>
+            <wirelessbonus>
+                <skillgroup>
+                    <name>Cracking</name>
+                    <bonus>1</bonus>
+                </skillgroup>
+                <skillgroup>
+                    <name>Electronics</name>
+                    <bonus>1</bonus>
+                </skillgroup>
+            </wirelessbonus>
+            <notes>This can be taken by AIs. The wireless bonus represents the effects of the Encephalon while in VR.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>a4f11b4b-7b4f-42fb-8130-bcf898e70065</id>
+            <name>Lamia Right Arm</name>
+            <category>Cyberlimb</category>
+            <ess>3</ess>
+            <capacity>15</capacity>
+            <avail>12</avail>
+            <cost>0</cost>
+            <source>CF</source>
+            <page>87</page>
+            <allowgear>
+                <gearcategory>Custom</gearcategory>
+                <gearcategory>Sensors</gearcategory>
+            </allowgear>
+            <allowsubsystems>
+                <category>Bodyware</category>
+                <category>Cosmetic Enhancement</category>
+                <category>Cyberlimb</category>
+                <category>Cyberlimb Enhancement</category>
+                <category>Cyberlimb Accessory</category>
+                <category>Cyber Implant Weapon</category>
+                <category>Headware</category>
+            </allowsubsystems>
+            <selectside/>
+            <bonus>
+                <conditionmonitor>
+                    <physical>1</physical>
+                </conditionmonitor>
+            </bonus>
+            <hide/>
+            <limbslot>leg</limbslot>
+        </cyberware>
+        <cyberware>
+            <id>ebbd9dc7-cadd-4d00-809d-79f5f95dcfa9</id>
+            <name>Mechanical Heart</name>
+            <category>Bodyware</category>
+            <ess>Rating * 0.3</ess>
+            <capacity>0</capacity>
+            <avail>(Rating * 5)</avail>
+            <cost>Rating * 30000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <specificattribute>
+                    <name>BOD</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+            <rating>3</rating>
+        </cyberware>
+        <cyberware>
+            <id>7d885723-44c8-4060-af42-1d4c4406f392</id>
+            <name>Datajack</name>
+            <limit>False</limit>
+            <category>Skullware</category>
+            <capacity>[1]</capacity>
+            <avail>2</avail>
+            <cost>1000</cost>
+            <gears>
+                <usegear>
+                    <name>Universal Connector Cord</name>
+                    <category>Tools</category>
+                    <rating>1</rating>
+                </usegear>
+            </gears>
+            <!--<wirelessbonus><noiserereduction>1</noiserereduction></wirelessbonus> -->
+            <source>SR5</source>
+            <page>452</page>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>24cddb22-fccb-45fa-925b-3ecdee196a91</id>
+            <name>Datajack Plus</name>
+            <limit>False</limit>
+            <category>Skullware</category>
+            <capacity>[2]</capacity>
+            <avail>4</avail>
+            <cost>Rating*3500</cost>
+            <rating>3</rating>
+            <programs>Rating</programs>
+            <gears>
+                <usegear>
+                    <name>Universal Connector Cord</name>
+                    <category>Tools</category>
+                    <rating>1</rating>
+                </usegear>
+            </gears>
+            <allowgear>
+                <gearcategory>Common Programs</gearcategory>
+                <gearcategory>Hacking Programs</gearcategory>
+            </allowgear>
+            <source>KC</source>
+            <page>65</page>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>0ca23da6-d60b-4f0f-9091-9304daadec3b</id>
+            <name>Dream Link</name>
+            <category>Skullware</category>
+            <capacity>[1]</capacity>
+            <avail>8</avail>
+            <cost>1000</cost>
+            <source>CF</source>
+            <page>79</page>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>859596c8-23df-49b3-937a-5a34e2a2a450</id>
+            <name>Flashback System</name>
+            <category>Skullware</category>
+            <capacity>[3]</capacity>
+            <avail>8R</avail>
+            <cost>6000</cost>
+            <source>CF</source>
+            <page>151</page>
+            <bannedwaregrades>
+                <grade>Greyware</grade>
+                <grade>Greyware (Adapsin)</grade>
+            </bannedwaregrades>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>696c8909-1565-463e-a697-38a1eb3e3a36</id>
+            <name>Simrig</name>
+            <category>Skullware</category>
+            <capacity>[1]</capacity>
+            <avail>12R</avail>
+            <cost>4000</cost>
+            <source>SR5</source>
+            <page>452</page>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>529e7592-1d64-4ed6-b416-4f4a5a2857e7</id>
+            <name>Skilljack</name>
+            <category>Skullware</category>
+            <capacity>[1]</capacity>
+            <avail>Rating * 2</avail>
+            <cost>Rating * 1000</cost>
+            <source>SR5</source>
+            <page>452</page>
+            <bonus>
+                <skillsoftaccess precedence="0">Rating</skillsoftaccess>
+            </bonus>
+            <rating>6</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>77aaa6bb-13c9-4354-b685-cddf1d7663be</id>
+            <name>Visualizer</name>
+            <category>Skullware</category>
+            <capacity>[1]</capacity>
+            <avail>8</avail>
+            <cost>2000</cost>
+            <source>CF</source>
+            <page>81</page>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>221d20be-3e8c-48fc-bab8-aefca056f665</id>
+            <name>Math SPU</name>
+            <category>Skullware</category>
+            <capacity>[1]</capacity>
+            <avail>8</avail>
+            <cost>2000</cost>
+            <source>CF</source>
+            <page>80</page>
+            <bonus>
+                <limitmodifier>
+                    <limit>Mental</limit>
+                    <value>1</value>
+                    <condition>LimitCondition_SkillsKnowledgeScientificTechnical</condition>
+                </limitmodifier>
+                <specificskill>
+                    <name>Mathematics</name>
+                    <bonus>4</bonus>
+                </specificskill>
+            </bonus>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>5a5b81b6-4858-4e43-8bda-ad87e67f3d5e</id>
+            <name>Attention Coprocessor</name>
+            <category>Skullware</category>
+            <capacity>[1]</capacity>
+            <avail>8</avail>
+            <avail>8</avail>
+            <cost>3000</cost>
+            <source>CF</source>
+            <page>78</page>
+            <bonus>
+                <limitmodifier>
+                    <limit>Mental</limit>
+                    <value>1</value>
+                    <condition>LimitCondition_SkillsActivePerception</condition>
+                </limitmodifier>
+            </bonus>
+            <wirelessbonus>
+                <specificskill>
+                    <name>Perception</name>
+                    <bonus>1</bonus>
+                </specificskill>
+            </wirelessbonus>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>6b4e8b5b-b09f-453c-8977-8f5348babdeb</id>
+            <name>Commlink Slot</name>
+            <limit>False</limit>
+            <category>Skullware</category>
+            <ess>0</ess>
+            <capacity>[0]</capacity>
+            <avail>0</avail>
+            <cost>0</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <allowgear>
+                <gearcategory>Commlinks</gearcategory>
+            </allowgear>
+            <required>
+                <parentdetails>
+                    <name>Commlink</name>
+                </parentdetails>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>206b17d2-3b62-4f3f-b029-4f32e4f0328b</id>
+            <name>Cyberdeck Slot</name>
+            <limit>False</limit>
+            <category>Skullware</category>
+            <ess>0</ess>
+            <capacity>[0]</capacity>
+            <avail>0</avail>
+            <cost>0</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <allowgear>
+                <gearcategory>Cyberdecks</gearcategory>
+            </allowgear>
+            <required>
+                <parentdetails>
+                    <name>Cyberdeck</name>
+                </parentdetails>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>66c059ec-b9a1-4110-9adf-7584f3eca383</id>
+            <name>Cyberwings</name>
+            <category>Bodyware</category>
+            <ess>2</ess>
+            <capacity>[7]</capacity>
+            <avail>18R</avail>
+            <cost>50000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <movementreplace>
+                    <category>Fly</category>
+                    <speed>walk</speed>
+                    <val>2</val>
+                </movementreplace>
+                <movementreplace>
+                    <category>Fly</category>
+                    <speed>run</speed>
+                    <val>8</val>
+                </movementreplace>
+                <movementreplace>
+                    <category>Fly</category>
+                    <speed>sprint</speed>
+                    <val>300</val>
+                </movementreplace>
+            </bonus>
+        </cyberware>
+        <cyberware>
+            <id>928f18c8-3ed2-4d42-80cf-b0f059c33ad2</id>
+            <name>Speed Booster</name>
+            <category>Bodyware</category>
+            <ess>0.5</ess>
+            <capacity>0</capacity>
+            <avail>12R</avail>
+            <cost>25000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <notes>Running and Sprinting no longer take actions and do not penalize attacks. The first use of Dodge or
+                RFYL in a combat turn does not cost Initiative.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>74d817a2-0184-4f22-8e23-b807eebc1c8d</id>
+            <name>Grey Mana Dermal Plating</name>
+            <category>Bodyware</category>
+            <ess>Rating * 0.1</ess>
+            <capacity>0</capacity>
+            <avail>15R</avail>
+            <cost>10000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <spellresistance>Rating</spellresistance>
+            </bonus>
+            <required>
+                <oneof>
+                    <cyberware>Dermal Plating</cyberware>
+                </oneof>
+            </required>
+            <rating>6</rating>
+            <notes>Grey Mana Dermal Plating's rating and grade must match your Dermal Plating rating and grade.</notes>
+        </cyberware>
+        <cyberware>
+            <id>e97adf67-bc97-432c-8c0b-ec73449248a1</id>
+            <name>Grey Mana Bone Lacing</name>
+            <category>Bodyware</category>
+            <ess>0.2</ess>
+            <capacity>0</capacity>
+            <avail>15R</avail>
+            <cost>5000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <spellresistance>Rating</spellresistance>
+            </bonus>
+            <required>
+                <oneof>
+                    <cyberwarecontains>Bone Lacing</cyberwarecontains>
+                </oneof>
+            </required>
+            <notes>Subtracts 1 hit from any Health, mana-based Illusion, or mental Manipulation spells that affect the
+                character. Bare-handed unarmed attacks ignore ItNW. Must be of identical grade to the character's Bone
+                Lacing.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>a84cea04-34f9-4cc5-abf5-52b916871b71</id>
+            <name>Active Control Rig</name>
+            <category>Headware</category>
+            <ess>Rating * 0.8</ess>
+            <capacity>0</capacity>
+            <avail>9</avail>
+            <cost>Rating * 37500</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <minrating>1</minrating>
+            <rating>2</rating>
+            <gears>
+                <usegear>
+                    <name>Sim Module, Hot</name>
+                    <category>Commlink Accessories</category>
+                </usegear>
+            </gears>
+            <subsystems>
+                <cyberware>
+                    <name>Datajack</name>
+                </cyberware>
+            </subsystems>
+        </cyberware>
 
-		<cyberware>
-			<id>90a68769-f60f-4173-8a56-58ccd82e2dd2</id>
-			<name>Simsense Interface Overdrive</name>
-			<category>Headware</category>
-			<ess>Rating * 0.2</ess>
-			<capacity>0</capacity>
-			<avail>(Rating * 6)R</avail>
-			<cost>Rating * 15000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<specificattribute>
-					<name>INT</name>
-					<val>Rating</val>
-				</specificattribute>
-			</bonus>
-			<rating>4</rating>
-			<notes>This cyberware only functions while in VR.</notes>
-		</cyberware>
-		<cyberware>
-			<id>66e6c7bd-08b5-4c07-bbc4-d5c6842ed158</id>
-			<name>Grey Mana Cyberlimb Armor</name>
-			<limit>False</limit>
-			<category>Cyberlimb Enhancement</category>
-			<ess>0</ess>
-			<capacity>[1]</capacity>
-			<avail>15R</avail>
-			<cost>6000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<spellresistance>1</spellresistance>
-			</bonus>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>64ae82b7-a99d-43e9-b8d0-b044fc66bd69</id>
-			<name>Additional Cyberarm Mount</name>
-			<category>Cyberlimb</category>
-			<ess>Rating * 0.2</ess>
-			<capacity>0</capacity>
-			<avail>8</avail>
-			<cost>Rating * 5000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<addlimb>
-					<limbslot>arm</limbslot>
-					<val>Rating</val>
-				</addlimb>
-			</bonus>
-			<rating>4</rating>
-		</cyberware>
-		<cyberware>
-			<id>569df4c5-2ee8-4192-b6a7-44f988c04a11</id>
-			<name>Tentacle Modification</name>
-			<limit>False</limit>
-			<category>Cyberlimb Enhancement</category>
-			<ess>0</ess>
-			<capacity>[5]</capacity>
-			<avail>12</avail>
-			<cost>2000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<limitmodifier>
-					<limit>Physical</limit>
-					<value>1</value>
-					<condition>Subdual combat</condition>
-				</limitmodifier>
-			</bonus>
-			<requireparent />
-			<required>
-				<parentdetails>
-					<OR>
-						<NONE />
-						<name operation="contains">Full Arm</name>
-						<name operation="contains">Lower Arm</name>
-						<name operation="contains">Hand</name>
-						<name operation="contains">Drone Arm</name>
-					</OR>
-				</parentdetails>
-			</required>
-			<notes>Subudal attacks gain +1 DV and -2 AP per tentacle.</notes>
-		</cyberware>
-		<cyberware>
-			<id>53f1f606-5717-4dde-9118-e78ba88a8cbd</id>
-			<name>Articulated Weapons Mount</name>
-			<limit>False</limit>
-			<category>Cyber Implant Weapon</category>
-			<ess>1.5</ess>
-			<capacity>[4]</capacity>
-			<avail>9F</avail>
-			<cost>10000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<notes>Can hold a single weapon of up to Assault Rifle size. Uses Torso Agility + (Autosoft or Activesoft Rating) to attack.</notes>
-		</cyberware>
-		<cyberware>
-			<id>e3e52fe9-7747-4000-9039-4c97bb682cec</id>
-			<name>Shotgun Palm/Knee</name>
-			<limit>False</limit>
-			<category>Cyber Implant Weapon</category>
-			<ess>0.6</ess>
-			<capacity>[5]</capacity>
-			<avail>9F</avail>
-			<cost>5000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<addweapon>Shotgun Palm/Knee</addweapon>
-			<allowsubsystems>
-				<category>Cyber Implant Weapon Accessory</category>
-			</allowsubsystems>
-		</cyberware>
-		<cyberware>
-			<id>ad23be46-730c-4fdb-81a5-f49a38ce6f09</id>
-			<name>Tesla Coil</name>
-			<limit>False</limit>
-			<category>Cyber Implant Weapon</category>
-			<ess>1</ess>
-			<capacity>[8]</capacity>
-			<avail>21F</avail>
-			<cost>15000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<addweapon>Tesla Coil</addweapon>
-			<allowsubsystems>
-				<category>Cyber Implant Weapon Accessory</category>
-			</allowsubsystems>
-		</cyberware>
-		<!-- 6e Nanoware -->
-		<cyberware>
-			<id>44646865-d6b7-49de-a7a4-2e2403de8378</id>
-			<name>Nano Health Suite</name>
-			<limit>False</limit>
-			<category>Hard Nanoware</category>
-			<ess>0</ess>
-			<capacity>0</capacity>
-			<avail>6R</avail>
-			<cost>Rating * 600</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<pathogencontactresist>Rating</pathogencontactresist>
-				<pathogeningestionresist>Rating</pathogeningestionresist>
-				<pathogeninhalationresist>Rating</pathogeninhalationresist>
-				<pathogeninjectionresist>Rating</pathogeninjectionresist>
-				<toxincontactresist>Rating</toxincontactresist>
-				<toxiningestionresist>Rating</toxiningestionresist>
-				<toxininhalationresist>Rating</toxininhalationresist>
-				<toxininjectionresist>Rating</toxininjectionresist>
-			</bonus>
-			<forcegrade>None</forcegrade>
-			<rating>6</rating>
-		</cyberware>
-		<cyberware>
-			<id>e56846af-361a-4fdf-ae54-e174c2e611f6</id>
-			<name>Augmented Neural Network</name>
-			<limit>False</limit>
-			<category>Soft Nanoware</category>
-			<ess>0</ess>
-			<capacity>[Rating]</capacity>
-			<avail>15F</avail>
-			<cost>Rating * 1000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<initiativepass precedence="0">1</initiativepass>
-				<dodge>Rating * .33</dodge>
-			</bonus>
-			<forcegrade>None</forcegrade>
-			<rating>6</rating>
-		</cyberware>
-		<cyberware>
-			<id>512cf436-0767-4762-8464-b5f3b45a04b0</id>
-			<name>Bio-Response Override</name>
-			<limit>False</limit>
-			<category>Soft Nanoware</category>
-			<ess>0</ess>
-			<capacity>0</capacity>
-			<avail>18F</avail>
-			<cost>Rating * 700</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<specificattribute>
-					<name>WIL</name>
-					<val>1</val>
-				</specificattribute>
-				<conditionmonitor>
-					<thresholdoffset>Rating</thresholdoffset>
-				</conditionmonitor>
-			</bonus>
-			<forcegrade>None</forcegrade>
-			<rating>6</rating>
-		</cyberware>
-		<cyberware>
-			<id>d20df47c-847d-42a7-8c40-fec096a7c157</id>
-			<name>Extracellular Reinforcement</name>
-			<limit>False</limit>
-			<category>Hard Nanoware</category>
-			<ess>0</ess>
-			<capacity>0</capacity>
-			<avail>12F</avail>
-			<cost>Rating * 1000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<damageresistance>Rating * 0.33</damageresistance>
-				<conditionmonitor>
-					<physical>1</physical>
-				</conditionmonitor>
-			</bonus>
-			<forcegrade>None</forcegrade>
-			<rating>6</rating>
-		</cyberware>
-		<cyberware>
-			<id>3695aa5a-cb64-40ff-bdfd-d90fa6ed9cab</id>
-			<name>Neural Pattern Reinforcement</name>
-			<limit>False</limit>
-			<category>Soft Nanoware</category>
-			<ess>0</ess>
-			<capacity>0</capacity>
-			<avail>15F</avail>
-			<cost>Rating * 1400</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<forcegrade>None</forcegrade>
-			<rating>6</rating>
-		</cyberware>
-		<cyberware>
-			<id>7aa80c73-7983-4248-a6d7-ab4b5c0dce95</id>
-			<name>NPR Skill Boost</name>
-			<limit>False</limit>
-			<category>Soft Nanoware</category>
-			<ess>0</ess>
-			<capacity>0</capacity>
-			<avail>0</avail>
-			<cost>0</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<required>
-				<oneof>
-					<cyberware>Neural Pattern Reinforcement</cyberware>
-				</oneof>
-			</required>
-			<bonus>
-				<selectskill limittoattribute="BOD,AGI,REA,STR">
-					<val>1</val>
-				</selectskill>
-			</bonus>
-			<forcegrade>None</forcegrade>
-		</cyberware>
-		<cyberware>
-			<id>06c25d63-2903-45ba-aebf-33ef39edf692</id>
-			<name>Neurochemical Regulator</name>
-			<limit>False</limit>
-			<category>Soft Nanoware</category>
-			<ess>0</ess>
-			<capacity>0</capacity>
-			<avail>15F</avail>
-			<cost>Rating * 900</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<specificattribute>
-					<name>CHA</name>
-					<val>1</val>
-				</specificattribute>
-				<composure>Rating</composure>
-			</bonus>
-			<forcegrade>None</forcegrade>
-			<rating>6</rating>
-		</cyberware>
-		<cyberware>
-			<id>38064726-9f66-4bf8-882a-138693575ffd</id>
-			<name>Muscular Amplfiier</name>
-			<limit>False</limit>
-			<category>Hard Nanoware</category>
-			<ess>0</ess>
-			<capacity>0</capacity>
-			<avail>12F</avail>
-			<cost>Rating * 1500</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<weaponcategoryap>
-					<name>Unarmed</name>
-					<bonus>Rating</bonus>
-				</weaponcategoryap>
-				<weaponcategoryap>
-					<name>Blades</name>
-					<bonus>Rating</bonus>
-				</weaponcategoryap>
-				<weaponcategoryap>
-					<name>Clubs</name>
-					<bonus>Rating</bonus>
-				</weaponcategoryap>
-			</bonus>
-			<forcegrade>None</forcegrade>
-			<rating>3</rating>
-			<notes>-Rating to AP.</notes>
-		</cyberware>
-		<cyberware>
-			<id>3e642a97-5da2-4664-bd6a-28633ea22bf3</id>
-			<name>Eye Laser System</name>
-			<limit>False</limit>
-			<category>Eyeware</category>
-			<ess>0</ess>
-			<capacity>[4]</capacity>
-			<avail>6</avail>
-			<cost>6000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<notes>Acts as a laser rangefinder and laser microphone. Can be used to transmit to other eye laser systems via eye contact. Can blind targets using the DEW skill.</notes>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>90ecd22a-2403-47da-92c4-8a99ae0b8dba</id>
-			<name>Smartlink (Throwback)</name>
-			<category>Bodyware</category>
-			<ess>FixedValues(0.2,0.3,0.4,0.5)</ess>
-			<capacity>0</capacity>
-			<avail>8R</avail>
-			<cost>5000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<smartlink>2</smartlink>
-			</bonus>
-			<minrating>1</minrating>
-			<rating>4</rating>
-			<notes>Provides the Smartlink wireless bonus of +2 dice even when wireless off. Base Essence cost is 0.5, -0.1 Essence for each of the following: Simrig, Image Link, and Induction Pad or Skinlink Echo.</notes>
-		</cyberware>
-		<cyberware>
-			<id>2c83b652-68f5-4071-ad2a-026e1fd0cf6c</id>
-			<name>Smartlink-2 Upgrade</name>
-			<category>Bodyware</category>
-			<ess>0</ess>
-			<capacity>0</capacity>
-			<avail>16R</avail>
-			<cost>25000</cost>
-			<required>
-				<allof>
-				<cyberware>Smartlink (Throwback)</cyberware>
-				</allof>
-			</required>
-			<source>4PR</source>
-			<page>1</page>
-			<notes>Halves called shot penalties (does not stack with Sharpshooter/Strive for Perfection). -1 Threshold for grenade/rocket attacks. Must be of the same grade as the Throwback Smartlink.</notes>
-		</cyberware>
-		<cyberware>
-		<id>91601bc8-04f0-4883-9698-82a3504385d2</id>
-		<name>Bone Lacing (Kevlar)</name>
-		<category>Bodyware</category>
-		<ess>0.6</ess>
-		<capacity>0</capacity>
-		<avail>10</avail>
-		<cost>15000</cost>
-		<source>4PR</source>
-		<page>1</page>
-		<bonus>
-			<armor>2</armor>
-			<damageresistance>1</damageresistance>
-		</bonus>
-		<forbidden>
-			<oneof>
-			<cyberwarecontains>Bone Lacing</cyberwarecontains>
-			<bioware>Bone Density Augmentation</bioware>
-			</oneof>
-		</forbidden>
-		<notes>Kevlar Bone Lacing does not show up on cyberware scanners.</notes>
-		</cyberware>
-		<cyberware>
-		<id>dcd4e4e3-a868-4210-80fe-b48715cb905a</id>
-		<name>Bone Lacing (Ceramic)</name>
-		<category>Bodyware</category>
-		<ess>0.75</ess>
-		<capacity>0</capacity>
-		<avail>10</avail>
-		<cost>15000</cost>
-		<source>4PR</source>
-		<page>1</page>
-		<bonus>
-			<armor>1</armor>
-			<damageresistance>2</damageresistance>
-			<unarmeddv>1</unarmeddv>
-			<unarmeddvphysical />
-		</bonus>
-		<forbidden>
-			<oneof>
-			<cyberwarecontains>Bone Lacing</cyberwarecontains>
-			<bioware>Bone Density Augmentation</bioware>
-			</oneof>
-		</forbidden>
-		<notes>Ceramic Bone Lacing does not show up on cyberware scanners.</notes>
-		</cyberware>
-			<cyberware>
-			<id>26381bb5-2755-4841-b8a3-5152d5c53e74</id>
-			<name>Smartlink Induction Pad</name>
-			<limit>{arm}</limit>
-			<category>Cyberlimb Enhancement</category>
-			<ess>0.1</ess>
-			<capacity>[1]</capacity>
-			<avail>8R</avail>
-			<cost>1000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<blocksmounts>wrist,elbow,shoulder</blocksmounts>
-			<selectside />
-			<required>
-				<allof>
-				<cyberware>Smartlink (Throwback)</cyberware>
-				<parentdetails>
-				<OR>
-					<NONE />
-					<name operation="contains">Full Arm</name>
-					<name operation="contains">Lower Arm</name>
-					<name operation="contains">Hand</name>
-					<name operation="contains">Drone Arm</name>
-				</OR>
-				</parentdetails>
-				</allof>
-			</required>
-			<notes>At least one is required to use the Throwback Smartlink. The Throwback Smartlink comes with one by default. Installing the default induction pad into a cyberlimb reduces the smartlink essence cost by 0.1.</notes>
-		</cyberware>
-		<cyberware>
-      <id>de3e1719-2c7c-4ad1-8d1d-bd5447d1b05d</id>
-      <name>Surface Toner</name>
-      <limit>False</limit>
-      <category>Cosmetic Enhancement</category>
-      <capacity>[1]</capacity>
-      <avail>4</avail>
-      <cost>800</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <notes>Only covers the cyberlimb which it is installed. In other words, one is needed for each installed cyberlimb. Compatible with Skin Toner (which only applies to natural skin) and is a requirement for Chameleon Processor to have an effect.</notes>
-    </cyberware>
-		<cyberware>
-			<id>09b447b8-b6c7-42a6-a85a-0843d84c95fe</id>
-			<name>Integrity Enhancement</name>
-			<limit>False</limit>
-			<category>Cyberlimb Enhancement</category>
-			<ess>0</ess>
-			<capacity>[Rating]</capacity>
-			<avail>10</avail>
-			<cost>Rating * 3000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<notes>Adds +Rating damage resistance against called shots which target the limb. Torso/Head Integrity Enhancement applies against CS: Vitals as well.</notes>
-			<rating>3</rating>
-			<requireparent />
-		</cyberware>
-		<cyberware>
-			<id>41771118-3fd6-46ed-bea3-5e932ae292f4</id>
-			<name>Move-by-Wire System (Throwback)</name>
-			<category>Bodyware</category>
-			<ess>FixedValues(5,7)</ess>
-			<capacity>0</capacity>
-			<avail>FixedValues(24F,36F)</avail>
-			<cost>Rating * 250000</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<bonus>
-				<initiative precedence="0">FixedValues(9,12)</initiative>
-				<initiativepass precedence="0">Rating</initiativepass>
-				<dodge>Rating</dodge>
-				<specificattribute>
-					<name>REA</name>
-					<val>FixedValues(4,6)</val>
-					<aug>FixedValues(0,2)</aug>
-				</specificattribute>
-				<skilllinkedattribute>
-					<name>AGI</name>
-					<bonus>Rating</bonus>
-				</skilllinkedattribute>
-				<skilllinkedattribute>
-					<name>REA</name>
-					<bonus>Rating</bonus>
-				</skilllinkedattribute>
-				<skilllinkedattribute>
-					<name>CHA</name>
-					<bonus>FixedValues(-3,-4)</bonus>
-				</skilllinkedattribute>
-				<sociallimit>FixedValues(-3,-4)</sociallimit>
-				<disablequality>Catlike Reflexes</disablequality>
-			</bonus>
-			<minrating>1</minrating>
-			<rating>2</rating>
-			<notes>
-				Uses (Rating + 2) Monthly Focus points for medical care. If the character lacks enough focus points, it costs 10,000 nuyen per missing point per month.
+        <cyberware>
+            <id>16b45886-2916-48eb-aea5-ecb74da835bd</id>
+            <name>Universal Control Rig</name>
+            <category>Headware</category>
+            <ess>Rating * 1.1</ess>
+            <capacity>0</capacity>
+            <avail>(Rating * 8)R</avail>
+            <cost>FixedValues(60000,120000,240000)</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <minrating>1</minrating>
+            <rating>3</rating>
+            <gears>
+                <usegear>
+                    <name>Sim Module, Hot</name>
+                    <category>Commlink Accessories</category>
+                </usegear>
+            </gears>
+            <subsystems>
+                <cyberware>
+                    <name>Datajack</name>
+                </cyberware>
+            </subsystems>
+        </cyberware>
 
-				Taking (4-Rating) or more boxes of physical damage in a stressful situation requires a WIL test, threshold (Rating * 2). Failure causes seizures.
+        <cyberware>
+            <id>90a68769-f60f-4173-8a56-58ccd82e2dd2</id>
+            <name>Simsense Interface Overdrive</name>
+            <category>Headware</category>
+            <ess>Rating * 0.2</ess>
+            <capacity>0</capacity>
+            <avail>(Rating * 6)R</avail>
+            <cost>Rating * 15000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <specificattribute>
+                    <name>INT</name>
+                    <val>Rating</val>
+                </specificattribute>
+            </bonus>
+            <rating>4</rating>
+            <notes>This cyberware only functions while in VR.</notes>
+        </cyberware>
+        <cyberware>
+            <id>66e6c7bd-08b5-4c07-bbc4-d5c6842ed158</id>
+            <name>Grey Mana Cyberlimb Armor</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[1]</capacity>
+            <avail>15R</avail>
+            <cost>6000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <spellresistance>1</spellresistance>
+            </bonus>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>64ae82b7-a99d-43e9-b8d0-b044fc66bd69</id>
+            <name>Additional Cyberarm Mount</name>
+            <category>Cyberlimb</category>
+            <ess>Rating * 0.2</ess>
+            <capacity>0</capacity>
+            <avail>8</avail>
+            <cost>Rating * 5000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <addlimb>
+                    <limbslot>arm</limbslot>
+                    <val>Rating</val>
+                </addlimb>
+            </bonus>
+            <rating>4</rating>
+        </cyberware>
+        <cyberware>
+            <id>569df4c5-2ee8-4192-b6a7-44f988c04a11</id>
+            <name>Tentacle Modification</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[5]</capacity>
+            <avail>12</avail>
+            <cost>2000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <limitmodifier>
+                    <limit>Physical</limit>
+                    <value>1</value>
+                    <condition>Subdual combat</condition>
+                </limitmodifier>
+            </bonus>
+            <requireparent/>
+            <required>
+                <parentdetails>
+                    <OR>
+                        <NONE/>
+                        <name operation="contains">Full Arm</name>
+                        <name operation="contains">Lower Arm</name>
+                        <name operation="contains">Hand</name>
+                        <name operation="contains">Drone Arm</name>
+                    </OR>
+                </parentdetails>
+            </required>
+            <notes>Subudal attacks gain +1 DV and -2 AP per tentacle.</notes>
+        </cyberware>
+        <cyberware>
+            <id>53f1f606-5717-4dde-9118-e78ba88a8cbd</id>
+            <name>Articulated Weapons Mount</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>1.5</ess>
+            <capacity>[4]</capacity>
+            <avail>9F</avail>
+            <cost>10000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <notes>Can hold a single weapon of up to Assault Rifle size. Uses Torso Agility + (Autosoft or Activesoft
+                Rating) to attack.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>e3e52fe9-7747-4000-9039-4c97bb682cec</id>
+            <name>Shotgun Palm/Knee</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>0.6</ess>
+            <capacity>[5]</capacity>
+            <avail>9F</avail>
+            <cost>5000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <addweapon>Shotgun Palm/Knee</addweapon>
+            <allowsubsystems>
+                <category>Cyber Implant Weapon Accessory</category>
+            </allowsubsystems>
+        </cyberware>
+        <cyberware>
+            <id>ad23be46-730c-4fdb-81a5-f49a38ce6f09</id>
+            <name>Tesla Coil</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>1</ess>
+            <capacity>[8]</capacity>
+            <avail>21F</avail>
+            <cost>15000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <addweapon>Tesla Coil</addweapon>
+            <allowsubsystems>
+                <category>Cyber Implant Weapon Accessory</category>
+            </allowsubsystems>
+        </cyberware>
+        <!-- 6e Nanoware -->
+        <cyberware>
+            <id>44646865-d6b7-49de-a7a4-2e2403de8378</id>
+            <name>Nano Health Suite</name>
+            <limit>False</limit>
+            <category>Hard Nanoware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>6R</avail>
+            <cost>Rating * 600</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <pathogencontactresist>Rating</pathogencontactresist>
+                <pathogeningestionresist>Rating</pathogeningestionresist>
+                <pathogeninhalationresist>Rating</pathogeninhalationresist>
+                <pathogeninjectionresist>Rating</pathogeninjectionresist>
+                <toxincontactresist>Rating</toxincontactresist>
+                <toxiningestionresist>Rating</toxiningestionresist>
+                <toxininhalationresist>Rating</toxininhalationresist>
+                <toxininjectionresist>Rating</toxininjectionresist>
+            </bonus>
+            <forcegrade>None</forcegrade>
+            <rating>6</rating>
+        </cyberware>
+        <cyberware>
+            <id>e56846af-361a-4fdf-ae54-e174c2e611f6</id>
+            <name>Augmented Neural Network</name>
+            <limit>False</limit>
+            <category>Soft Nanoware</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>15F</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <initiativepass precedence="0">1</initiativepass>
+                <dodge>Rating * .33</dodge>
+            </bonus>
+            <forcegrade>None</forcegrade>
+            <rating>6</rating>
+        </cyberware>
+        <cyberware>
+            <id>512cf436-0767-4762-8464-b5f3b45a04b0</id>
+            <name>Bio-Response Override</name>
+            <limit>False</limit>
+            <category>Soft Nanoware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>18F</avail>
+            <cost>Rating * 700</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <specificattribute>
+                    <name>WIL</name>
+                    <val>1</val>
+                </specificattribute>
+                <conditionmonitor>
+                    <thresholdoffset>Rating</thresholdoffset>
+                </conditionmonitor>
+            </bonus>
+            <forcegrade>None</forcegrade>
+            <rating>6</rating>
+        </cyberware>
+        <cyberware>
+            <id>d20df47c-847d-42a7-8c40-fec096a7c157</id>
+            <name>Extracellular Reinforcement</name>
+            <limit>False</limit>
+            <category>Hard Nanoware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>12F</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <damageresistance>Rating * 0.33</damageresistance>
+                <conditionmonitor>
+                    <physical>1</physical>
+                </conditionmonitor>
+            </bonus>
+            <forcegrade>None</forcegrade>
+            <rating>6</rating>
+        </cyberware>
+        <cyberware>
+            <id>3695aa5a-cb64-40ff-bdfd-d90fa6ed9cab</id>
+            <name>Neural Pattern Reinforcement</name>
+            <limit>False</limit>
+            <category>Soft Nanoware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>15F</avail>
+            <cost>Rating * 1400</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <forcegrade>None</forcegrade>
+            <rating>6</rating>
+        </cyberware>
+        <cyberware>
+            <id>7aa80c73-7983-4248-a6d7-ab4b5c0dce95</id>
+            <name>NPR Skill Boost</name>
+            <limit>False</limit>
+            <category>Soft Nanoware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>0</avail>
+            <cost>0</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <oneof>
+                    <cyberware>Neural Pattern Reinforcement</cyberware>
+                </oneof>
+            </required>
+            <bonus>
+                <selectskill limittoattribute="BOD,AGI,REA,STR">
+                    <val>1</val>
+                </selectskill>
+            </bonus>
+            <forcegrade>None</forcegrade>
+        </cyberware>
+        <cyberware>
+            <id>06c25d63-2903-45ba-aebf-33ef39edf692</id>
+            <name>Neurochemical Regulator</name>
+            <limit>False</limit>
+            <category>Soft Nanoware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>15F</avail>
+            <cost>Rating * 900</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <specificattribute>
+                    <name>CHA</name>
+                    <val>1</val>
+                </specificattribute>
+                <composure>Rating</composure>
+            </bonus>
+            <forcegrade>None</forcegrade>
+            <rating>6</rating>
+        </cyberware>
+        <cyberware>
+            <id>38064726-9f66-4bf8-882a-138693575ffd</id>
+            <name>Muscular Amplfiier</name>
+            <limit>False</limit>
+            <category>Hard Nanoware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>12F</avail>
+            <cost>Rating * 1500</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <weaponcategoryap>
+                    <name>Unarmed</name>
+                    <bonus>Rating</bonus>
+                </weaponcategoryap>
+                <weaponcategoryap>
+                    <name>Blades</name>
+                    <bonus>Rating</bonus>
+                </weaponcategoryap>
+                <weaponcategoryap>
+                    <name>Clubs</name>
+                    <bonus>Rating</bonus>
+                </weaponcategoryap>
+            </bonus>
+            <forcegrade>None</forcegrade>
+            <rating>3</rating>
+            <notes>-Rating to AP.</notes>
+        </cyberware>
+        <cyberware>
+            <id>3e642a97-5da2-4664-bd6a-28633ea22bf3</id>
+            <name>Eye Laser System</name>
+            <limit>False</limit>
+            <category>Eyeware</category>
+            <ess>0</ess>
+            <capacity>[4]</capacity>
+            <avail>6</avail>
+            <cost>6000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <notes>Acts as a laser rangefinder and laser microphone. Can be used to transmit to other eye laser systems
+                via eye contact. Can blind targets using the DEW skill.
+            </notes>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>90ecd22a-2403-47da-92c4-8a99ae0b8dba</id>
+            <name>Smartlink (Throwback)</name>
+            <category>Bodyware</category>
+            <ess>FixedValues(0.2,0.3,0.4,0.5)</ess>
+            <capacity>0</capacity>
+            <avail>8R</avail>
+            <cost>5000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <smartlink>2</smartlink>
+            </bonus>
+            <minrating>1</minrating>
+            <rating>4</rating>
+            <notes>Provides the Smartlink wireless bonus of +2 dice even when wireless off. Base Essence cost is 0.5,
+                -0.1 Essence for each of the following: Simrig, Image Link, and Induction Pad or Skinlink Echo.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>2c83b652-68f5-4071-ad2a-026e1fd0cf6c</id>
+            <name>Smartlink-2 Upgrade</name>
+            <category>Bodyware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>16R</avail>
+            <cost>25000</cost>
+            <required>
+                <allof>
+                    <cyberware>Smartlink (Throwback)</cyberware>
+                </allof>
+            </required>
+            <source>4PR</source>
+            <page>1</page>
+            <notes>Halves called shot penalties (does not stack with Sharpshooter/Strive for Perfection). -1 Threshold
+                for grenade/rocket attacks. Must be of the same grade as the Throwback Smartlink.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>91601bc8-04f0-4883-9698-82a3504385d2</id>
+            <name>Bone Lacing (Kevlar)</name>
+            <category>Bodyware</category>
+            <ess>0.6</ess>
+            <capacity>0</capacity>
+            <avail>10</avail>
+            <cost>15000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <armor>2</armor>
+                <damageresistance>1</damageresistance>
+            </bonus>
+            <forbidden>
+                <oneof>
+                    <cyberwarecontains>Bone Lacing</cyberwarecontains>
+                    <bioware>Bone Density Augmentation</bioware>
+                </oneof>
+            </forbidden>
+            <notes>Kevlar Bone Lacing does not show up on cyberware scanners.</notes>
+        </cyberware>
+        <cyberware>
+            <id>dcd4e4e3-a868-4210-80fe-b48715cb905a</id>
+            <name>Bone Lacing (Ceramic)</name>
+            <category>Bodyware</category>
+            <ess>0.75</ess>
+            <capacity>0</capacity>
+            <avail>10</avail>
+            <cost>15000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <armor>1</armor>
+                <damageresistance>2</damageresistance>
+                <unarmeddv>1</unarmeddv>
+                <unarmeddvphysical/>
+            </bonus>
+            <forbidden>
+                <oneof>
+                    <cyberwarecontains>Bone Lacing</cyberwarecontains>
+                    <bioware>Bone Density Augmentation</bioware>
+                </oneof>
+            </forbidden>
+            <notes>Ceramic Bone Lacing does not show up on cyberware scanners.</notes>
+        </cyberware>
+        <cyberware>
+            <id>26381bb5-2755-4841-b8a3-5152d5c53e74</id>
+            <name>Smartlink Induction Pad</name>
+            <limit>{arm}</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0.1</ess>
+            <capacity>[1]</capacity>
+            <avail>8R</avail>
+            <cost>1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <blocksmounts>wrist,elbow,shoulder</blocksmounts>
+            <selectside/>
+            <required>
+                <allof>
+                    <cyberware>Smartlink (Throwback)</cyberware>
+                    <parentdetails>
+                        <OR>
+                            <NONE/>
+                            <name operation="contains">Full Arm</name>
+                            <name operation="contains">Lower Arm</name>
+                            <name operation="contains">Hand</name>
+                            <name operation="contains">Drone Arm</name>
+                        </OR>
+                    </parentdetails>
+                </allof>
+            </required>
+            <notes>At least one is required to use the Throwback Smartlink. The Throwback Smartlink comes with one by
+                default. Installing the default induction pad into a cyberlimb reduces the smartlink essence cost by
+                0.1.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>de3e1719-2c7c-4ad1-8d1d-bd5447d1b05d</id>
+            <name>Surface Toner</name>
+            <limit>False</limit>
+            <category>Cosmetic Enhancement</category>
+            <capacity>[1]</capacity>
+            <avail>4</avail>
+            <cost>800</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <notes>Only covers the cyberlimb which it is installed. In other words, one is needed for each installed
+                cyberlimb. Compatible with Skin Toner (which only applies to natural skin) and is a requirement for
+                Chameleon Processor to have an effect.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>09b447b8-b6c7-42a6-a85a-0843d84c95fe</id>
+            <name>Integrity Enhancement</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>10</avail>
+            <cost>Rating * 3000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <notes>Adds +Rating damage resistance against called shots which target the limb. Torso/Head Integrity
+                Enhancement applies against CS: Vitals as well.
+            </notes>
+            <rating>3</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>41771118-3fd6-46ed-bea3-5e932ae292f4</id>
+            <name>Move-by-Wire System (Throwback)</name>
+            <category>Bodyware</category>
+            <ess>FixedValues(5,7)</ess>
+            <capacity>0</capacity>
+            <avail>FixedValues(24F,36F)</avail>
+            <cost>Rating * 250000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <initiative precedence="0">FixedValues(9,12)</initiative>
+                <initiativepass precedence="0">Rating</initiativepass>
+                <dodge>Rating</dodge>
+                <specificattribute>
+                    <name>REA</name>
+                    <val>FixedValues(4,6)</val>
+                    <aug>FixedValues(0,2)</aug>
+                </specificattribute>
+                <skilllinkedattribute>
+                    <name>AGI</name>
+                    <bonus>Rating</bonus>
+                </skilllinkedattribute>
+                <skilllinkedattribute>
+                    <name>REA</name>
+                    <bonus>Rating</bonus>
+                </skilllinkedattribute>
+                <skilllinkedattribute>
+                    <name>CHA</name>
+                    <bonus>FixedValues(-3,-4)</bonus>
+                </skilllinkedattribute>
+                <sociallimit>FixedValues(-3,-4)</sociallimit>
+                <disablequality>Catlike Reflexes</disablequality>
+            </bonus>
+            <minrating>1</minrating>
+            <rating>2</rating>
+            <notes>
+                Uses (Rating + 2) Monthly Focus points for medical care. If the character lacks enough focus points, it
+                costs 10,000 nuyen per missing point per month.
 
-				Seizures deal 3P + 3S damage. Both are resisted by Body only. R4+ Throwback MBW will immediately cause the character to go into seizures.
+                Taking (4-Rating) or more boxes of physical damage in a stressful situation requires a WIL test,
+                threshold (Rating * 2). Failure causes seizures.
 
-				At the end of each run, make a WIL test, threshold (Rating * 2). Failure means the character gains the TLE-X negative quality.
+                Seizures deal 3P + 3S damage. Both are resisted by Body only. R4+ Throwback MBW will immediately cause
+                the character to go into seizures.
 
-				Overrides all other initiative and reaction enhancements which do not explicitly stack with other init/reaction enhancements.
-			</notes>
-		</cyberware>
-		<cyberware>
-		  <id>6eb4d258-f94e-49c4-8582-f3ce27eec950</id>
-		  <name>CAPI</name>
-		  <category>Headware</category>
-		  <ess>Rating * 0.1</ess>
-		  <capacity>[Rating]</capacity>
-		  <avail>(Rating * 3)R</avail>
-		  <cost>Rating * 16000</cost>
-		  <source>4PR</source>
-		  <page>1</page>
-		  <bonus>
-			<judgeintentionsoffense>Rating</judgeintentionsoffense>
-		  	<sociallimit>Rating</sociallimit>
-		  </bonus>
-		  <rating>3</rating>
-		</cyberware>
-		<cyberware>
-		  <id>3304066a-af69-4813-998a-2434d0f99839</id>
-		  <name>RCC</name>
-		  <limit>False</limit>
-		  <category>Headware</category>
-		  <ess>0.4</ess>
-		  <capacity>[4]</capacity>
-		  <avail>8R</avail>
-		  <cost>10000</cost>
-		  <source>4PR</source>
-		  <page>1</page>
-		  <allowgear>
-			<gearcategory>Rigger Command Consoles</gearcategory>
-		  </allowgear>
-		  <bannedgrades>
-			<grade>Greyware</grade>
-			<grade>Greyware (Adapsin)</grade>
-		  </bannedgrades>
-		</cyberware>
-		<cyberware>
-			<id>41551e39-2f7a-4b5d-92c6-89d07c4dd7ba</id>
-			<name>Tissue Repair System</name>
-			<limit>False</limit>
-			<category>Hard Nanoware</category>
-			<ess>0</ess>
-			<capacity>0</capacity>
-			<avail>6R</avail>
-			<cost>Rating * 1200</cost>
-			<source>4PR</source>
-			<page>1</page>
-			<forcegrade>None</forcegrade>
-			<rating>6</rating>
-		</cyberware>
-		<cyberware>
-			<id>041bce16-2c0d-4809-aa71-4e7e6d6e57ba</id>
-			<name>Micro Manipulator</name>
-			<limit>False</limit>
-			<category>Bodyware</category>
-			<ess>0.05</ess>
-			<capacity>[1]</capacity>
-			<avail>10</avail>
-			<cost>4000</cost>
-			<source>4PR</source>
-			<page>1</page>
-		</cyberware>
-		<cyberware>
-		  <id>d391a8e8-a42e-42e4-8b2c-11dc1fcd873b</id>
-		  <name>Synthetic Features</name>
-		  <limit>False</limit>
-		  <category>Cyberlimb Enhancement</category>
-		  <ess>0</ess>
-		  <capacity>3</capacity>
-		  <avail>+Rating</avail>
-		  <cost>Rating * 5000</cost>
-		  <source>CF</source>
-		  <page>86</page>
-		  <rating>5</rating>
-		  <required>
-			<parentdetails>
-			  <OR>
-				<name operation="contains">Obvious Foot</name>
-				<name operation="contains">Obvious Hand</name>
-			  	<name operation="contains">Obvious Lower Leg</name>
-				<name operation="contains">Obvious Lower Arm</name>
-				<name>Obvious Skull</name>
-				<name operation="contains">Obvious Full Leg</name>
-				<name operation="contains">Obvious Full Arm</name>
-			  	<name>Obvious Torso</name>
-			  </OR>
-			</parentdetails>
-		  </required>
-			<notes>Rating 1 is synthetic, Rating 2-5 are equivalent of R-1 improved Synthskin</notes>
-		</cyberware>
+                At the end of each run, make a WIL test, threshold (Rating * 2). Failure means the character gains the
+                TLE-X negative quality.
 
-
-<cyberware>
-		  <id>c4e75dde-aa64-49af-bd84-e348074dc6e5</id>
-		  <name>Component Miniaturization (Hand/Foot/Half-Skull)</name>
-		  <limit>False</limit>
-		  <category>Cyberlimb Enhancement</category>
-		  <ess>0.1</ess>
-			<addtoparentess />
-		  <capacity>[-Rating]</capacity>
-		  <avail>+Rating</avail>
-		  <cost>Rating * 5000</cost>
-		  <source>CF</source>
-		  <page>86</page>
-		  <rating>1</rating>
-		  <required>
-			<parentdetails>
-			  <OR>
-				<name operation="contains">Obvious Foot</name>
-				<name operation="contains">Obvious Hand</name>
-				<name>Partial Cyberskull</name>
-				  <name operation="contains">Synthetic Hand</name>
-				  <name operation="contains">Synthetic Foot</name>
-			  </OR>
-			</parentdetails>
-		  </required>
-		</cyberware>
-
-		<cyberware>
-		  <id>14a0f46b-55ba-4ddf-8fb6-78c412334fd8</id>
-		  <name>Component Miniaturization (Lower Arm/Lower Leg/Skull)</name>
-		  <limit>False</limit>
-		  <category>Cyberlimb Enhancement</category>
-		  <ess>FixedValues(0.1,0.15)</ess>
-			<addtoparentess />
-		  <capacity>[-Rating]</capacity>
-		  <avail>+Rating</avail>
-		  <cost>Rating * 5000</cost>
-		  <source>CF</source>
-		  <page>86</page>
-		  <rating>2</rating>
-		  <required>
-			<parentdetails>
-			  <OR>
-				<name operation="contains">Obvious Lower Leg</name>
-				<name operation="contains">Obvious Lower Arm</name>
-				<name>Obvious Skull</name>
-				  <name operation="contains">Synthetic Lower Leg</name>
-				  <name operation="contains">Synthetic Lower Arm</name>
-				  <name>Synthetic Skull</name>
-			  </OR>
-			</parentdetails>
-		  </required>
-		</cyberware>
+                Overrides all other initiative and reaction enhancements which do not explicitly stack with other
+                init/reaction enhancements.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>6eb4d258-f94e-49c4-8582-f3ce27eec950</id>
+            <name>CAPI</name>
+            <category>Headware</category>
+            <ess>Rating * 0.1</ess>
+            <capacity>[Rating]</capacity>
+            <avail>(Rating * 3)R</avail>
+            <cost>Rating * 16000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <bonus>
+                <judgeintentionsoffense>Rating</judgeintentionsoffense>
+                <sociallimit>Rating</sociallimit>
+            </bonus>
+            <rating>3</rating>
+        </cyberware>
+        <cyberware>
+            <id>3304066a-af69-4813-998a-2434d0f99839</id>
+            <name>RCC</name>
+            <limit>False</limit>
+            <category>Headware</category>
+            <ess>0.4</ess>
+            <capacity>[4]</capacity>
+            <avail>8R</avail>
+            <cost>10000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <allowgear>
+                <gearcategory>Rigger Command Consoles</gearcategory>
+            </allowgear>
+            <bannedgrades>
+                <grade>Greyware</grade>
+                <grade>Greyware (Adapsin)</grade>
+            </bannedgrades>
+        </cyberware>
+        <cyberware>
+            <id>41551e39-2f7a-4b5d-92c6-89d07c4dd7ba</id>
+            <name>Tissue Repair System</name>
+            <limit>False</limit>
+            <category>Hard Nanoware</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>6R</avail>
+            <cost>Rating * 1200</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <forcegrade>None</forcegrade>
+            <rating>6</rating>
+        </cyberware>
+        <cyberware>
+            <id>041bce16-2c0d-4809-aa71-4e7e6d6e57ba</id>
+            <name>Micro Manipulator</name>
+            <limit>False</limit>
+            <category>Bodyware</category>
+            <ess>0.05</ess>
+            <capacity>[1]</capacity>
+            <avail>10</avail>
+            <cost>4000</cost>
+            <source>4PR</source>
+            <page>1</page>
+        </cyberware>
+        <cyberware>
+            <id>d391a8e8-a42e-42e4-8b2c-11dc1fcd873b</id>
+            <name>Synthetic Features</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>3</capacity>
+            <avail>+Rating</avail>
+            <cost>Rating * 5000</cost>
+            <source>CF</source>
+            <page>86</page>
+            <rating>5</rating>
+            <required>
+                <parentdetails>
+                    <OR>
+                        <name operation="contains">Obvious Foot</name>
+                        <name operation="contains">Obvious Hand</name>
+                        <name operation="contains">Obvious Lower Leg</name>
+                        <name operation="contains">Obvious Lower Arm</name>
+                        <name>Obvious Skull</name>
+                        <name operation="contains">Obvious Full Leg</name>
+                        <name operation="contains">Obvious Full Arm</name>
+                        <name>Obvious Torso</name>
+                    </OR>
+                </parentdetails>
+            </required>
+            <notes>Rating 1 is synthetic, Rating 2-5 are equivalent of R-1 improved Synthskin</notes>
+        </cyberware>
 
 
+        <cyberware>
+            <id>c4e75dde-aa64-49af-bd84-e348074dc6e5</id>
+            <name>Component Miniaturization (Hand/Foot/Half-Skull)</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0.1</ess>
+            <addtoparentess/>
+            <capacity>[-Rating]</capacity>
+            <avail>+Rating</avail>
+            <cost>Rating * 5000</cost>
+            <source>CF</source>
+            <page>86</page>
+            <rating>1</rating>
+            <required>
+                <parentdetails>
+                    <OR>
+                        <name operation="contains">Obvious Foot</name>
+                        <name operation="contains">Obvious Hand</name>
+                        <name>Partial Cyberskull</name>
+                        <name operation="contains">Synthetic Hand</name>
+                        <name operation="contains">Synthetic Foot</name>
+                    </OR>
+                </parentdetails>
+            </required>
+        </cyberware>
 
-		<cyberware>
-		  <id>4309456e-2bf3-467a-bc0c-f8a91a55d98d</id>
-		  <name>Compact Component Miniaturization (Full Arm/Full Leg, Torso, Chassis)</name>
-		  <limit>False</limit>
-		  <category>Cyberlimb Enhancement</category>
-		  <ess>0</ess>
-		  <capacity>[-Rating]</capacity>
-		  <avail>+Rating</avail>
-		  <cost>Rating * 5000</cost>
-		  <source>CF</source>
-		  <page>86</page>
-		  <rating>4</rating>
-		  <required>
-			<parentdetails>
-			  <OR>
-				<name>Centaur Front Leg</name>
-				<name>Centaur Rear Leg</name>
-				<name operation="contains">Obvious Full Leg</name>
-				<name>Drone Leg</name>
-				<name operation="contains">Obvious Full Arm</name>
-				<name>Drone Arm</name>
-				<name>Primitive Drone Arm</name>
-				<name>Primitive Drone Leg</name>
-			  	<name>Obvious Torso</name>
-				<name>Liminal Body, Tank (Full)</name>
-				<name>Liminal Body, Wheeled (Full)</name>
-			  	<name>Liminal Body, Centaur</name>
-				  <name operation="contains">Synthetic Full Leg</name>
-				  <name operation="contains">Synthetic Full Arm</name>
-				  <name>Synthetic Torso</name>
-			  </OR>
-			</parentdetails>
-		  </required>
-		<forbidden>
-			<parentdetails>
-			<oneof>
-          <cyberware sameparent="True">Component Miniaturization (Full Arm/Full Leg, Torso, Chassis)</cyberware>
-        	</oneof>
-			</parentdetails>
-		</forbidden>
-		</cyberware>
-		<cyberware>
-		  <id>4aa09637-1052-417a-ae3e-92a45396a96f</id>
-		  <name>Component Miniaturization (Full Arm/Full Leg, Torso, Chassis)</name>
-		  <limit>False</limit>
-		  <category>Cyberlimb Enhancement</category>
-			<ess>FixedValues(0.1,0.15,0.2,0.25)</ess>
-			<addtoparentess />
-		  <capacity>[-Rating]</capacity>
-		  <avail>+Rating</avail>
-		  <cost>Rating * 5000</cost>
-		  <source>CF</source>
-		  <page>86</page>
-		  <rating>4</rating>
-		  <required>
-			<parentdetails>
-			  <OR>
-				<name>Centaur Front Leg</name>
-				<name>Centaur Rear Leg</name>
-				<name operation="contains">Obvious Full Leg</name>
-				<name>Drone Leg</name>
-				<name operation="contains">Obvious Full Arm</name>
-				<name>Drone Arm</name>
-				<name>Primitive Drone Arm</name>
-				<name>Primitive Drone Leg</name>
-			  	<name>Obvious Torso</name>
-				<name>Liminal Body, Tank (Full)</name>
-				<name>Liminal Body, Wheeled (Full)</name>
-			  	<name>Liminal Body, Centaur</name>
-				  <name operation="contains">Synthetic Full Leg</name>
-				  <name operation="contains">Synthetic Full Arm</name>
-				  <name>Synthetic Torso</name>
-			  </OR>
-			</parentdetails>
-		  </required>
-		<forbidden>
-			<parentdetails>
-			<oneof>
-          <cyberware sameparent="True">Compact Component Miniaturization (Full Arm/Full Leg, Torso, Chassis)</cyberware>
-        	</oneof>
-			</parentdetails>
-		</forbidden>
-		</cyberware>
-	<cyberware>
-      <id>c27a0acd-8e51-4625-a256-c60314d27848</id>
-      <name>EVO Icepick</name>
-      <limit>False</limit>
-      <category>Cyber Implant Weapon</category>
-      <ess>0</ess>
-      <capacity>[1]</capacity>
-      <avail>16F</avail>
-      <cost>10000</cost>
-      <source>4PR</source>
-      <page>1</page>
-    	<required>
-			<parentdetails>
-			<oneof>
-          	<cyberware sameparent="True">Spurs</cyberware>
-				<cyberware sameparent="True">Hand Blade</cyberware>
-				<cyberware sameparent="True">Hand Razors</cyberware>
-        	</oneof>
-			</parentdetails>
-		</required>
-    </cyberware>
-	<cyberware>
-      <id>ae8ff45f-0d4d-4fe6-b9b9-0e6d00392f23</id>
-      <name>Horizon Shellshock</name>
-      <limit>False</limit>
-      <category>Cyber Implant Weapon</category>
-      <ess>0.3</ess>
-      <capacity>0</capacity>
-      <avail>20F</avail>
-      <cost>20000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <required>
-			<oneof>
-          	<cyberware >Voice Modulator</cyberware>
-        	</oneof>
-		</required>
-    </cyberware>
-	<cyberware>
-      <id>6b62c51a-b71b-4035-84de-3468e5821657</id>
-      <name>Chemical Protection</name>
-      <limit>False</limit>
-      <category>Cyberlimb Enhancement</category>
-      <ess>0</ess>
-      <capacity>[Rating]</capacity>
-      <avail>Rating * 2</avail>
-      <cost>Rating * 1000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <rating>6</rating>
-      <requireparent />
-    </cyberware>
-	<cyberware>
-      <id>71ebf987-2ea2-4e96-b365-945edd89211e</id>
-      <name>Fire Resistance</name>
-      <limit>False</limit>
-      <category>Cyberlimb Enhancement</category>
-      <ess>0</ess>
-      <capacity>[Rating]</capacity>
-      <avail>Rating * 2</avail>
-      <cost>Rating * 1000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <rating>6</rating>
-      <requireparent />
-    </cyberware>
-	<cyberware>
-      <id>bfd39aae-8c87-4a36-8c80-4d88d890cc72</id>
-      <name>Insulation</name>
-      <limit>False</limit>
-      <category>Cyberlimb Enhancement</category>
-      <ess>0</ess>
-      <capacity>[Rating]</capacity>
-      <avail>Rating * 2</avail>
-      <cost>Rating * 1000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <rating>6</rating>
-      <requireparent />
-    </cyberware>
-	<cyberware>
-      <id>17e78d2f-c69c-40a3-83be-522ecd7328de</id>
-      <name>Nonconductivity</name>
-      <limit>False</limit>
-      <category>Cyberlimb Enhancement</category>
-      <ess>0</ess>
-      <capacity>[Rating]</capacity>
-      <avail>Rating * 2</avail>
-      <cost>Rating * 1000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <rating>6</rating>
-      <requireparent />
-    </cyberware>
-	<cyberware>
-      <id>5ba93a46-cae6-45a3-a357-ef603c8920d1</id>
-      <name>Radiation Shielding</name>
-      <limit>False</limit>
-      <category>Cyberlimb Enhancement</category>
-      <ess>0</ess>
-      <capacity>[Rating]</capacity>
-      <avail>Rating * 2</avail>
-      <cost>Rating * 1000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <rating>6</rating>
-      <requireparent />
-    </cyberware>
-	<cyberware>
-      <id>6139f4ec-e362-4a54-9056-d66982952ec8</id>
-      <name>Thermal Damping</name>
-      <limit>False</limit>
-      <category>Cyberlimb Enhancement</category>
-      <ess>0</ess>
-      <capacity>[Rating]</capacity>
-      <avail>Rating * 2</avail>
-      <cost>Rating * 1000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <rating>6</rating>
-      <requireparent />
-    </cyberware>
-		<cyberware>
-      <id>120e5db0-2ed3-468b-a04c-d8f1fbf3d0e1</id>
-      <name>Universal Mirror Material</name>
-      <limit>False</limit>
-      <category>Cyberlimb Enhancement</category>
-      <ess>0</ess>
-      <capacity>[Rating]</capacity>
-      <avail>Rating * 2</avail>
-      <cost>Rating * 1000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <rating>6</rating>
-      <requireparent />
-    </cyberware>
-	<cyberware>
-      <id>9f496feb-c390-41c2-94a4-23441c255796</id>
-      <name>Solar Scales</name>
-      <limit>False</limit>
-      <category>Cyberlimb Enhancement</category>
-      <ess>0</ess>
-      <capacity>[Rating]</capacity>
-      <avail>Rating * 6</avail>
-      <cost>Rating * 1000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <rating>2</rating>
-      <requireparent />
-    </cyberware>
-    <cyberware>
-      <id>72799f39-f115-42ba-a01e-c16f96c731b5</id>
-      <name>Typhoon Cyberlimb Modification</name>
-      <limit>False</limit>
-      <category>Cyberlimb Enhancement</category>
-      <ess>0</ess>
-      <capacity>[3]</capacity>
-      <avail>18F</avail>
-      <cost>0</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <required>
-        <parentdetails>
-          <OR>
-            <name>Centaur Front Leg</name>
-            <name>Centaur Rear Leg</name>
-            <name operation="contains">Full Leg</name>
-            <name operation="contains">Full Arm</name>
-            <name operation="contains">Drone Leg</name>
-            <name operation="contains">Drone Arm</name>
-            <name operation="contains">Liminal Body</name>
-          </OR>
-        </parentdetails>
-      </required>
-	<note>A Typhoon user should have four of these augmentations - 2 in the arms, and 2 in the legs.
-	
-	The Typhoon itself will show up once this cyberware is installed.
-	</note>
-    </cyberware>
-    <cyberware>
-      <id>927f7847-3b39-454f-ba35-e33db3ac6a13</id>
-      <name>Ares Typhoon Defensive Explosive Projector</name>
-      <limit>False</limit>
-      <category>Cyber Implant Weapon</category>
-      <ess>0</ess>
-      <capacity>0</capacity>
-      <avail>18F</avail>
-      <cost>30000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <addweapon>Typhoon</addweapon>
-      <allowsubsystems>
-        <category>Cyber Implant Weapon Accessory</category>
-      </allowsubsystems>
-      <required>
-        <oneof>
-          <cyberware>Typhoon Cyberlimb Modification</cyberware>
-        </oneof>
-      </required>
-    </cyberware>
-    <cyberware>
-      <id>6a553313-ed35-46b0-85c8-879296ef81ea</id>
-      <name>Hammerhand</name>
-      <limit>False</limit>
-      <category>Cyber Implant Weapon</category>
-      <ess>0</ess>
-      <capacity>[5]</capacity>
-      <avail>10R</avail>
-      <cost>5000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <addweapon>Hammerhand</addweapon>
-	  <requireparent />
-      <allowsubsystems>
-        <category>Cyber Implant Weapon Accessory</category>
-      </allowsubsystems>
-    </cyberware>
-    <cyberware>
-      <id>1b9753a2-aaa4-40d4-96cc-7bec3703ac01</id>
-      <name>Chain Ripper</name>
-      <limit>False</limit>
-      <category>Cyber Implant Weapon</category>
-      <ess>0</ess>
-      <capacity>[6]</capacity>
-      <avail>12F</avail>
-      <cost>5000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <addweapon>Chain Ripper</addweapon>
-	  <requireparent />
-      <allowsubsystems>
-        <category>Cyber Implant Weapon Accessory</category>
-      </allowsubsystems>
-    </cyberware>
-    <cyberware>
-      <id>195b9ef7-78e5-4de7-9635-abb7138c8378</id>
-      <name>Cyberdendrite</name>
-      <limit>False</limit>
-      <category>Cyber Implant Weapon</category>
-      <ess>0.5</ess>
-      <capacity>[6]</capacity>
-      <avail>12F</avail>
-      <cost>12000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <addweapon>Cyberdendrite</addweapon>
-      <allowsubsystems>
-        <category>Cyber Implant Weapon Accessory</category>
-      </allowsubsystems>
-    </cyberware>
-    <cyberware>
-      <id>b900ea21-e483-420f-aab2-8f8e86541938</id>
-      <name>Hurt Locker</name>
-      <limit>False</limit>
-      <category>Cyber Implant Weapon</category>
-      <ess>0</ess>
-      <capacity>[6]</capacity>
-      <avail>12F</avail>
-      <cost>5000</cost>
-      <source>4PR</source>
-      <page>1</page>
-	  <requireparent />
-	  <notes>-2d and -2 Limit to all actions using the limb when off. Activation is a Complex action (Simple with Wireless).
+        <cyberware>
+            <id>14a0f46b-55ba-4ddf-8fb6-78c412334fd8</id>
+            <name>Component Miniaturization (Lower Arm/Lower Leg/Skull)</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>FixedValues(0.1,0.15)</ess>
+            <addtoparentess/>
+            <capacity>[-Rating]</capacity>
+            <avail>+Rating</avail>
+            <cost>Rating * 5000</cost>
+            <source>CF</source>
+            <page>86</page>
+            <rating>2</rating>
+            <required>
+                <parentdetails>
+                    <OR>
+                        <name operation="contains">Obvious Lower Leg</name>
+                        <name operation="contains">Obvious Lower Arm</name>
+                        <name>Obvious Skull</name>
+                        <name operation="contains">Synthetic Lower Leg</name>
+                        <name operation="contains">Synthetic Lower Arm</name>
+                        <name>Synthetic Skull</name>
+                    </OR>
+                </parentdetails>
+            </required>
+        </cyberware>
 
-	  When on, the penalty doesn't apply to Unarmed tests, and the user takes a cumulative 1S fatigue damage per turn.
+        <cyberware>
+            <id>4309456e-2bf3-467a-bc0c-f8a91a55d98d</id>
+            <name>Compact Component Miniaturization (Full Arm/Full Leg, Torso, Chassis)</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[-Rating]</capacity>
+            <avail>+Rating</avail>
+            <cost>Rating * 5000</cost>
+            <source>CF</source>
+            <page>86</page>
+            <rating>4</rating>
+            <required>
+                <parentdetails>
+                    <OR>
+                        <name>Centaur Front Leg</name>
+                        <name>Centaur Rear Leg</name>
+                        <name operation="contains">Obvious Full Leg</name>
+                        <name>Drone Leg</name>
+                        <name operation="contains">Obvious Full Arm</name>q
+                        <name>Primitive Drone Arm</name>
+                        <name>Primitive Drone Leg</name>
+                        <name>Obvious Torso</name>
+                        <name>Liminal Body, Tank (Full)</name>
+                        <name>Liminal Body, Wheeled (Full)</name>
+                        <name>Liminal Body, Centaur</name>
+                        <name operation="contains">Synthetic Full Leg</name>
+                        <name operation="contains">Synthetic Full Arm</name>
+                        <name>Synthetic Torso</name>
+                    </OR>
+                </parentdetails>
+            </required>
+            <forbidden>
+                <parentdetails>
+                    <oneof>
+                        <cyberware sameparent="True">Component Miniaturization (Full Arm/Full Leg, Torso, Chassis)
+                        </cyberware>
+                    </oneof>
+                </parentdetails>
+            </forbidden>
+        </cyberware>
+        <cyberware>
+            <id>4aa09637-1052-417a-ae3e-92a45396a96f</id>
+            <name>Component Miniaturization (Full Arm/Full Leg, Torso, Chassis)</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>FixedValues(0.1,0.15,0.2,0.25)</ess>
+            <addtoparentess/>
+            <capacity>[-Rating]</capacity>
+            <avail>+Rating</avail>
+            <cost>Rating * 5000</cost>
+            <source>CF</source>
+            <page>86</page>
+            <rating>4</rating>
+            <required>
+                <parentdetails>
+                    <OR>
+                        <name>Centaur Front Leg</name>
+                        <name>Centaur Rear Leg</name>
+                        <name operation="contains">Obvious Full Leg</name>
+                        <name>Drone Leg</name>
+                        <name operation="contains">Obvious Full Arm</name>
+                        <name>Drone Arm</name>
+                        <name>Primitive Drone Arm</name>
+                        <name>Primitive Drone Leg</name>
+                        <name>Obvious Torso</name>
+                        <name>Liminal Body, Tank (Full)</name>
+                        <name>Liminal Body, Wheeled (Full)</name>
+                        <name>Liminal Body, Centaur</name>
+                        <name operation="contains">Synthetic Full Leg</name>
+                        <name operation="contains">Synthetic Full Arm</name>
+                        <name>Synthetic Torso</name>
+                    </OR>
+                </parentdetails>
+            </required>
+            <forbidden>
+                <parentdetails>
+                    <oneof>
+                        <cyberware sameparent="True">Compact Component Miniaturization (Full Arm/Full Leg, Torso,
+                            Chassis)
+                        </cyberware>
+                    </oneof>
+                </parentdetails>
+            </forbidden>
+        </cyberware>
+        <cyberware>
+            <id>c27a0acd-8e51-4625-a256-c60314d27848</id>
+            <name>EVO Icepick</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>0</ess>
+            <capacity>[1]</capacity>
+            <avail>16F</avail>
+            <cost>10000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <parentdetails>
+                    <oneof>
+                        <cyberware sameparent="True">Spurs</cyberware>
+                        <cyberware sameparent="True">Hand Blade</cyberware>
+                        <cyberware sameparent="True">Hand Razors</cyberware>
+                    </oneof>
+                </parentdetails>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>ae8ff45f-0d4d-4fe6-b9b9-0e6d00392f23</id>
+            <name>Horizon Shellshock</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>0.3</ess>
+            <capacity>0</capacity>
+            <avail>20F</avail>
+            <cost>20000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <oneof>
+                    <cyberware>Voice Modulator</cyberware>
+                </oneof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>6b62c51a-b71b-4035-84de-3468e5821657</id>
+            <name>Chemical Protection</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>Rating * 2</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <rating>6</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>71ebf987-2ea2-4e96-b365-945edd89211e</id>
+            <name>Fire Resistance</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>Rating * 2</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <rating>6</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>bfd39aae-8c87-4a36-8c80-4d88d890cc72</id>
+            <name>Insulation</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>Rating * 2</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <rating>6</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>17e78d2f-c69c-40a3-83be-522ecd7328de</id>
+            <name>Nonconductivity</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>Rating * 2</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <rating>6</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>5ba93a46-cae6-45a3-a357-ef603c8920d1</id>
+            <name>Radiation Shielding</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>Rating * 2</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <rating>6</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>6139f4ec-e362-4a54-9056-d66982952ec8</id>
+            <name>Thermal Damping</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>Rating * 2</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <rating>6</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>120e5db0-2ed3-468b-a04c-d8f1fbf3d0e1</id>
+            <name>Universal Mirror Material</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>Rating * 2</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <rating>6</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>9f496feb-c390-41c2-94a4-23441c255796</id>
+            <name>Solar Scales</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[Rating]</capacity>
+            <avail>Rating * 6</avail>
+            <cost>Rating * 1000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <rating>2</rating>
+            <requireparent/>
+        </cyberware>
+        <cyberware>
+            <id>72799f39-f115-42ba-a01e-c16f96c731b5</id>
+            <name>Typhoon Cyberlimb Modification</name>
+            <limit>False</limit>
+            <category>Cyberlimb Enhancement</category>
+            <ess>0</ess>
+            <capacity>[3]</capacity>
+            <avail>18F</avail>
+            <cost>0</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <required>
+                <parentdetails>
+                    <OR>
+                        <name>Centaur Front Leg</name>
+                        <name>Centaur Rear Leg</name>
+                        <name operation="contains">Full Leg</name>
+                        <name operation="contains">Full Arm</name>
+                        <name operation="contains">Drone Leg</name>
+                        <name operation="contains">Drone Arm</name>
+                        <name operation="contains">Liminal Body</name>
+                    </OR>
+                </parentdetails>
+            </required>
+            <note>A Typhoon user should have four of these augmentations - 2 in the arms, and 2 in the legs.
 
-	  Attacks with the limb or any implanted cyberweapons that deal STR-based damage gain +3 damage and -3 AP.
+                The Typhoon itself will show up once this cyberware is installed.
+            </note>
+        </cyberware>
+        <cyberware>
+            <id>927f7847-3b39-454f-ba35-e33db3ac6a13</id>
+            <name>Ares Typhoon Defensive Explosive Projector</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>0</ess>
+            <capacity>0</capacity>
+            <avail>18F</avail>
+            <cost>30000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <addweapon>Typhoon</addweapon>
+            <allowsubsystems>
+                <category>Cyber Implant Weapon Accessory</category>
+            </allowsubsystems>
+            <required>
+                <oneof>
+                    <cyberware>Typhoon Cyberlimb Modification</cyberware>
+                </oneof>
+            </required>
+        </cyberware>
+        <cyberware>
+            <id>6a553313-ed35-46b0-85c8-879296ef81ea</id>
+            <name>Hammerhand</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>0</ess>
+            <capacity>[5]</capacity>
+            <avail>10R</avail>
+            <cost>5000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <addweapon>Hammerhand</addweapon>
+            <requireparent/>
+            <allowsubsystems>
+                <category>Cyber Implant Weapon Accessory</category>
+            </allowsubsystems>
+        </cyberware>
+        <cyberware>
+            <id>1b9753a2-aaa4-40d4-96cc-7bec3703ac01</id>
+            <name>Chain Ripper</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>0</ess>
+            <capacity>[6]</capacity>
+            <avail>12F</avail>
+            <cost>5000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <addweapon>Chain Ripper</addweapon>
+            <requireparent/>
+            <allowsubsystems>
+                <category>Cyber Implant Weapon Accessory</category>
+            </allowsubsystems>
+        </cyberware>
+        <cyberware>
+            <id>195b9ef7-78e5-4de7-9635-abb7138c8378</id>
+            <name>Cyberdendrite</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>0.5</ess>
+            <capacity>[6]</capacity>
+            <avail>12F</avail>
+            <cost>12000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <addweapon>Cyberdendrite</addweapon>
+            <allowsubsystems>
+                <category>Cyber Implant Weapon Accessory</category>
+            </allowsubsystems>
+        </cyberware>
+        <cyberware>
+            <id>b900ea21-e483-420f-aab2-8f8e86541938</id>
+            <name>Hurt Locker</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>0</ess>
+            <capacity>[6]</capacity>
+            <avail>12F</avail>
+            <cost>5000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <requireparent/>
+            <notes>-2d and -2 Limit to all actions using the limb when off. Activation is a Complex action (Simple with
+                Wireless).
 
-	  The user must soak (limb STR/2 + 1)S damage with BOD only whenever an attack is made with a Hurt Locker-modified limb.
+                When on, the penalty doesn't apply to Unarmed tests, and the user takes a cumulative 1S fatigue damage
+                per turn.
 
-	  A glitch makes the damage Physical; a critical glitch makes the damage unresisted Physical.
-	  </notes>
-    </cyberware>
-    <cyberware>
-      <id>61f5da9a-3221-478a-b6fe-2c9650287377</id>
-      <name>Electrocutioner</name>
-      <limit>False</limit>
-      <category>Cyber Implant Weapon</category>
-      <ess>0</ess>
-      <capacity>[6]</capacity>
-      <avail>12F</avail>
-      <cost>8000</cost>
-      <source>4PR</source>
-      <page>1</page>
-      <addweapon>Electrocutioner</addweapon>
-	  <requireparent />
-      <bonus>
-        <unarmedreach>1</unarmedreach>
-      </bonus>
-      <forbidden>
-        <oneof>
-          <bioware>Sharkskin</bioware>
-        </oneof>
-      </forbidden>
-      <allowsubsystems>
-        <category>Cyber Implant Weapon Accessory</category>
-      </allowsubsystems>
-	  <notes>Cannot be installed into a limb with cyberlimb armor. Maximum +2 unarmed Reach.</notes>
-    </cyberware>
-	</cyberwares>
+                Attacks with the limb or any implanted cyberweapons that deal STR-based damage gain +3 damage and -3 AP.
+
+                The user must soak (limb STR/2 + 1)S damage with BOD only whenever an attack is made with a Hurt
+                Locker-modified limb.
+
+                A glitch makes the damage Physical; a critical glitch makes the damage unresisted Physical.
+            </notes>
+        </cyberware>
+        <cyberware>
+            <id>61f5da9a-3221-478a-b6fe-2c9650287377</id>
+            <name>Electrocutioner</name>
+            <limit>False</limit>
+            <category>Cyber Implant Weapon</category>
+            <ess>0</ess>
+            <capacity>[6]</capacity>
+            <avail>12F</avail>
+            <cost>8000</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <addweapon>Electrocutioner</addweapon>
+            <requireparent/>
+            <bonus>
+                <unarmedreach>1</unarmedreach>
+            </bonus>
+            <forbidden>
+                <oneof>
+                    <bioware>Sharkskin</bioware>
+                </oneof>
+            </forbidden>
+            <allowsubsystems>
+                <category>Cyber Implant Weapon Accessory</category>
+            </allowsubsystems>
+            <notes>Cannot be installed into a limb with cyberlimb armor. Maximum +2 unarmed Reach.</notes>
+        </cyberware>
+    </cyberwares>
 </chummer>
