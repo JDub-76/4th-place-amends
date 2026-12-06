@@ -3281,27 +3281,7 @@
             <category>Body</category>
             <cost>0</cost>
         </mod>
-
-        <mod>
-            <id>3d7ad647-6b1a-44a6-889b-f2ffcf03981f</id>
-            <name>Lower Body(DIY Engineer)</name>
-            <page>1</page>
-            <source>4PR</source>
-            <avail>0</avail>
-            <rating>Body</rating>
-            <category>Body</category>
-            <cost>0</cost>
-            <bonus>
-                <body>-Rating</body>
-            </bonus>
-
-            <required>
-                <oneof>
-                    <quality>DIY Engineer</quality>
-                </oneof>
-            </required>
-
-        </mod>
+        
         <mod>
             <id>ac011229-8c8c-463c-82eb-891299e9a30f</id>
             <name>Structural Integrity</name>
