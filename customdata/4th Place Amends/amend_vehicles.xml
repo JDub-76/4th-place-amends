@@ -78,11 +78,8 @@
         <mod>
             <!-- Anti Theft -->
             <id>f2d9840c-22a7-4c70-943d-ffac88fe6120</id>
-            <mod>
-
                 <slots>FixedValues(0,0,2,4)</slots>
-            </mod>
-
+            
         </mod>
 
         <mod>

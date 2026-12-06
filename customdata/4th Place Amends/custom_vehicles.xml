@@ -1656,7 +1656,7 @@
             <page>465</page>
             <source>SR5</source>
             <accel>4</accel>
-            <armor>14</armor>
+            <armor>20</armor>
             <body>24</body>
             <powertrainmodslots>-12</powertrainmodslots>
             <protectionmodslots>-12</protectionmodslots>
@@ -3089,7 +3089,7 @@
             <rating>ceiling(Body *0.33)</rating>
             <slots>Rating</slots>
             <bonus>
-                <armor>Rating</armor>
+                <armor>+Rating</armor>
             </bonus>
             <forbidden>
                 <vehicledetails>
@@ -3281,7 +3281,6 @@
             <category>Body</category>
             <cost>0</cost>
         </mod>
-        
         <mod>
             <id>ac011229-8c8c-463c-82eb-891299e9a30f</id>
             <name>Structural Integrity</name>
@@ -3292,6 +3291,7 @@
             <category>Body</category>
             <slots>Rating * 2</slots>
             <cost>Rating * 6000</cost>
+            <conditionmonitor>+Rating</conditionmonitor>
             <forbidden>
                 <oneof>
                     <vehicledetails>
@@ -3303,7 +3303,7 @@
                 </oneof>
             </forbidden>
             <bonus>
-                <conditionmonitor>Rating</conditionmonitor>
+                <conditionmonitor>+Rating</conditionmonitor>
             </bonus>
         </mod>
 
