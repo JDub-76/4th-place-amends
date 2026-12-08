@@ -3671,8 +3671,7 @@
             <range>Medium/Heavy Machinegun</range>
             <spec>Machine Guns</spec>
         </weapon>
-
-
+        
         <weapon>
             <id>e30467a4-fdec-4222-b817-0ad483a11ec2</id>
             <name>M2HB</name>
@@ -3839,41 +3838,7 @@
             <weapontype>Hardpoints/Launchers</weapontype>
         </weapon>
 
-        <weapon>
-            <id>ebc77229-0acf-4b75-942d-6dba57793a18</id>
-            <name>M240</name>
-            <category>Medium Machine Guns</category>
-            <type>Ranged</type>
-            <conceal>8</conceal>
-            <accuracy>4</accuracy>
-            <reach>0</reach>
-            <damage>12P</damage>
-            <ap>-4</ap>
-            <mode>Sa/FA</mode>
-            <rc>-2</rc>
-            <ammo>100(belt)</ammo>
-            <avail>12F</avail>
-            <cost>9500</cost>
-            <source>4PR</source>
-            <page>1</page>
-            <accessories>
-                <accessory>
-                    <name>Vintage</name>
-                </accessory>
-                <accessory>
-                    <name>Bipod</name>
-                </accessory>
-            </accessories>
-            <accessorymounts>
-                <mount>Stock</mount>
-                <mount>Side</mount>
-                <mount>Barrel</mount>
-                <mount>Top</mount>
-                <mount>Under</mount>
-            </accessorymounts>
-            <range>Medium/Heavy Machinegun</range>
-            <spec>Machine Guns</spec>
-        </weapon>
+
         <weapon>
             <id>b0733e45-10cd-4cb2-a378-a15d6b30b8c6</id>
             <name>20mm Autocannon</name>

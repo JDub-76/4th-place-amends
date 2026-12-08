@@ -1656,7 +1656,7 @@
             <page>465</page>
             <source>SR5</source>
             <accel>4</accel>
-            <armor>14</armor>
+            <armor>20</armor>
             <body>24</body>
             <powertrainmodslots>-12</powertrainmodslots>
             <protectionmodslots>-12</protectionmodslots>
@@ -2986,7 +2986,7 @@
             <page>1</page>
             <source>4PR</source>
             <avail>0</avail>
-            <category>Powertrain</category>
+            <category>Body</category>
             <cost>Variable(0-5000000)</cost>
             <rating>body</rating>
             <slots>-Rating</slots>
@@ -3089,7 +3089,7 @@
             <rating>ceiling(Body *0.33)</rating>
             <slots>Rating</slots>
             <bonus>
-                <armor>Rating</armor>
+                <armor>+Rating</armor>
             </bonus>
             <forbidden>
                 <vehicledetails>
@@ -3281,7 +3281,6 @@
             <category>Body</category>
             <cost>0</cost>
         </mod>
-        
         <mod>
             <id>ac011229-8c8c-463c-82eb-891299e9a30f</id>
             <name>Structural Integrity</name>
@@ -3292,6 +3291,7 @@
             <category>Body</category>
             <slots>Rating * 2</slots>
             <cost>Rating * 6000</cost>
+            <conditionmonitor>+Rating</conditionmonitor>
             <forbidden>
                 <oneof>
                     <vehicledetails>
@@ -3303,7 +3303,7 @@
                 </oneof>
             </forbidden>
             <bonus>
-                <conditionmonitor>Rating</conditionmonitor>
+                <conditionmonitor>+Rating</conditionmonitor>
             </bonus>
         </mod>
 
@@ -3340,12 +3340,10 @@
             <slots>Rating * 3</slots>
             <cost>Rating * 15000</cost>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
         <mod>
@@ -3401,7 +3399,7 @@
             <source>4PR</source>
             <avail>12+(Rating * 2)</avail>
             <category>Body</category>
-            <cost>2000</cost>
+            <cost>60000+(Rating*2000)</cost>
             <rating>40</rating>
             <slots>8</slots>
         </mod>
@@ -3487,12 +3485,10 @@
             <rating>4</rating>
             <slots>Rating * 2</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3553,12 +3549,10 @@
             <rating>3</rating>
             <slots>Rating*6</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3573,12 +3567,10 @@
             <rating>6</rating>
             <slots>4</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3595,12 +3587,10 @@
             <optionaldrone/>
             <required>
                 <allof>
-                    <parentdetails>
-                        <oneof>
-                            <mod sameparent="True">MIL-STD (air)</mod>
-                            <mod sameparent="True">MIL-STD (ground)</mod>
-                        </oneof>
-                    </parentdetails>
+                    <oneof>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
+                    </oneof>
                     <vehicledetails>
                         <category operation="contains">Drones</category>
                     </vehicledetails>
@@ -3618,12 +3608,10 @@
             <cost>100000</cost>
             <slots>2</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
         <mod>
@@ -3637,12 +3625,10 @@
             <cost>Rating*20000</cost>
             <slots>Rating*5</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
         <mod>
@@ -3656,12 +3642,10 @@
             <rating>3</rating>
             <slots>2</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3686,12 +3670,10 @@
             <rating>6</rating>
             <slots>Rating*2</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3718,12 +3700,10 @@
             <cost>15000</cost>
             <slots>1</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
         <mod>
@@ -3737,12 +3717,10 @@
             <rating>6</rating>
             <slots>Rating*4</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3757,12 +3735,10 @@
             <rating>6</rating>
             <slots>4</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
         <mod>
@@ -3849,12 +3825,10 @@
             <cost>Rating*1000</cost>
             <slots>2</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3868,12 +3842,10 @@
             <cost>Sensor*20000</cost>
             <slots>8</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3887,12 +3859,10 @@
             <cost>16000</cost>
             <slots>4</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3906,12 +3876,10 @@
             <cost>24000</cost>
             <slots>6</slots>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3926,12 +3894,10 @@
             <slots>Rating</slots>
             <cost>Rating * 12000</cost>
             <required>
-                <parentdetails>
                     <oneof>
-                        <mod sameparent="True">MIL-STD (air)</mod>
-                        <mod sameparent="True">MIL-STD (ground)</mod>
+                        <vehiclemod sameparent="True">MIL-STD (air)</vehiclemod>
+                        <vehiclemod sameparent="True">MIL-STD (ground)</vehiclemod>
                     </oneof>
-                </parentdetails>
             </required>
         </mod>
 
@@ -3965,6 +3931,7 @@
         <weaponmount>
             <id>ae881c18-35e9-421b-b89c-207bf476ca96</id>
             <name>Primary</name>
+            <hide/>
             <page>1</page>
             <source>4PR</source>
             <avail>20F</avail>
