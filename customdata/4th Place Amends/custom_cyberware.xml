@@ -1053,8 +1053,10 @@
             </subsystems>
         </cyberware>
 
+
+
         <cyberware>
-            <id>16b45886-2916-48eb-aea5-ecb74da835bd</id>
+            <id>50887b0e-dbe5-4008-8dfa-78c7a6c64444</id>
             <name>Universal Control Rig</name>
             <category>Headware</category>
             <ess>Rating * 1.1</ess>
@@ -1065,6 +1067,13 @@
             <page>1</page>
             <minrating>1</minrating>
             <rating>3</rating>
+            <bonus>
+                <skillcategory>
+                    <name>Vehicle Active</name>
+                    <bonus>Rating</bonus>
+                    <condition>LimitCondition_JumpedIn</condition>
+                </skillcategory>
+            </bonus>
             <gears>
                 <usegear>
                     <name>Sim Module, Hot</name>

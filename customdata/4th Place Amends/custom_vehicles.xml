@@ -2986,7 +2986,7 @@
             <page>1</page>
             <source>4PR</source>
             <avail>0</avail>
-            <category>Powertrain</category>
+            <category>Body</category>
             <cost>Variable(0-5000000)</cost>
             <rating>body</rating>
             <slots>-Rating</slots>
@@ -3399,7 +3399,7 @@
             <source>4PR</source>
             <avail>12+(Rating * 2)</avail>
             <category>Body</category>
-            <cost>2000</cost>
+            <cost>60000+(Rating*2000)</cost>
             <rating>40</rating>
             <slots>8</slots>
         </mod>
@@ -3931,6 +3931,7 @@
         <weaponmount>
             <id>ae881c18-35e9-421b-b89c-207bf476ca96</id>
             <name>Primary</name>
+            <hide/>
             <page>1</page>
             <source>4PR</source>
             <avail>20F</avail>
