@@ -4595,7 +4595,6 @@
                 <name>Milspec Frame</name>
             </mods>
         </vehicle>
-
         <vehicle>
             <id>8a0b44ce-1d99-4979-9f91-b6e5807e7132</id>
             <name>Black Knight</name>
@@ -4619,7 +4618,7 @@
                 </gear>
             </gears>
             <mods>
-                 <name rating="3">Milspec Plates</name>
+                <name rating="3">Milspec Plates</name>
                 <name rating="4">Smart Armor</name>
                 <name>Active Protection System</name>
                 <name rating="2">IEWS</name>
@@ -4633,16 +4632,13 @@
                 <name>Rigger Interface</name>
                 <name>Milspec Frame</name>
             </mods>
-
-             <weaponmounts>
-
+            <weaponmounts>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Turret</flexibility>
                     <size>Superheavy</size>
                     <visibility>External</visibility>
                 </weaponmount>
-
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Turret</flexibility>
@@ -4652,8 +4648,7 @@
             </weaponmounts>
         </vehicle>
 
-
-         <vehicle>
+        <vehicle>
             <id>31ff1fe5-4f43-499e-84f7-596bb3e5d1c9</id>
             <name>Federated-Boeing Unicorn</name>
             <page>1</page>
@@ -4676,10 +4671,10 @@
                 </gear>
             </gears>
             <mods>
-                 <name rating="5">Grey Mana Shielding</name>
+                <name rating="5">Grey Mana Shielding</name>
                 <name rating="8">Redundant Process Manufacturing</name>
-               <name rating="8">Signature Masking</name>
-               <name rating="4">Countermeasure Suite</name>
+                <name rating="8">Signature Masking</name>
+                <name rating="4">Countermeasure Suite</name>
                 <name rating="3">IEWS</name>
 
                 <name>Battletac System</name>
@@ -4691,7 +4686,7 @@
                 <name>Rigger Interface</name>
                 <name>Milspec Frame</name>
             </mods>
-             <weaponmounts>
+            <weaponmounts>
                 <weaponmount>
                     <control>Remote</control>
                     <flexibility>Turret</flexibility>
@@ -4699,15 +4694,13 @@
                     <visibility>External</visibility>
                 </weaponmount>
             </weaponmounts>
-             <weapons>
-                  <weapon>
+            <weapons>
+                <weapon>
                     <name>Large Hardpoint</name>
                 </weapon>
-             </weapons>
+            </weapons>
 
         </vehicle>
-
-
     </vehicles>
     <mods>
         <mod>

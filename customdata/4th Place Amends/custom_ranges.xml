@@ -45,4 +45,13 @@
       <extreme>20000/50000</extreme>
     </range>
 
+    <range>
+      <name>Mortars</name>
+      <min>25</min>
+      <short>1000</short>
+      <medium>2000</medium>
+      <long>3000</long>
+      <extreme>5000</extreme>
+    </range>
+
 </ranges>

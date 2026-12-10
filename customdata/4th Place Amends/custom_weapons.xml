@@ -21,13 +21,15 @@
 <chummer>
     <categories>
         <category blackmarket="Weapons" type="energy" gunneryspec="Energy">Vehicle Lasers</category>
-        <category blackmarket="Weapons" type="energy" gunneryspec="Rocket">Hardpoints/Launchers</category>
-        <category blackmarket="Weapons" type="cannon" gunneryspec="Ballistic">Tank Cannons</category>
+        <category blackmarket="Weapons" type="vmlauncher" gunneryspec="Rocket">Hardpoints/Launchers</category>
+        <category blackmarket="Weapons" type="tank cannon" gunneryspec="Ballistic">Tank Cannons</category>
         <category blackmarket="Weapons" type="cannon" gunneryspec="Ballistic">Autocannons</category>
-        <category blackmarket="Weapons" type="cannon" gunneryspec="Ballistic">Vehicle Railguns</category>
+        <category blackmarket="Weapons" type="vrailgun" gunneryspec="Ballistic">Vehicle Railguns</category>
         <category blackmarket="Weapons">Light Vehicle Weapons</category>
         <category blackmarket="Weapons">Vehicle Weapons</category>
         <category blackmarket="Weapons">Primary Vehicle Weapons</category>
+        <category blackmarket="Weapons" type="mortar" gunneryspec="Artillery">Mortars</category>
+
     </categories>
     <accessories>
         <accessory>
@@ -94,6 +96,21 @@
             </forbidden>
             <notes>A vintage can be sold for 50% of its purchase price.</notes>
         </accessory>
+
+        <accessory>
+            <id>0772ac79-83a6-4e80-9333-62512dc2e7c6</id>
+            <name>Airburst Link</name>
+            <mount/>
+            <hide/>
+            <avail>-</avail>
+            <cost>0</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <rating>0</rating>
+            <notes/>
+        </accessory>
+
+
         <accessory>
             <id>7b19c0c6-3023-4ba6-a0ce-b0688fa4d38f</id>
             <name>Paired Melee Weapons (Lv 1)</name>
@@ -3671,7 +3688,7 @@
             <range>Medium/Heavy Machinegun</range>
             <spec>Machine Guns</spec>
         </weapon>
-        
+
         <weapon>
             <id>e30467a4-fdec-4222-b817-0ad483a11ec2</id>
             <name>M2HB</name>
@@ -4714,6 +4731,38 @@
             <weapontype>Laser Weapons</weapontype>
             <range>Vehicle Railguns</range>
         </weapon>
+
+        <weapon>
+            <id>8b57c86a-84db-4030-9f1c-a1b70a59ea0c</id>
+            <name>M12 Portable Mortar System</name>
+            <category>Mortars</category>
+            <type>Ranged</type>
+            <conceal>12</conceal>
+            <accuracy>3</accuracy>
+            <reach>0</reach>
+            <damage>Mortar</damage>
+            <ap>Mortar</ap>
+            <mode>SS</mode>
+            <rc>-</rc>
+            <ammo>1(ml)</ammo>
+            <avail>0</avail>
+            <cost>0</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <accessories>
+                <accessory>
+                    <name>Smartgun System, Internal</name>
+                </accessory>
+            </accessories>
+
+            <ammocategory>Grenade Launchers</ammocategory>
+            <hide/>
+            <range>Mortars</range>
+            <spec>Mortars</spec>
+            <useskill>Heavy Weapons</useskill>
+        </weapon>
+
+
     </weapons>
 </chummer>
 
