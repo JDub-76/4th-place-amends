@@ -25,6 +25,9 @@
         <category>Grenade Mods</category>
         <category blackmarket="BTLs">BTL Grades</category>
         <category blackmarket="Electronics">Military Programs</category>
+        <category blackmarket="Ammunition">Mortar Addons</category>
+        <category blackmarket="Ammunition">Tube Addons</category>
+        <category blackmarket="Ammunition">Bomb Addons</category>
     </categories>
     <gears>
         <!-- More Ammo Stuff -->
@@ -335,7 +338,7 @@
         </gear>
 
         <gear>
-            <id>d3f8ab89-db61-4dfd-8bcd-8701b93ea54f</id>
+            <id>76a286e1-23ba-4939-8ef3-d5e9317ab141</id>
             <name>Ammo: HEPD(Tank Cannon)</name>
             <category>Ammunition</category>
             <rating>0</rating>
@@ -417,8 +420,6 @@
             </weaponbonus>
             <ammoforweapontype>vrailgun</ammoforweapontype>
         </gear>
-
-
         <gear>
             <id>5a622cad-a8ec-4785-9ad6-5f8c58ef3812</id>
             <name>Ammo: Railgun</name>
@@ -434,6 +435,8 @@
             </weaponbonus>
             <ammoforweapontype noextra="True">magnetic</ammoforweapontype>
         </gear>
+
+
         <gear>
             <id>c4a96a76-2a36-447e-9fca-f2514c677b7f</id>
             <name>Ammo: High Powered Rounds</name>
@@ -710,6 +713,700 @@
             <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
             <notes>No blast, immune to anti-missile defenses.</notes>
         </gear>
+
+        <gear>
+            <id>12f57446-c287-40df-9a58-918c9e70f2e6</id>
+            <name>Mortar: Chemical</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>15F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>500</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+        </gear>
+
+        <gear>
+            <id>a8cfe100-315e-4fbf-86e3-191e73e3729d</id>
+            <name>Mortar: Cluster</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>14F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>16P (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>1000</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>50260f3d-3009-4b14-8eea-5bafcc2dc032</id>
+            <name>Mortar: EFP</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>14F</avail>
+            <weaponbonus>
+                <apreplace>-14</apreplace>
+                <damagereplace>18P (AV)</damagereplace>
+            </weaponbonus>
+            <cost>1000</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+        <gear>
+            <id>20a80dea-05b6-42ed-9d77-7efa0a6508be</id>
+            <name>Mortar: Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>16P (10m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>1500</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>4e20e4a3-2f4e-48d9-b15c-a3c10fd968b5</id>
+            <name>Mortar: Fragmentation</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>14F</avail>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>20P (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>500</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes></notes>
+        </gear>
+        <gear>
+            <id>5b92fe28-e64d-44be-bb22-9775e5fe94c0</id>
+            <name>Mortar: HE</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>14F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>18P (-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>500</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes></notes>
+        </gear>
+        <gear>
+            <id>6efc3c86-0cff-4572-b2d6-9fd2102ea2db</id>
+            <name>Mortar: Incendiary</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>10P (fire)</damagereplace>
+            </weaponbonus>
+            <cost>400</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>f0075602-3124-47f3-a319-d67fdb9150fb</id>
+            <name>Mortar: Solar</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <weaponbonus>
+                <apreplace>-</apreplace>
+                <damagereplace>200m Radius</damagereplace>
+            </weaponbonus>
+            <cost>480</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>e7eeb998-ab28-4ae3-b497-09a5ed8b8f13</id>
+            <name>Mortar Seeker</name>
+            <category>Mortar Addons</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>Rating * 200</cost>
+        </gear>
+
+        <gear>
+            <id>c4d2d95f-e749-42c7-87a9-9b2b9c45746c</id>
+            <name>Mortar Sensor</name>
+            <category>Mortar Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>1500</cost>
+        </gear>
+
+
+        <gear>
+            <id>41ebe62b-edca-4ceb-992b-108770c2b95f</id>
+            <name>Tube(Shell): Chemical</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>21F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (40m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>1500</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <addoncategory>Tube Addons</addoncategory>
+
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>2055eaa3-7fee-4913-9e5f-485ceba21adb</id>
+            <name>Tube(Shell): Cluster</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>20F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>20P (30m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>3000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>0140f0b9-d5fa-49d5-b744-aa3be0d0096a</id>
+            <name>Tube(Shell): EFP</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-14</apreplace>
+                <damagereplace>18P(AV)x4</damagereplace>
+            </weaponbonus>
+            <cost>3000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>6575a348-a0a3-4e21-b246-51663fbcc4a7</id>
+            <name>Tube(Shell): Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>25P (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>4500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>5d790a22-7d73-4f98-9b82-bff669ac79fc</id>
+            <name>Tube(Shell): Fragmentation</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>35(f)(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>1500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+
+        <gear>
+            <id>98ce8ae6-db59-440d-bfdb-f262a45c2cd0</id>
+            <name>Tube(Shell): HE</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>32(AV)(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>1500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>98ce8ae6-db59-440d-bfdb-f262a45c2cd0</id>
+            <name>Tube(Shell): Incendiary</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>1200</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>98ce8ae6-db59-440d-bfdb-f262a45c2cd0</id>
+            <name>Tube(Shell): Solar</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-</apreplace>
+                <damagereplace>1000m</damagereplace>
+            </weaponbonus>
+            <cost>1440</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>6d1cc6e4-a5d9-49d7-9c7f-73b8e63e0d7c</id>
+            <name>Tube(Rocket): Chemical</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>21F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (40m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>2500</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <addoncategory>Tube Addons</addoncategory>
+
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>73d2e92c-92cf-4ae1-b40a-a14125ddf16d</id>
+            <name>Tube(Rocket): Cluster</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>20F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>20P (30m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>82039d36-7630-44db-b4e6-844d491a5d4f</id>
+            <name>Tube(Rocket): EFP</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-14</apreplace>
+                <damagereplace>18P(AV)x4</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>5f1add51-4b60-475f-b21f-5b59e3528b89</id>
+            <name>Tube(Rocket): Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>25P (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>7500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>3dbced88-1d69-4dec-bc17-aeb70ba2deb2</id>
+            <name>Tube(Rocket): Fragmentation</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>35(f)(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>2500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>8e66b667-ac5d-4383-a519-9263908bec64</id>
+            <name>Tube(Rocket): HE</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>32(AV)(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>2500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>9e6dc5dd-9b27-4738-a3e6-f36a402326f0</id>
+            <name>Tube(Rocket): Incendiary</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>2000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>8e9175df-490c-4159-81cc-33309691b53f</id>
+            <name>Tube(Rocket): Solar</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-</apreplace>
+                <damagereplace>1000m</damagereplace>
+            </weaponbonus>
+            <cost>2400</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>e7eeb998-ab28-4ae3-b497-09a5ed8b8f13</id>
+            <name>Tube Seeker</name>
+            <category>Tube Addons</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>Rating * 1200</cost>
+        </gear>
+        <gear>
+            <id>c4d2d95f-e749-42c7-87a9-9b2b9c45746c</id>
+            <name>Tube Sensor(Shell)</name>
+            <category>Tube Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>4500</cost>
+        </gear>
+        <gear>
+            <id>b95e5349-4793-423e-b522-2da2d7f87565</id>
+            <name>Tube Sensor(Rocket)</name>
+            <category>Tube Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>7500</cost>
+        </gear>
+
+
+
+
+        <gear>
+            <id>674d0e39-3aa3-44c5-9f41-015079f53599</id>
+            <name>Bomb: Chemical</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>21F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (60m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <addoncategory>Bomb Addons</addoncategory>
+
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>f76d687b-d7c5-4efb-917d-c4c9a3bac006</id>
+            <name>Bomb: Cluster</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>20F</avail>
+            <weaponbonus>
+                <apreplace>-5</apreplace>
+                <damagereplace>24P (40m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>9fd29b2f-9d01-47bf-aeb5-07a2ced509fe</id>
+            <name>Bomb: EFP</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-14</apreplace>
+                <damagereplace>18P(AV)x10</damagereplace>
+            </weaponbonus>
+            <cost>10000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>10 Separate shells, at most 2 against the same vehicle
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>4cefcc72-6734-4650-b4d3-aee807dc7d63</id>
+            <name>Bomb: Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>32P (30m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>15000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>541cf306-3001-4291-a67f-c4ffab67cfbc</id>
+            <name>Bomb: Fragmentation</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>45(f)(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>1b9670dd-6816-49d1-a841-256fba2e737a</id>
+            <name>Bomb: HE</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>42(AV)(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>e1291c9b-fafa-4be9-8ec9-6ec9e09433f2</id>
+            <name>Bomb: Incendiary</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>22(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>4000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>18930428-4478-461b-85d3-157ae60e757d</id>
+            <name>Bomb: Solar</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-</apreplace>
+                <damagereplace>2000m</damagereplace>
+            </weaponbonus>
+            <cost>4800</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>431e2fad-422b-462a-90a0-b8ace22f7174</id>
+            <name>Bomb Guided</name>
+            <category>Bomb Addons</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>Rating * 2000</cost>
+        </gear>
+        <gear>
+            <id>f4557eb1-3ad8-4df4-ad8f-d5d333003e90</id>
+            <name>Bomb Sensor</name>
+            <category>Bomb Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>15000</cost>
+        </gear>
+
+
+        <gear>
+            <id>1da022a3-bdfa-4c45-9619-24b9740a264a</id>
+            <name>VRocket: Anti-Drone Missile</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <rating>3</rating>
+            <page>1</page>
+            <avail>12F</avail>
+            <weaponbonus>
+                <apreplace>-1/-3</apreplace>
+                <damagereplace>18P (12m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>1400</cost>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse:-1dv per meter, lower ap for ground, higher for Air</notes>
+        </gear>
+
+
+
+
         <!-- More Grenades and Minigrenades -->
         <gear>
             <id>ef4ff185-a6b3-4a2b-84c5-4f627a923fc8</id>

@@ -29,6 +29,7 @@
         <category blackmarket="Weapons">Vehicle Weapons</category>
         <category blackmarket="Weapons">Primary Vehicle Weapons</category>
         <category blackmarket="Weapons" type="mortar" gunneryspec="Artillery">Mortars</category>
+        <category blackmarket="Weapons" type="howitzer" gunneryspec="Artillery">Howitzers</category>
 
     </categories>
     <accessories>
@@ -4581,7 +4582,7 @@
         <weapon>
             <id>f0c8dae5-11a3-4203-9584-545e5b8fee59</id>
             <name>Howitzer</name>
-            <category>Artillery</category>
+            <category>Howitzers</category>
             <type>Ranged</type>
             <conceal>-</conceal>
             <accuracy>3</accuracy>
@@ -4745,20 +4746,39 @@
             <mode>SS</mode>
             <rc>-</rc>
             <ammo>1(ml)</ammo>
-            <avail>0</avail>
-            <cost>0</cost>
+            <avail>12F</avail>
+            <cost>4500</cost>
+            <source>4PR</source>
+            <page>1</page>
+            <useskill>Heavy Weapons</useskill>
+        </weapon>
+
+
+        <weapon>
+            <id>f4002f74-18d5-4abf-8f5e-55dc1066a903</id>
+            <name>Esprit MPML-3</name>
+            <category>Mortars</category>
+            <type>Ranged</type>
+            <conceal>12</conceal>
+            <accuracy>3</accuracy>
+            <reach>0</reach>
+            <damage>Mortar</damage>
+            <ap>Mortar</ap>
+            <mode>SS</mode>
+            <rc>-</rc>
+            <ammo>3(m)</ammo>
+            <avail>18F</avail>
+            <cost>17500</cost>
             <source>4PR</source>
             <page>1</page>
             <accessories>
                 <accessory>
                     <name>Smartgun System, Internal</name>
                 </accessory>
+                <accessory>
+                    <name>Airburst Link</name>
+                </accessory>
             </accessories>
-
-            <ammocategory>Grenade Launchers</ammocategory>
-            <hide/>
-            <range>Mortars</range>
-            <spec>Mortars</spec>
             <useskill>Heavy Weapons</useskill>
         </weapon>
 

@@ -37,7 +37,7 @@
     </range>
 
     <range>
-      <name>Artillery</name>
+      <name>Howitzers</name>
       <min>200</min>
       <short>1500</short>
       <medium>5000</medium>
