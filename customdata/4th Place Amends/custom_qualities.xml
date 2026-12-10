@@ -3374,6 +3374,25 @@
         </quality>
 
         <quality>
+            <id>f016789c-eed1-46e8-98bb-bc789e828fa0</id>
+            <name>Empowerer</name>
+            <karma>5</karma>
+            <category>Positive</category>
+            <doublecareer>False</doublecareer>
+            <bonus/>
+            <limit>5</limit>
+            <source>4PR</source>
+            <page>1</page>
+                 <required>
+                <allof>
+                    <magenabled/>
+                </allof>
+                 </required>
+            <notes></notes>
+        </quality>
+
+
+        <quality>
             <id>e0de184e-f4f8-40b0-a228-e0a6e5680aac</id>
             <name>Condensed Armor</name>
             <karma>5</karma>
