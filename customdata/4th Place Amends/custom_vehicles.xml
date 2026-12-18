@@ -695,6 +695,13 @@
                     <visibility>Concealed</visibility>
                     <allowedweapons>Kitsune Bite</allowedweapons>
                 </weaponmount>
+                <weaponmount>
+                    <control>Remote</control>
+                    <flexibility>Fixed</flexibility>
+                    <size>Standard (Drone)</size>
+                    <visibility>Concealed</visibility>
+                </weaponmount>
+
             </weaponmounts>
             <weapons>
                 <weapon>
@@ -1900,23 +1907,18 @@
             <armor>23</armor>
             <avail>50F</avail>
             <body>26</body>
-            <powertrainmodslots>-13</powertrainmodslots>
-            <protectionmodslots>-13</protectionmodslots>
-            <weaponmodslots>-13</weaponmodslots>
-            <bodymodslots>-13</bodymodslots>
-            <electromagneticmodslots>-13</electromagneticmodslots>
-            <cosmeticmodslots>-13</cosmeticmodslots>
+            <powertrainmodslots>-9</powertrainmodslots>
+            <protectionmodslots>-9</protectionmodslots>
+            <weaponmodslots>-9</weaponmodslots>
+            <bodymodslots>-9</bodymodslots>
+            <electromagneticmodslots>-9</electromagneticmodslots>
+            <cosmeticmodslots>-9</cosmeticmodslots>
             <category>Military Aircraft</category>
             <cost>4600000</cost>
             <handling>6</handling>
             <pilot>4</pilot>
             <sensor>6</sensor>
             <speed>8</speed>
-            <powertrainmodslots>4</powertrainmodslots>
-            <bodymodslots>4</bodymodslots>
-            <protectionmodslots>4</protectionmodslots>
-            <weaponmodslots>4</weaponmodslots>
-            <electromagneticmodslots>4</electromagneticmodslots>
             <gears>
                 <gear>
                     <name>Sensor Array</name>
@@ -5338,9 +5340,9 @@
             <page>1</page>
             <source>4PR</source>
             <avail>14R</avail>
-            <category>Weapons</category>
+            <category>Electronics</category>
             <cost>6000*Sensor</cost>
-            <slots>2</slots>
+            <slots>1</slots>
         </mod>
 
         <mod>

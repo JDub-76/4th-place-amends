@@ -953,6 +953,21 @@
 			<range>-</range>
 			<type>-</type>
 		</spell>
+		
+		<spell>
+			<id>222fc977-22c7-4464-ae9a-fda92d79f6c6</id>
+			<name>HMHVV II Inhibitor</name>
+			<page>195</page>
+			<source>FA</source>
+			<category>Compounds</category>
+			<damage>-</damage>
+			<descriptor></descriptor>
+			<duration>I</duration>
+			<dv>F</dv>
+			<range>-</range>
+			<type>-</type>
+		</spell>
+
 
 		<spell>
 			<id>1cf78420-50c0-4ebd-ae50-46b77ff33b00</id>
@@ -968,7 +983,7 @@
 			<type>-</type>
 		</spell>
 
-				<spell>
+		<spell>
 			<id>c2f6b45f-8a12-493e-846f-460e5dd1edfd</id>
 			<name>Perfect Sight</name>
 			<page>195</page>
@@ -984,6 +999,19 @@
 		<spell>
 			<id>32342537-693a-41c6-ae30-ace912507052</id>
 			<name>Sharpshooter</name>
+			<page>197</page>
+			<source>FA</source>
+			<category>Compounds</category>
+			<damage>-</damage>
+			<descriptor></descriptor>
+			<duration>I</duration>
+			<dv>F</dv>
+			<range>-</range>
+			<type>-</type>
+		</spell>
+				<spell>
+			<id>6bc211ca-596d-4fc1-a4eb-fc0dfb0f65f4</id>
+			<name>Unstoppable Vigor</name>
 			<page>197</page>
 			<source>FA</source>
 			<category>Compounds</category>

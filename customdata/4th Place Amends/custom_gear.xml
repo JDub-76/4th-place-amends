@@ -28,6 +28,10 @@
         <category blackmarket="Ammunition">Mortar Addons</category>
         <category blackmarket="Ammunition">Tube Addons</category>
         <category blackmarket="Ammunition">Bomb Addons</category>
+
+        <category blackmarket="Ammunition">AV-Missile Addons</category>
+        <category blackmarket="Ammunition">AA-Missile Addon</category>
+
     </categories>
     <gears>
         <!-- More Ammo Stuff -->
@@ -864,7 +868,7 @@
         </gear>
 
         <gear>
-            <id>e7eeb998-ab28-4ae3-b497-09a5ed8b8f13</id>
+            <id>836f7c4e-dc2a-4cff-b4ef-b2934ea5ed9f</id>
             <name>Mortar Seeker</name>
             <category>Mortar Addons</category>
             <rating>6</rating>
@@ -876,7 +880,7 @@
         </gear>
 
         <gear>
-            <id>c4d2d95f-e749-42c7-87a9-9b2b9c45746c</id>
+            <id>e7727f2e-0625-421e-bcbb-e6d3259043c2</id>
             <name>Mortar Sensor</name>
             <category>Mortar Addons</category>
             <source>4PR</source>
@@ -983,7 +987,7 @@
 
 
         <gear>
-            <id>98ce8ae6-db59-440d-bfdb-f262a45c2cd0</id>
+            <id>8accbd97-07d7-474f-85d9-b2f11a837e35</id>
             <name>Tube(Shell): HE</name>
             <category>Ammunition</category>
             <source>4PR</source>
@@ -1000,7 +1004,7 @@
         </gear>
 
         <gear>
-            <id>98ce8ae6-db59-440d-bfdb-f262a45c2cd0</id>
+            <id>409d3e3c-45e1-4fdf-9d19-c4028e05d36d</id>
             <name>Tube(Shell): Incendiary</name>
             <category>Ammunition</category>
             <source>4PR</source>
@@ -1018,7 +1022,7 @@
 
 
         <gear>
-            <id>98ce8ae6-db59-440d-bfdb-f262a45c2cd0</id>
+            <id>b5c584fc-9d3f-4e52-a205-d2fa8f0d4b06</id>
             <name>Tube(Shell): Solar</name>
             <category>Ammunition</category>
             <source>4PR</source>
@@ -1182,7 +1186,7 @@
 
 
         <gear>
-            <id>e7eeb998-ab28-4ae3-b497-09a5ed8b8f13</id>
+            <id>5a6685f9-650c-46a8-b693-a62f24e33fd5</id>
             <name>Tube Seeker</name>
             <category>Tube Addons</category>
             <rating>6</rating>
@@ -1193,7 +1197,7 @@
             <cost>Rating * 1200</cost>
         </gear>
         <gear>
-            <id>c4d2d95f-e749-42c7-87a9-9b2b9c45746c</id>
+            <id>78bfce6c-c58e-4779-9337-e2495110b754</id>
             <name>Tube Sensor(Shell)</name>
             <category>Tube Addons</category>
             <source>4PR</source>
@@ -1212,8 +1216,6 @@
             <requireparent/>
             <cost>7500</cost>
         </gear>
-
-
 
 
         <gear>
@@ -1385,26 +1387,442 @@
             <cost>15000</cost>
         </gear>
 
-
         <gear>
             <id>1da022a3-bdfa-4c45-9619-24b9740a264a</id>
-            <name>VRocket: Anti-Drone Missile</name>
+            <name>VMissile: Anti-Drone Missile</name>
             <category>Ammunition</category>
             <rating>0</rating>
             <source>4PR</source>
-            <rating>3</rating>
             <page>1</page>
             <avail>12F</avail>
+            <devicerating>3</devicerating>
             <weaponbonus>
-                <apreplace>-1/-3</apreplace>
-                <damagereplace>18P (12m Radius)</damagereplace>
+                <apreplace>-1</apreplace>
+                <damagereplace>15P AV (-1/m)</damagereplace>
             </weaponbonus>
             <cost>1400</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
             <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
-            <notes>AA-missile, Prox-fuse:-1dv per meter, lower ap for ground, higher for Air</notes>
+            <notes>AA-missile, Prox-fuse: +5 ap</notes>
+        </gear>
+
+        <gear>
+            <id>a9fd73f3-e1bc-46d1-a070-e9cca448bbb4</id>
+            <name>VMissile: MANPADS</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <rating>4</rating>
+            <page>1</page>
+            <avail>16F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>18P AV (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>3000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+        <gear>
+            <id>a54a391d-82d9-4a0d-af23-9aabe79d03d6</id>
+            <name>VMissile: Point Missile Defense</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>20F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-3</apreplace>
+                <damagereplace>24P AV (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>15000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse:+5AP</notes>
         </gear>
 
 
+        <gear>
+            <id>5b70a0bb-4eac-43b2-84cc-517ece1fdfbc</id>
+            <name>VMissile: Dogfight</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-3</apreplace>
+                <damagereplace>24P AV (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>25000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+
+        <gear>
+            <id>b6e3e0e1-0d06-45cf-adca-2f31f1d0e5de</id>
+            <name>VMissile: R-60 Aphid</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <devicerating>2</devicerating>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>20P AV (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>5500</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+
+        <gear>
+            <id>8008d572-837e-43be-9793-536c18bc36ff</id>
+            <name>VMissile: Joint Strike</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>22F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-10</apreplace>
+                <damagereplace>26P AV (-3/m)</damagereplace>
+            </weaponbonus>
+            <cost>20000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+
+        <gear>
+            <id>0372ee48-5abd-40ea-b403-2f0cf07981d4</id>
+            <name>VMissile: Long Range Anti-Air</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>28F</avail>
+            <devicerating>7</devicerating>
+            <weaponbonus>
+                <apreplace>-5</apreplace>
+                <damagereplace>30P AV (-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>50000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+        <gear>
+            <id>db66be04-6fc5-47cf-b000-ae474910a226</id>
+            <name>VMissile: Anti-Radiation</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>28F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-8</apreplace>
+                <damagereplace>30P AV (-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>120000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+        <gear>
+            <id>da2e7ea5-f91f-44e7-826f-1a4559d82fc6</id>
+            <name>VMissile: Theater Defense</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>36F</avail>
+            <devicerating>8</devicerating>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>32P AV (-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>100000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+        <gear>
+            <id>9db150d9-6310-4463-a807-bea2191e201c</id>
+            <name>VMissile: Theater Defense (Kinetic)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>36F</avail>
+            <devicerating>8</devicerating>
+            <weaponbonus>
+                <apreplace>-20</apreplace>
+                <damagereplace>40P AV</damagereplace>
+            </weaponbonus>
+            <cost>100000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>dd56a5af-0fc0-4558-b71b-006486a3ab14</id>
+            <name>Enhanced Seeker</name>
+            <category>AA-Missile Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>+4</avail>
+            <requireparent/>
+            <cost>Gear Cost * 0.25</cost>
+        </gear>
+
+
+        <gear>
+            <id>7c18d4e5-7e81-47d5-89b1-bfe81d9f48f2</id>
+            <name>VMissile: Light Rocket</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <devicerating>0</devicerating>
+            <page>1</page>
+            <avail>10F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18P AV(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>500</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+        <gear>
+            <id>f1a253dc-7856-4aff-a942-a82fd5a7c9e3</id>
+            <name>VMissile: Smart Rocket</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>14F</avail>
+            <devicerating>2</devicerating>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18P AV(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>1200</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>85d39677-9931-4c8f-a858-9e0e79e1183f</id>
+            <name>VMissile: Anti-Tank</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>10F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-4/-16</apreplace>
+                <damagereplace>32P AV(-5/m)</damagereplace>
+            </weaponbonus>
+            <cost>20000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>3276fc6c-7397-4244-9697-b9fe7c0bcc28</id>
+            <name>VMissile: Ares Demonfire</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>20F</avail>
+            <devicerating>3</devicerating>
+            <weaponbonus>
+                <apreplace>-6/-14</apreplace>
+                <damagereplace>30P AV(-4/m)</damagereplace>
+            </weaponbonus>
+            <cost>15000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>204e6adc-4f01-4c8b-a331-f6774ee91a5f</id>
+            <name>VMissile: Esprit Poignard</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>25F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-4/-12</apreplace>
+                <damagereplace>28P AV(-4/m)</damagereplace>
+            </weaponbonus>
+            <cost>16500</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>7194bd91-ee45-4e72-aaa4-7ef912ef50c5</id>
+            <name>VMissile: Mitsubishi-GME Bandit(HE)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>30F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-4</apreplace>
+                <damagereplace>25P AV(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>20000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>21dc5077-371e-42a2-9938-7b900081dc40</id>
+            <name>VMissile: Mitsubishi-GME Bandit(AT)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>30F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-4/-16</apreplace>
+                <damagereplace>36P AV(-5/m)</damagereplace>
+            </weaponbonus>
+            <cost>20000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>b483d8a9-e313-4fbd-8735-faae8500dd87</id>
+            <name>VMissile: Dassault Lancia</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>32F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-2/-10</apreplace>
+                <damagereplace>35P AV(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>100000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+        <gear>
+            <id>f812c04c-f92b-4259-a791-d8bbb396bed1</id>
+            <name>VMissile: Regulus 68(Cluster)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>36F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>30P(f)(60m)</damagereplace>
+            </weaponbonus>
+            <cost>500000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>3bc85bca-b540-43f3-aa7e-468f26a90b88</id>
+            <name>VMissile: Regulus 68(Antiship)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>36F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-12</apreplace>
+                <damagereplace>42P AV (-3/m)</damagereplace>
+            </weaponbonus>
+            <cost>525000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>7d052ea1-05e4-4824-b0d7-37784ff0aec1</id>
+            <name>Enhanced Seeker</name>
+            <category>AV-Missile Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>+4</avail>
+            <requireparent/>
+            <cost>Gear Cost * 0.25</cost>
+        </gear>
+
+        <gear>
+            <id>6b5642e4-774c-4c9c-aeaf-f9cb727af9b8</id>
+            <name>Tandem Charge</name>
+            <category>AV-Missile Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>+2</avail>
+            <requireparent/>
+            <cost>Gear Cost * 0.5</cost>
+        </gear>
+
+        <gear>
+            <id>80aecdf2-120f-436b-b96e-3b012354c4c4</id>
+            <name>Kinetic Kill</name>
+            <category>AV-Missile Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>+0</avail>
+            <requireparent/>
+            <cost>Gear Cost * -0.1</cost>
+        </gear>
 
 
         <!-- More Grenades and Minigrenades -->
