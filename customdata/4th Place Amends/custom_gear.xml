@@ -18,1624 +18,2952 @@
     https://github.com/chummer5a/chummer5a
 -->
 <chummer>
-	<categories>
-		<category>Future Tech</category>
-		<category blackmarket="Ammunition">Ammunition (Hand Load)</category>
-		<category>Programmable ASIST Biofeedback</category>
-		<category>Grenade Mods</category>
-		<category blackmarket="BTLs">BTL Grades</category>
-		<category blackmarket="Electronics">Military Programs</category>
-	</categories>
-	<gears>
-		<!-- More Ammo Stuff -->
-		<gear>
-			<id>0068339e-f020-499f-846f-9eaeb92080b9</id>
-			<name>Ammo: Deathdealer</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>16F</avail>
-			<cost>450</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<accuracy>1</accuracy>
-				<smartlinkpool>2</smartlinkpool>
-			</weaponbonus>
-			<ammoforweapontype>gun</ammoforweapontype>
-			<notes>Doubles called shot penalties. Hits on ties.</notes>
-		</gear>
-		<gear>
-			<id>5f33ba97-c18d-4000-bed9-c6840ca58514</id>
-			<name>Ammo: Suppression</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>4R</avail>
-			<cost>40</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<ap>1</ap>
-			</weaponbonus>
-			<ammoforweapontype>gun</ammoforweapontype>
-			<notes>Increases suppression penalty by 1.</notes>
-		</gear>
-		<gear>
-			<id>0c1b5d49-763f-4e48-8265-92b401e6bb32</id>
-			<name>Ammo: Shock Lock Slugs</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>RG</source>
-			<page>55</page>
-			<avail>14R</avail>
-			<cost>175</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<ap>1</ap>
-        		<damage>2</damage>
-			</weaponbonus>
-			<ammoforweapontype>gun</ammoforweapontype>
-			<notes>Shotgun only. -5 AP against barriers, does not count as a penetration weapon for shooting through barriers.</notes>
-		</gear>
-		<gear>
-			<id>16fa6da3-c9b6-4d8c-9cdf-1a8f58d305f1</id>
-			<name>Ammo: Gyrojet</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>SR5</source>
-			<page>434</page>
-			<avail>2R</avail>
-			<cost>40</cost>
-			<costfor>10</costfor>
-			<ammoforweapontype>gyrojet</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>0d1b2ab8-864b-4301-9fd9-3b473386c1d4</id>
-			<name>Ammo: Gyrojet Plus</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>SR5</source>
-			<page>434</page>
-			<avail>9F</avail>
-			<cost>160</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<ap>-1</ap>
-				<damage>1</damage>
-			</weaponbonus>
-			<ammoforweapontype>gyrojet</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>d10ac9d6-c2bf-49ad-8a8e-d07cebf4c198</id>
-			<name>Ammo: Gyrojet Tracker, Security Tag</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>RG</source>
-			<page>55</page>
-			<avail>16R</avail>
-			<cost>300</cost>
-			<costfor>10</costfor>
-			<ammoforweapontype>gyrojet</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>479dfaa7-101b-468c-b705-d20496aa8be0</id>
-			<name>Ammo: Gyrojet Tracker, Stealth Tag</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>RG</source>
-			<page>55</page>
-			<avail>16R</avail>
-			<cost>300</cost>
-			<costfor>10</costfor>
-			<ammoforweapontype>gyrojet</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>e8941c79-0bb7-4974-831a-3593b62e4f4f</id>
-			<name>Flametosser Fuel</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>CF</source>
-			<page>91</page>
-			<avail>12F</avail>
-			<cost>100</cost>
-			<costfor>10</costfor>
-			<ammoforweapontype>flame</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>49c2f7c6-1da4-4406-9ebf-04c0511ffc6f</id>
-			<name>Ammo: APDS (Assault Cannon)</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>SR5</source>
-			<page>434</page>
-			<avail>18F</avail>
-			<cost>1200</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<ap>-4</ap>
-			</weaponbonus>
-			<ammoforweapontype>cannon</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>c47a90ff-5498-49f5-b631-3efca3ffebb2</id>
-			<name>Ammo: AV Rounds (Assault Cannon)</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>RG</source>
-			<page>55</page>
-			<avail>20F</avail>
-			<cost>1750</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<ap>-1</ap>
-			</weaponbonus>
-			<ammoforweapontype>cannon</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>4908f62f-bb9c-4830-ae48-75c481173ae2</id>
-			<name>Ammo: Depleted Uranium (Assault Cannon)</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>HT</source>
-			<page>189</page>
-			<avail>34F</avail>
-			<cost>5000</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<ap>-5</ap>
-				<damage>1</damage>
-			</weaponbonus>
-			<ammoforweapontype>cannon</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>a65a4fbe-c1ed-4964-8341-1dd6271dbc9a</id>
-			<name>Ammo: Explosive Rounds (Assault Cannon)</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>SR5</source>
-			<page>434</page>
-			<avail>15F</avail>
-			<cost>800</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<ap>-1</ap>
-				<damage>1</damage>
-			</weaponbonus>
-			<ammoforweapontype>cannon</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>26dd31d0-bf54-42f9-90dd-e0b8c8c0a710</id>
-			<name>Ammo: EX-Explosive Rounds (Assault Cannon)</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>RG</source>
-			<page>54</page>
-			<avail>20F</avail>
-			<cost>1200</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<ap>-1</ap>
-				<damage>2</damage>
-			</weaponbonus>
-			<ammoforweapontype>cannon</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>6f8cdf48-2b02-4d58-8c6a-83f88cefb8e5</id>
-			<name>Ammo: Krime Power Rounds (Assault Cannon)</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>KK</source>
-			<page>24</page>
-			<avail>9F</avail>
-			<cost>750</cost>
-			<costfor>10</costfor>
-			<ammoforweapontype>cannon</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>5a622cad-a8ec-4785-9ad6-5f8c58ef3812</id>
-			<name>Ammo: Railgun</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12F</avail>
-			<cost>120</cost>
-			<costfor>10</costfor>
-			<weaponbonus>
-				<ap>-4</ap>
-			</weaponbonus>
-			<ammoforweapontype noextra="True">magnetic</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>c4a96a76-2a36-447e-9fca-f2514c677b7f</id>
-			<name>Ammo: High Powered Rounds</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>20F</avail>
-			<cost>160</cost>
-			<costfor>10</costfor>
-			<ammoforweapontype>typhoon</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>e9f6e7cb-73fa-4c2f-b3de-d0ef52367fca</id>
-			<name>Ammo: Typhoon</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12F</avail>
-			<cost>500</cost>
-			<ammoforweapontype>typhoon</ammoforweapontype>
-		</gear>
-		<!-- Rockets and Missiles -->
-		<gear>
-			<id>7b5e3016-0a4f-4072-9062-520f7869c34d</id>
-			<name>Rocket: Chemical</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>18F</avail>
-			<weaponbonus>
-				<damagereplace>Chemical (10m Radius)</damagereplace>
-			</weaponbonus>
-			<cost>2000</cost>
-			<addoncategory>Drugs</addoncategory>
-			<addoncategory>Toxins</addoncategory>
-			<addoncategory>Custom</addoncategory>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>ec7ef740-9e24-498c-8721-9d08691898a7</id>
-			<name>Rocket: Cluster</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>21F</avail>
-			<weaponbonus>
-				<apreplace>-2</apreplace>
-				<damagereplace>18P (20m Radius)</damagereplace>
-			</weaponbonus>
-			<cost>2500</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to damage.</notes> 
-		</gear>
-		<gear>
-			<id>977e001e-96bc-4a85-b1af-0bbd742c088a</id>
-			<name>Rocket: Fuel-Air Explosive</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>18F</avail>
-			<weaponbonus>
-				<apreplace>-0</apreplace>
-				<damagereplace>16P (10m Radius)</damagereplace>
-			</weaponbonus>
-			<cost>3000</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve non-hardened metahuman/critter armor.</notes>
-		</gear>
-		<gear>
-			<id>9843fb01-51a1-489b-9450-94d9002029e3</id>
-			<name>Rocket: HEX-P</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>18F</avail>
-			<weaponbonus>
-				<apreplace>-2</apreplace>
-				<damagereplace>14P</damagereplace>
-			</weaponbonus>
-			<cost>2500</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>Also generates an 18P/-2 (-2/m blast) explosion. If it explodes inside a vehicle, the vehicle armor is ignored.</notes>
-		</gear>
-		<gear>
-			<id>723e1495-e960-45a0-b110-78157ba8d10b</id>
-			<name>Rocket: Inferno</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>18F</avail>
-			<weaponbonus>
-				<apreplace>-6</apreplace>
-				<damagereplace>18P (12m Radius)</damagereplace>
-			</weaponbonus>
-			<cost>2500</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>Fire damage. -4 to put out fire, cannot be put out with water.</notes>
-		</gear>
-		<gear>
-			<id>9f881ee4-d433-4702-bc8b-4deb0a015755</id>
-			<name>Rocket: Jabberwocky</name>
-			<category>Ammunition</category>
-			<rating>20</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>(Rating + 12)F</avail>
-			<addweapon>Rocket: Jabberwocky</addweapon>
-			<cost>(Rating * 150) + 2000</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>Acts as a Jammer of its Rating. If a missile, add a Custom item to represent its Sensor rating.</notes>
-		</gear>
-		<gear>
-			<id>e9bf54a8-43ac-4744-adf1-520d857eb537</id>
-			<name>Rocket: Kinetic</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12F</avail>
-			<weaponbonus>
-				<apreplace>-10</apreplace>
-				<damagereplace>20P</damagereplace>
-			</weaponbonus>
-			<cost>2000</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>No blast, immune to anti-missile defenses.</notes>
-		</gear>
-		<gear>
-			<id>f871b613-a4a4-4be5-963a-7a2333c8c51d</id>
-			<name>Rocket: Zapper</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>10F</avail>
-			<weaponbonus>
-				<apreplace>-5</apreplace>
-				<damagereplace>18S(e) (-4/m)</damagereplace>
-			</weaponbonus>
-			<cost>2000</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>No blast, immune to anti-missile defenses.</notes>
-		</gear>
-		<gear>
-			<id>6e3801ed-a3bf-4847-a41b-b9093b581920</id>
-			<name>Missile: Chemical</name>
-			<category>Ammunition</category>
-			<rating>6</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>18F</avail>
-			<weaponbonus>
-				<damagereplace>Chemical (10m Radius)</damagereplace>
-			</weaponbonus>
-			<cost>2000 + (Rating * 500)</cost>
-			<addoncategory>Drugs</addoncategory>
-			<addoncategory>Toxins</addoncategory>
-			<addoncategory>Custom</addoncategory>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>b7913c5e-fa2b-4e1d-b4b5-a04c4a9edfb3</id>
-			<name>Missile: Cluster</name>
-			<category>Ammunition</category>
-			<rating>6</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>21F</avail>
-			<weaponbonus>
-				<apreplace>-2</apreplace>
-				<damagereplace>18P (20m Radius)</damagereplace>
-			</weaponbonus>
-			<cost>2500 + (Rating * 500)</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to damage.</notes> 
-		</gear>
-		<gear>
-			<id>f65ace0d-d2ff-4493-afd4-2de01d11f75c</id>
-			<name>Missile: Fuel-Air Explosive</name>
-			<category>Ammunition</category>
-			<rating>6</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>18F</avail>
-			<weaponbonus>
-				<apreplace>-0</apreplace>
-				<damagereplace>16P (10m Radius)</damagereplace>
-			</weaponbonus>
-			<cost>3000 + (Rating * 500)</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve non-hardened metahuman/critter armor.</notes>
-		</gear>
-		<gear>
-			<id>d0ed3f75-d83d-476a-81f4-15ecdb2459e2</id>
-			<name>Missile: HEX-P</name>
-			<category>Ammunition</category>
-			<rating>6</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>18F</avail>
-			<weaponbonus>
-				<apreplace>-2</apreplace>
-				<damagereplace>14P</damagereplace>
-			</weaponbonus>
-			<cost>2500 + (Rating * 500)</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>Also generates an 18P/-2 (-2/m blast) explosion. If it explodes inside a vehicle, the vehicle armor is ignored.</notes>
-		</gear>
-		<gear>
-			<id>5d7eb224-003d-44f7-a9a3-b66f8efd80a6</id>
-			<name>Missile: Inferno</name>
-			<category>Ammunition</category>
-			<rating>6</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>18F</avail>
-			<weaponbonus>
-				<apreplace>-6</apreplace>
-				<damagereplace>18P (12m Radius)</damagereplace>
-			</weaponbonus>
-			<cost>2500 + (Rating * 500)</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>Fire damage. -4 to put out fire, cannot be put out with water.</notes>
-		</gear>
-		<gear>
-			<id>d4813197-32d0-4568-a034-d313469ee5f3</id>
-			<name>Missile: Kinetic</name>
-			<category>Ammunition</category>
-			<rating>6</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12F</avail>
-			<weaponbonus>
-				<apreplace>-10</apreplace>
-				<damagereplace>20P</damagereplace>
-			</weaponbonus>
-			<cost>2000 + (Rating * 500)</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>No blast, immune to anti-missile defenses.</notes>
-		</gear>
-		<gear>
-			<id>6c54910f-ca0c-4c4b-a9ab-aa2ddaa751c3</id>
-			<name>Missile: Zapper</name>
-			<category>Ammunition</category>
-			<rating>6</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>10F</avail>
-			<weaponbonus>
-				<apreplace>-5</apreplace>
-				<damagereplace>18S(e) (-4/m)</damagereplace>
-			</weaponbonus>
-			<cost>2000 + (Rating * 500)</cost>
-			<ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
-			<notes>No blast, immune to anti-missile defenses.</notes>
-		</gear>
-		<!-- More Grenades and Minigrenades -->
-		<gear>
-		<id>ef4ff185-a6b3-4a2b-84c5-4f627a923fc8</id>
-		<name>Gecko Grenade</name>
-		<category>Grenade Mods</category>
-		<rating>0</rating>
-		<source>4PR</source>
-		<page>1</page>
-		<avail>+2</avail>
-		<cost>+100</cost>
-		<required>
-			<geardetails>
-			<name operation="contains">Grenade</name>
-			</geardetails>
-		</required>
-		</gear>
-        <gear>
-          <id>1c1cf32c-0f9c-475a-b432-f4abe3d508b9</id>
-          <name>Grenade: Grey Mana</name>
-          <category>Ammunition</category>
-          <rating>0</rating>
-          <source>4PR</source>
-          <page>1</page>
-          <avail>14F</avail>
-          <addweapon>Grenade: Grey Mana</addweapon>
-          <cost>500</cost>
-          <costfor>1</costfor>
-        </gear>
-        <gear>
-          <id>3946b3d3-0c94-450f-998b-93809251e4c2</id>
-          <name>Grenade: Cluster</name>
-          <category>Ammunition</category>
-          <rating>0</rating>
-          <source>4PR</source>
-          <page>1</page>
-          <avail>12F</avail>
-          <addweapon>Grenade: Cluster</addweapon>
-          <cost>100</cost>
-          <costfor>1</costfor>
-        </gear>
-        <gear>
-          <id>22b743fa-9ccc-45fc-ac77-cbba543428c4</id>
-          <name>Grenade: Monofilament</name>
-          <category>Ammunition</category>
-          <rating>0</rating>
-          <source>4PR</source>
-          <page>1</page>
-          <avail>12F</avail>
-          <addweapon>Grenade: Monofilament</addweapon>
-          <cost>100</cost>
-          <costfor>1</costfor>
-        </gear>
-        <gear>
-          <id>cd751d16-eb8d-4006-bc85-fcc2844ee9a8</id>
-          <name>Grenade: HEDP</name>
-          <category>Ammunition</category>
-          <rating>0</rating>
-          <source>4PR</source>
-          <page>1</page>
-          <avail>12F</avail>
-          <addweapon>Grenade: HEDP</addweapon>
-          <cost>175</cost>
-          <costfor>1</costfor>
-        </gear>
-        <gear>
-          <id>8e73a2b0-e2cb-49c5-8027-92ab77585f08</id>
-          <name>Minigrenade: Cluster</name>
-          <category>Ammunition</category>
-          <rating>0</rating>
-          <source>4PR</source>
-          <page>1</page>
-          <avail>12F</avail>
-          <addweapon>Minigrenade: Cluster</addweapon>
-          <cost>100</cost>
-      	  <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-        </gear>
-        <gear>
-          <id>eff83e96-0e13-409f-8cc0-508ebe88c142</id>
-          <name>Minigrenade: Monofilament</name>
-          <category>Ammunition</category>
-          <rating>0</rating>
-          <source>4PR</source>
-          <page>1</page>
-          <avail>12F</avail>
-          <addweapon>Minigrenade: Monofilament</addweapon>
-          <cost>100</cost>
-      	  <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-        </gear>
-		<gear>
-			<id>8e2e57cd-cfbb-4cc3-9d01-11e3edc0dbc1</id>
-			<name>Minigrenade: Paint</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>RG</source>
-			<page>102</page>
-			<avail>8R</avail>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-			<cost>100</cost>
-		</gear>
-		<gear>
-			<id>757a2d48-decd-4919-9c39-2c0509d17c89</id>
-			<name>Minigrenade: Maker</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>SL</source>
-			<page>76</page>
-			<avail>18F</avail>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-			<cost>500</cost>
-		</gear>
-		<gear>
-			<id>e1c014f5-9eb5-4306-84a4-cb4904c23395</id>
-			<name>Minigrenade: Maker, Aerodynamic</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>SL</source>
-			<page>76</page>
-			<avail>18F</avail>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-			<cost>500</cost>
-		</gear>
-		<gear>
-			<id>40671c96-1e8b-41b0-8dfe-ff8459344b22</id>
-			<name>Minigrenade: Fuzzy Boom Boom Bunnies</name>
-			<category>Ammunition</category>
-			<rating>20</rating>
-			<source>KC</source>
-			<page>53</page>
-			<avail>10R</avail>
-			<cost>Rating*20</cost>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>5749033a-8ada-450e-b044-87286c716788</id>
-			<name>Minigrenade: COS</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>KC</source>
-			<page>54</page>
-			<avail>10R</avail>
-			<cost>500</cost>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>d9443339-23d4-4320-9947-4119da1856db</id>
-			<name>Minigrenade: Douser</name>
-			<category>Ammunition</category>
-			<rating>10</rating>
-			<source>KC</source>
-			<page>55</page>
-			<avail>Rating*2F</avail>
-			<cost>Rating*50</cost>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>8721f53e-aced-4bb9-8115-330a4bf108a6</id>
-			<name>Minigrenade: Krime Cleaner</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>KK</source>
-			<page>27</page>
-			<avail>10F</avail>
-			<cost>200</cost>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>e66ba35e-fad6-4144-aa5b-844366063a15</id>
-			<name>Minigrenade: Krime Party</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>KK</source>
-			<page>27</page>
-			<avail>14F</avail>
-			<cost>190</cost>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>fb63313c-1c36-4351-a57b-44e2e001114b</id>
-			<name>Minigrenade: Krime Cocktail</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>KK</source>
-			<page>28</page>
-			<avail>14F</avail>
-			<cost>100</cost>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>266f6ea5-9689-4709-a1f7-567a60ac6425</id>
-			<name>Minigrenade: Krime Stinger</name>
-			<category>Ammunition</category>
-			<rating>0</rating>
-			<source>KK</source>
-			<page>29</page>
-			<avail>8R</avail>
-			<cost>125</cost>
-			<ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-		</gear>
-        <gear>
-          <id>1e25d338-90ef-46e8-b342-1603f750f8e2</id>
-          <name>Minigrenade: HEDP</name>
-          <category>Ammunition</category>
-          <rating>0</rating>
-          <source>4PR</source>
-          <page>1</page>
-          <avail>12F</avail>
-          <addweapon>Minigrenade: HEDP</addweapon>
-          <cost>175</cost>
-      	  <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
-        </gear>
-		<!-- Misc Gear -->
-		<gear>
-			<id>c699d503-e181-4d51-b060-0f9cd9f0e735</id>
-			<name>Glass Cutter</name>
-			<category>Breaking and Entering Gear</category>
-			<rating>0</rating>
-			<source>HT</source>
-			<page>186</page>
-			<avail>4</avail>
-			<cost>550</cost>
-		</gear>
-		<gear>
-			<id>b4a2078c-a126-41ee-ad95-0d3854274f9d</id>
-			<name>Urban Explorer Daedalus Wingsuit Jetpack</name>
-			<category>Survival Gear</category>
-			<rating>0</rating>
-			<source>SL</source>
-			<page>48</page>
-			<avail>10R</avail>
-			<cost>1200</cost>
-			<notes>This pack fits under and around the Daedalus parachute. It consists of two kerosene rockets and an electronic firing mechanism. When activated as a simple action (free action if wireless), it offers the wingsuit user horizontal flight at a speed of 200 meters per Combat Turn for a total of up to three minutes (60 combat turns). It can only be used once and must then be discarded.</notes>
-		</gear>
-		<gear>
-			<id>627cb05e-185b-4947-a293-34670f32302a</id>
-			<name>Bolt: Monotip Head</name>
-			<category>Ammunition</category>
-			<source>HT</source>
-			<page>187</page>
-			<avail>8R</avail>
-			<cost>35</cost>
-			<costfor>1</costfor>
-			<weaponbonus>
-				<ap>-2</ap>
-			</weaponbonus>
-			<ammoforweapontype>crossbow</ammoforweapontype>
-		</gear>
-		<gear>
-			<id>cd835fef-7b09-4e3c-99b6-41c75f48ab1d</id>
-			<name>Vulcan Systems "Hotdrop" Rapid-Egress Jetpack System</name>
-			<category>Future Tech</category>
-			<rating>0</rating>
-			<source>SL</source>
-			<page>55</page>
-			<avail>18R</avail>
-			<cost>22000</cost>
-		</gear>
-		<gear>
-			<id>bdb763dc-b778-46ae-9907-9ab64d884463</id>
-			<name>Vulcan Systems "Hotdrop" Rapid-Egress Jetpack System Refuel</name>
-			<category>Future Tech</category>
-			<rating>0</rating>
-			<source>SL</source>
-			<page>55</page>
-			<avail>6R</avail>
-			<cost>250</cost>
-		</gear>
-		<gear>
-			<id>5d01283d-554d-4327-91fa-e5290daf6020</id>
-			<name>Ritual Formula</name>
-			<category>Formulae</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>6R</avail>
-			<bonus>
-				<selecttext xml="spells.xml" xpath="/chummer/spells/spell[category = 'Rituals']" allowedit="True" />
-			</bonus>
-			<cost>1500</cost>
-			<allowrename>True</allowrename>
-		</gear>
-		<gear>
-			<id>2892eac3-dda9-4d06-bbfc-fec597c7eab5</id>
-			<name>Sony 800AL Field PAB Unit</name>
-			<category>Programmable ASIST Biofeedback</category>
-			<rating>1</rating>
-			<source>CF</source>
-			<page>51</page>
-			<avail>14R</avail>
-			<cost>6000</cost>
-		</gear>
-		<gear>
-			<id>68cda499-5421-4aa3-8dd6-0b45affb02a0</id>
-			<name>DocWagon Cleansweep</name>
-			<category>Programmable ASIST Biofeedback</category>
-			<rating>2</rating>
-			<source>CF</source>
-			<page>51</page>
-			<avail>14R</avail>
-			<cost>8000</cost>
-		</gear>
-		<gear>
-			<id>3313137a-9a3b-4d87-a3b4-2b80cb92a9fe</id>
-			<name>MCT MemEdit III Suite</name>
-			<category>Programmable ASIST Biofeedback</category>
-			<rating>3</rating>
-			<source>CF</source>
-			<page>51</page>
-			<avail>14R</avail>
-			<cost>10000</cost>
-		</gear>
-		<gear>
-			<id>452e1e33-6450-467d-a1ee-c1236220132f</id>
-			<name>Interneurox G-Series Memory Master</name>
-			<category>Programmable ASIST Biofeedback</category>
-			<rating>4</rating>
-			<source>CF</source>
-			<page>51</page>
-			<avail>16R</avail>
-			<cost>13000</cost>
-		</gear>
-		<gear>
-			<id>5e5153f1-3522-4002-85aa-b746f5e4a7c6</id>
-			<name>Transys-Neuronet MES Grand</name>
-			<category>Programmable ASIST Biofeedback</category>
-			<rating>5</rating>
-			<source>CF</source>
-			<page>51</page>
-			<avail>18F</avail>
-			<cost>16000</cost>
-		</gear>
-		<gear>
-			<id>5c938870-8b12-4ed1-a519-9559e33a13bf</id>
-			<name>Renraku MR-X ASIST Reprogrammer</name>
-			<category>Programmable ASIST Biofeedback</category>
-			<rating>6</rating>
-			<source>CF</source>
-			<page>51</page>
-			<avail>20F</avail>
-			<cost>20000</cost>
-		</gear>
-		<gear>
-			<id>b82aadb4-a6e9-4d40-89e2-ad1a2372354f</id>
-			<name>All Common Programs</name>
-			<category>Common Programs</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>0</avail>
-			<cost>800</cost>
-			<gears>
-				<usegear>
-					<name>Browse</name>
-					<category>Common Programs</category>
-				</usegear>
-				<usegear>
-					<name>Configurator</name>
-					<category>Common Programs</category>
-				</usegear>
-				<usegear>
-					<name>Edit</name>
-					<category>Common Programs</category>
-				</usegear>
-				<usegear>
-					<name>Encryption</name>
-					<category>Common Programs</category>
-				</usegear>
-				<usegear>
-					<name>Signal Scrub</name>
-					<category>Common Programs</category>
-				</usegear>
-				<usegear>
-					<name>Toolbox</name>
-					<category>Common Programs</category>
-				</usegear>
-				<usegear>
-					<name>Virtual Machine</name>
-					<category>Common Programs</category>
-				</usegear>
-				<usegear>
-					<name>Shredder</name>
-					<category>Common Programs</category>
-				</usegear>
-				<usegear>
-					<name>Search</name>
-					<category>Common Programs</category>
-				</usegear>
-				<usegear>
-					<name>Bootstrap</name>
-					<category>Common Programs</category>
-				</usegear>
-			</gears>
-		</gear>
-		<gear>
-			<id>b583f4a8-d31e-4d2c-8d4a-327e71b1c668</id>
-			<name>All Hacking Programs</name>
-			<category>Hacking Programs</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12F</avail>
-			<cost>8000</cost>
-			<gears>
-				<usegear>
-					<name>Armor</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Baby Monitor</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Biofeedback</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Biofeedback Filter</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Blackout</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Decryption</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Defuse</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Demolition</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Exploit</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Fork</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Guard</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Hammer</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Lockdown</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Mugger</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Shell</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Sneak</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Stealth</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Track</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Wrapper</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Cat's Paw</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Cloudless</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Crash (Program)</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Detonator</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Evaluate</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Fly on a Wall</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Nuke-from-Orbit</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Paintjob</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Smoke and Mirrors</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Swerve</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Tantrum</name>
-					<category>Hacking Programs</category>
-				</usegear>
-				<usegear>
-					<name>Tarball</name>
-					<category>Hacking Programs</category>
-				</usegear>
-			</gears>
-		</gear>
-		<gear>
-			<id>27ef42c9-65b0-4b87-a9b2-49373ec512e5</id>
-			<name>Deck Optimization: Firewall</name>
-			<!-- Category was arbitrarily chosen btw -->
-			<category>Electronic Modification</category>
-			<rating>3</rating>
-			<source>4PR</source>
-			<page>0</page>
-			<avail>0</avail>
-			<cost>0</cost>
-			<modfirewall>{Rating}</modfirewall>
-			<required>
-					<geardetails>
-						<category>Cyberdecks</category>
-					</geardetails>
-			</required>
-			<forbidden>
-				<oneof>
-					<quality>Adept</quality>
-					<quality>Aspected Magician</quality>
-					<quality>Enchanter</quality>
-					<quality>Explorer</quality>
-					<quality>Apprentice</quality>
-					<quality>Magician</quality>
-					<quality>Mystic Adept</quality>
-					<resenabled />
-				</oneof>
-			</forbidden>
-        </gear>
-		<gear>
-			<id>4ef3d858-ae27-448b-9d09-68046f11b5c1</id>
-			<name>Deck Optimization: Data Processing</name>
-			<!-- Category was arbitrarily chosen btw -->
-			<category>Electronic Modification</category>
-			<rating>3</rating>
-			<source>4PR</source>
-			<page>0</page>
-			<avail>0</avail>
-			<cost>0</cost>
-			<moddataprocessing>{Rating}</moddataprocessing>
-			<required>
-					<geardetails>
-						<category>Cyberdecks</category>
-					</geardetails>
-			</required>
-			<forbidden>
-				<oneof>
-					<quality>Adept</quality>
-					<quality>Aspected Magician</quality>
-					<quality>Enchanter</quality>
-					<quality>Explorer</quality>
-					<quality>Apprentice</quality>
-					<quality>Magician</quality>
-					<quality>Mystic Adept</quality>
-					<resenabled />
-				</oneof>
-			</forbidden>
-        </gear>
-		<gear>
-			<id>cc7c5743-ec7d-4b5d-a850-f9e2783ed805</id>
-			<name>Deck Optimization: Attack</name>
-			<!-- Category was arbitrarily chosen btw -->
-			<category>Electronic Modification</category>
-			<rating>3</rating>
-			<source>4PR</source>
-			<page>0</page>
-			<avail>0</avail>
-			<cost>0</cost>
-			<modattack>{Rating}</modattack>
-			<required>
-					<geardetails>
-						<category>Cyberdecks</category>
-					</geardetails>
-			</required>
-			<forbidden>
-				<oneof>
-					<quality>Adept</quality>
-					<quality>Aspected Magician</quality>
-					<quality>Enchanter</quality>
-					<quality>Explorer</quality>
-					<quality>Apprentice</quality>
-					<quality>Magician</quality>
-					<quality>Mystic Adept</quality>
-					<resenabled />
-				</oneof>
-			</forbidden>
-        </gear>
-		<gear>
-			<id>361a6288-9d7b-4b7c-be02-ae37c652e8d2</id>
-			<name>Deck Optimization: Sleaze</name>
-			<!-- Category was arbitrarily chosen btw -->
-			<category>Electronic Modification</category>
-			<rating>3</rating>
-			<source>4PR</source>
-			<page>0</page>
-			<avail>0</avail>
-			<cost>0</cost>
-			<modsleaze>{Rating}</modsleaze>
-			<required>
-					<geardetails>
-						<category>Cyberdecks</category>
-					</geardetails>
-			</required>
-			<forbidden>
-				<oneof>
-					<quality>Adept</quality>
-					<quality>Aspected Magician</quality>
-					<quality>Enchanter</quality>
-					<quality>Explorer</quality>
-					<quality>Apprentice</quality>
-					<quality>Magician</quality>
-					<quality>Mystic Adept</quality>
-					<resenabled />
-				</oneof>
-			</forbidden>
-        </gear>
-		<gear>
-			<id>00ae0aad-084e-4afb-88e7-45cef384691b</id>
-			<name>Deck Optimization: Additional Cyberdeck Module</name>
-			<!-- Category was arbitrarily chosen btw -->
-			<category>Electronic Modification</category>
-			<rating>3</rating>
-			<source>4PR</source>
-			<page>0</page>
-			<avail>0</avail>
-			<cost>0</cost>
-			<required>
-					<geardetails>
-						<category>Cyberdecks</category>
-					</geardetails>
-			</required>
-			<forbidden>
-				<oneof>
-					<quality>Adept</quality>
-					<quality>Aspected Magician</quality>
-					<quality>Enchanter</quality>
-					<quality>Explorer</quality>
-					<quality>Apprentice</quality>
-					<quality>Magician</quality>
-					<quality>Mystic Adept</quality>
-					<resenabled />
-				</oneof>
-			</forbidden>
-        </gear>
-		<gear>
-			<id>ee4def93-bd71-4afe-b7f1-cb58ae35d869</id>
-			<name>Deck Optimization: Additional Program Slot</name>
-			<!-- Category was arbitrarily chosen btw -->
-			<category>Electronic Modification</category>
-			<rating>3</rating>
-			<source>4PR</source>
-			<page>0</page>
-			<avail>0</avail>
-			<cost>0</cost>
-			<required>
-					<geardetails>
-						<category>Cyberdecks</category>
-					</geardetails>
-			</required>
-			<forbidden>
-				<oneof>
-					<quality>Adept</quality>
-					<quality>Aspected Magician</quality>
-					<quality>Enchanter</quality>
-					<quality>Explorer</quality>
-					<quality>Apprentice</quality>
-					<quality>Magician</quality>
-					<quality>Mystic Adept</quality>
-					<resenabled />
-				</oneof>
-			</forbidden>
-        </gear>
-		<gear>
-			<id>7edfc747-b39f-4945-a79e-f4374a1ec282</id>
-			<name>Deck Optimization: Noise Reduction</name>
-			<!-- Category was arbitrarily chosen btw -->
-			<category>Electronic Modification</category>
-			<rating>3</rating>
-			<source>4PR</source>
-			<page>0</page>
-			<avail>0</avail>
-			<cost>0</cost>
-			<required>
-					<geardetails>
-						<category>Cyberdecks</category>
-					</geardetails>
-			</required>
-			<forbidden>
-				<oneof>
-					<quality>Adept</quality>
-					<quality>Aspected Magician</quality>
-					<quality>Enchanter</quality>
-					<quality>Explorer</quality>
-					<quality>Apprentice</quality>
-					<quality>Magician</quality>
-					<quality>Mystic Adept</quality>
-					<resenabled />
-				</oneof>
-			</forbidden>
-        </gear>
-		<gear>
-			<id>a74d558c-03ee-4e2d-a00d-224fe37922ba</id>
-			<name>Fake Profession License</name>
-			<category>ID/Credsticks</category>
-			<rating>6</rating>
-			<source>SR5</source>
-			<page>443</page>
-			<avail>(Rating * 3)F</avail>
-			<bonus>
-				<selecttext xml="licenses.xml" xpath="/chummer/profession/license" allowedit="True" />
-			</bonus>
-			<cost>Rating * 200</cost>
-			<required>
-				<geardetails>
-					<OR>
-						<category>Custom</category>
-						<name>Fake SIN</name>
-						<name>Credstick, Fake (2050)</name>
-						<name>Credstick, Standard (2050)</name>
-					</OR>
-				</geardetails>
-			</required>
-			<allowrename>True</allowrename>
-		</gear>
-		<gear>
-			<id>15e37202-8002-42d3-8812-a063630a84f6</id>
-			<name>Fake Combat License</name>
-			<category>ID/Credsticks</category>
-			<rating>6</rating>
-			<source>SR5</source>
-			<page>443</page>
-			<avail>(Rating * 3)F</avail>
-			<bonus>
-				<selecttext xml="licenses.xml" xpath="/chummer/combat/license" allowedit="True" />
-			</bonus>
-			<cost>Rating * 200</cost>
-			<required>
-				<geardetails>
-					<OR>
-						<category>Custom</category>
-						<name>Fake SIN</name>
-						<name>Credstick, Fake (2050)</name>
-						<name>Credstick, Standard (2050)</name>
-					</OR>
-				</geardetails>
-			</required>
-			<allowrename>True</allowrename>
-		</gear>
-		<gear>
-			<id>54ea9975-c2c7-42d7-a0ab-0aa307357cbe</id>
-			<name>Fake Augmentation License</name>
-			<category>ID/Credsticks</category>
-			<rating>6</rating>
-			<source>SR5</source>
-			<page>443</page>
-			<avail>(Rating * 3)F</avail>
-			<bonus>
-				<selecttext xml="licenses.xml" xpath="/chummer/augmentation/license" allowedit="True" />
-			</bonus>
-			<cost>Rating * 200</cost>
-			<required>
-				<geardetails>
-					<OR>
-						<category>Custom</category>
-						<name>Fake SIN</name>
-						<name>Credstick, Fake (2050)</name>
-						<name>Credstick, Standard (2050)</name>
-					</OR>
-				</geardetails>
-			</required>
-			<allowrename>True</allowrename>
-		</gear>
-		<gear>
-			<id>2758e699-fb4a-42f6-9618-9453042f40be</id>
-			<name>Fake Forbidden Permit</name>
-			<category>ID/Credsticks</category>
-			<rating>6</rating>
-			<source>SR5</source>
-			<page>443</page>
-			<avail>(Rating * 5)F</avail>
-			<bonus>
-				<selecttext />
-			</bonus>
-			<cost>Rating * 2000</cost>
-			<allowrename>True</allowrename>
-		</gear>
-		<gear>
-			<id>663db5b6-7127-4bfb-bae3-d1a428ff6060</id>
-			<name>Magnetic Deflection Array</name>
-			<category>Survival Gear</category>
-			<source>LCD</source>
-			<page>208</page>
-			<avail>30F</avail>
-			<cost>100000</cost>
-		</gear>
-		<gear>
-			<id>e2a03e1d-cc3b-4900-b705-92569d8a93b2</id>
-			<name>Ruger Lawbringer (Commlink)</name>
-			<category>Commlinks</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>0</avail>
-			<capacity>0</capacity>
-			<cost>0</cost>
-			<devicerating>4</devicerating>
-			<dataprocessing>4</dataprocessing>
-			<firewall>4</firewall>
-			<hide />
-			<canformpersona>Self</canformpersona>
-			<gears>
-				<usegear>
-				<name>Commlink Functionality</name>
-				<category>Electronics Accessories</category>
-				</usegear>
-			</gears>
-		</gear>
-		<gear>
-		<id>5ada8c0f-113e-49d0-9a1b-1a99454639e6</id>
-		<name>MCT Tachi</name>
-		<category>Commlinks</category>
-		<rating>0</rating>
-		<source>4PR</source>
-		<page>1</page>
-		<avail>0</avail>
-		<capacity>0</capacity>
-		<cost>0</cost>
-		<devicerating>7</devicerating>
-		<dataprocessing>7</dataprocessing>
-		<firewall>7</firewall>
-		<canformpersona>Self</canformpersona>
-		<gears>
-			<usegear>
-				<name>Agent</name>
-				<category>Software</category>
-				<rating>4</rating>
-			</usegear>
-			<usegear>
-				<name>Commlink Functionality</name>
-				<category>Electronics Accessories</category>
-			</usegear>
-			<usegear>
-				<name>XM-629 Targeting Autosoft</name>
-				<category>Autosofts</category>
-				<rating>4</rating>
-			</usegear>
-		</gears>
-      	<hide />
-		</gear>
-		<gear>
-		<id>70956ee0-c3fb-4af9-9014-638f948c07e0</id>
-		<name>Shiawase Fatal Light</name>
-		<category>Commlinks</category>
-		<rating>0</rating>
-		<source>4PR</source>
-		<page>1</page>
-		<avail>0</avail>
-		<capacity>0</capacity>
-		<cost>0</cost>
-		<devicerating>7</devicerating>
-      	<sleaze>6</sleaze>
-		<dataprocessing>7</dataprocessing>
-		<firewall>7</firewall>
-		<canformpersona>Self</canformpersona>
-		<gears>
-			<usegear>
-				<name>Commlink Functionality</name>
-				<category>Electronics Accessories</category>
-			</usegear>
-			<usegear>
-				<name>Commlink Functionality</name>
-				<category>Electronics Accessories</category>
-			</usegear>
-			<usegear>
-				<name>Satellite Link</name>
-				<category>Electronics Accessories</category>
-				<rating>4</rating>
-			</usegear>
-		</gears>
-      	<hide />
-		</gear>
-		<gear>
-			<id>9f73370d-c255-4c3c-9e25-e6e968bb9860</id>
-			<name>XM-629 Targeting Autosoft</name>
-			<category>Autosofts</category>
-			<rating>6</rating>
-			<source>SR5</source>
-			<page>270</page>
-			<avail>0</avail>
-			<cost>0</cost>
-			<hide />
-		</gear>
-		<gear>
-			<id>03864845-6170-434f-b6a2-690d0aeeb5a2</id>
-			<name>Black Tide</name>
-			<category>Drugs</category>
-			<addoncategory>Drug Grades</addoncategory>
-			<addoncategory>Custom</addoncategory>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12F</avail>
-			<cost>3000</cost>
-			<wirelessbonus>	
-				<specificattribute>
-					<name>BOD</name>
-					<val>1</val>
-				</specificattribute>
-				<specificattribute>
-					<name>WIL</name>
-					<val>1</val>
-				</specificattribute>
-				<specificattribute>
-					<name>AGL</name>
-					<val>1</val>
-				</specificattribute>
-				<initiativepass>2</initiativepass>
-				<addqualities>
-				<addquality>High Pain Tolerance 3</addquality>
-				</addqualities>
-			</wirelessbonus>
-			<notes>Addiction Rating 11, Threshold 4 (Both), Injection Vector. +1 BOD/AGI/WIL, +2d6 Init, High Pain Tolerance 3 for duration.</notes>
-		</gear>
-		<drug>
-			<id>0f8fae53-5bce-4102-a362-6f88735c8647</id>
-			<name>Eel</name>
-			<category>Drugs</category>
-			<addoncategory>Drug Grades</addoncategory>
-			<addoncategory>Custom</addoncategory>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>16F</avail>
-			<cost>900</cost>
-			<ammoforweapontype noextra="True">spraypen</ammoforweapontype>
-			<bonus>
-			<specificattribute>
-				<name>INT</name>
-				<val>3</val>
-			</specificattribute>
-			</bonus>
-			<notes>Addiction Rating 11, Threshold 3 (Both), Injection + Inhalation Vector. -3 STR, +4 REA, +3 INT, +1 WIL for duration.</notes>
-		</drug>
-		<gear>
-			<id>30b25115-7817-4d05-b4bd-730a259764b5</id>
-			<name>Grey's Resistor</name>
-			<category>Drugs</category>
-			<addoncategory>Drug Grades</addoncategory>
-			<addoncategory>Custom</addoncategory>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12F</avail>
-			<cost>750</cost>
-			<notes>Addiction Rating 8, Threshold 2 (Both), Injection Vector. Magic Resistance 4 for duration.</notes>
-		</gear>
-		<gear>
-			<id>47ab32bb-b9bf-4b99-a21f-36a647e44975</id>
-			<name>Manaproof IPA</name>
-			<category>Drugs</category>
-			<addoncategory>Drug Grades</addoncategory>
-			<addoncategory>Custom</addoncategory>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12</avail>
-			<cost>280</cost>
-			<notes>Addiction Rating 8, Threshold 2 (Psychological), Ingestion Vector. -1 REA, -1 LOG, gains a 4d spell defense pool.</notes>
-		</gear>
-		<gear>
-			<id>300b00e6-51cb-425f-85e6-27679717557e</id>
-			<name>Spell Stripper</name>
-			<category>Toxins</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12F</avail>
-			<cost>750</cost>
-			<ammoforweapontype noextra="True">spraypen</ammoforweapontype>
-			<notes>Power 11. Inhalation + Injection. Unresisted Power is treated as hits on dispelling and banishing against the target.</notes>
-		</gear>
-		<gear>
-			<id>58752079-da01-4ebb-b438-5facd4522a48</id>
-			<name>Voidburst</name>
-			<category>Toxins</category>
-			<rating>0</rating>
-			<source>4PR</source>
-			<page>1</page>
-			<avail>12F</avail>
-			<cost>1050</cost>
-			<ammoforweapontype noextra="True">spraypen</ammoforweapontype>
-			<notes>Power 11. Inhalation + Injection. Unresisted Power is added to Drain (no more than double drain).</notes>
-		</gear>
-		<gear>
-		  <id>40723763-5989-4d3f-9dde-610cfbcb57f0</id>
-		  <name>Shadow Cloak</name>
-		  <category>Foci</category>
-		  <ratinglabel>String_Force</ratinglabel>
-		  <rating>6</rating>
-		  <source>SR5</source>
-		  <page>320</page>
-		  <avail>(Rating * 4)R</avail>
-		  <cost>Rating * 3000</cost>
-		</gear>
-		<gear>
-      <id>c0d2044e-d69c-413b-a4a6-f87e7e5692e7</id>
-      <name>AA/ATA Targeting</name>
-      <category>Military Programs</category>
-      <rating>3</rating>
-      <source>4PR</source>
-      <page>1</page>
-      <avail>12F</avail>
-      <cost>5000</cost>
-    </gear>
+    <categories>
+        <category>Future Tech</category>
+        <category blackmarket="Ammunition">Ammunition (Hand Load)</category>
+        <category>Programmable ASIST Biofeedback</category>
+        <category>Grenade Mods</category>
+        <category blackmarket="BTLs">BTL Grades</category>
+        <category blackmarket="Electronics">Military Programs</category>
+        <category blackmarket="Ammunition">Mortar Addons</category>
+        <category blackmarket="Ammunition">Tube Addons</category>
+        <category blackmarket="Ammunition">Bomb Addons</category>
 
-		<gear>
-      <id>e56e67b2-572f-4dd3-9557-20aa4cf03d8e</id>
-      <name>Link Fire</name>
-      <category>Military Programs</category>
-      <rating>3</rating>
-      <source>4PR</source>
-      <page>1</page>
-      <avail>12R</avail>
-      <cost>5000</cost>
-    </gear>
+        <category blackmarket="Ammunition">AV-Missile Addons</category>
+        <category blackmarket="Ammunition">AA-Missile Addon</category>
 
-		<gear>
-      <id>693d7142-8079-4523-bd00-92d5e527f5a4</id>
-      <name>MRSI</name>
-      <category>Military Programs</category>
-      <rating>4</rating>
-      <source>4PR</source>
-      <page>1</page>
-      <avail>24F</avail>
-      <cost>15000</cost>
-    </gear>
-		<gear>
-      <id>178208df-dd5a-4f43-95ef-f76a62d565ae</id>
-      <name>Shoot-Shoot-Lock</name>
-      <category>Military Programs</category>
-      <rating>6</rating>
-      <source>4PR</source>
-      <page>1</page>
-      <avail>24F</avail>
-      <cost>15000</cost>
-    </gear>
+    </categories>
+    <gears>
+        <!-- More Ammo Stuff -->
+        <gear>
+            <id>0068339e-f020-499f-846f-9eaeb92080b9</id>
+            <name>Ammo: Deathdealer</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>450</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <accuracy>1</accuracy>
+                <smartlinkpool>2</smartlinkpool>
+            </weaponbonus>
+            <ammoforweapontype>gun</ammoforweapontype>
+            <notes>Doubles called shot penalties. Hits on ties.</notes>
+        </gear>
+        <gear>
+            <id>5f33ba97-c18d-4000-bed9-c6840ca58514</id>
+            <name>Ammo: Suppression</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>4R</avail>
+            <cost>40</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <ap>1</ap>
+            </weaponbonus>
+            <ammoforweapontype>gun</ammoforweapontype>
+            <notes>Increases suppression penalty by 1.</notes>
+        </gear>
+        <gear>
+            <id>0c1b5d49-763f-4e48-8265-92b401e6bb32</id>
+            <name>Ammo: Shock Lock Slugs</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>RG</source>
+            <page>55</page>
+            <avail>14R</avail>
+            <cost>175</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <ap>1</ap>
+                <damage>2</damage>
+            </weaponbonus>
+            <ammoforweapontype>gun</ammoforweapontype>
+            <notes>Shotgun only. -5 AP against barriers, does not count as a penetration weapon for shooting through
+                barriers.
+            </notes>
+        </gear>
+        <gear>
+            <id>16fa6da3-c9b6-4d8c-9cdf-1a8f58d305f1</id>
+            <name>Ammo: Gyrojet</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>SR5</source>
+            <page>434</page>
+            <avail>2R</avail>
+            <cost>40</cost>
+            <costfor>10</costfor>
+            <ammoforweapontype>gyrojet</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>0d1b2ab8-864b-4301-9fd9-3b473386c1d4</id>
+            <name>Ammo: Gyrojet Plus</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>SR5</source>
+            <page>434</page>
+            <avail>9F</avail>
+            <cost>160</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <ap>-1</ap>
+                <damage>1</damage>
+            </weaponbonus>
+            <ammoforweapontype>gyrojet</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>d10ac9d6-c2bf-49ad-8a8e-d07cebf4c198</id>
+            <name>Ammo: Gyrojet Tracker, Security Tag</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>RG</source>
+            <page>55</page>
+            <avail>16R</avail>
+            <cost>300</cost>
+            <costfor>10</costfor>
+            <ammoforweapontype>gyrojet</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>479dfaa7-101b-468c-b705-d20496aa8be0</id>
+            <name>Ammo: Gyrojet Tracker, Stealth Tag</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>RG</source>
+            <page>55</page>
+            <avail>16R</avail>
+            <cost>300</cost>
+            <costfor>10</costfor>
+            <ammoforweapontype>gyrojet</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>e8941c79-0bb7-4974-831a-3593b62e4f4f</id>
+            <name>Flametosser Fuel</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>CF</source>
+            <page>91</page>
+            <avail>12F</avail>
+            <cost>100</cost>
+            <costfor>10</costfor>
+            <ammoforweapontype>flame</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>49c2f7c6-1da4-4406-9ebf-04c0511ffc6f</id>
+            <name>Ammo: APDS (Assault Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>SR5</source>
+            <page>434</page>
+            <avail>18F</avail>
+            <cost>1200</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <ap>-4</ap>
+            </weaponbonus>
+            <ammoforweapontype>cannon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>c47a90ff-5498-49f5-b631-3efca3ffebb2</id>
+            <name>Ammo: AV Rounds (Assault Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>RG</source>
+            <page>55</page>
+            <avail>20F</avail>
+            <cost>1750</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <ap>-1</ap>
+            </weaponbonus>
+            <ammoforweapontype>cannon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>4908f62f-bb9c-4830-ae48-75c481173ae2</id>
+            <name>Ammo: Depleted Uranium (Assault Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>HT</source>
+            <page>189</page>
+            <avail>34F</avail>
+            <cost>5000</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <ap>-5</ap>
+                <damage>1</damage>
+            </weaponbonus>
+            <ammoforweapontype>cannon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>a65a4fbe-c1ed-4964-8341-1dd6271dbc9a</id>
+            <name>Ammo: Explosive Rounds (Assault Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>SR5</source>
+            <page>434</page>
+            <avail>15F</avail>
+            <cost>800</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <ap>-1</ap>
+                <damage>1</damage>
+            </weaponbonus>
+            <ammoforweapontype>cannon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>26dd31d0-bf54-42f9-90dd-e0b8c8c0a710</id>
+            <name>Ammo: EX-Explosive Rounds (Assault Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>RG</source>
+            <page>54</page>
+            <avail>20F</avail>
+            <cost>1200</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <ap>-1</ap>
+                <damage>2</damage>
+            </weaponbonus>
+            <ammoforweapontype>cannon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>6f8cdf48-2b02-4d58-8c6a-83f88cefb8e5</id>
+            <name>Ammo: Krime Power Rounds (Assault Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>KK</source>
+            <page>24</page>
+            <avail>9F</avail>
+            <cost>750</cost>
+            <costfor>10</costfor>
+            <ammoforweapontype>cannon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>a0ec05ca-451e-4305-9932-1ef67fa32249</id>
+            <name>Ammo: Airburst (Assault Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>15F</avail>
+            <cost>1200</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <damage>0</damage>
+                <ap>0</ap>
+            </weaponbonus>
+            <ammoforweapontype>cannon</ammoforweapontype>
+        </gear>
 
-    <gear>
-      <id>4f521ef9-be62-4f23-b687-2299cb42c772</id>
-      <name>Microtrónica Azteca Spellslinger</name>
-      <category>Magical Supplies</category>
-      <rating>0</rating>
-      <source>4PR</source>
-      <page>14F</page>
-      <avail></avail>
-      <cost>24000</cost>
-    </gear>
+        <gear>
+            <id>de50e418-3ae3-47fd-baa3-3467f8753228</id>
+            <name>Ammo: AHEAD(Assault Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>5000</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <damage>+2</damage>
+                <ap>+2</ap>
+            </weaponbonus>
+            <ammoforweapontype>cannon</ammoforweapontype>
+        </gear>
 
-		<gear>
-      <id>64ba5882-e5ba-4f82-a9bd-8d57e94fa766</id>
-      <name>Advanced Jammer, Area</name>
-      <category>Communications and Countermeasures</category>
-      <rating>6</rating>
-      <source>4PR</source>
-      <page>1</page>
-      <avail>(Rating * 5)F</avail>
-      <armorcapacity>[5]</armorcapacity>
-      <cost>Rating * 4000</cost>
-      <devicerating>{Rating}</devicerating>
-    </gear>
-    <gear>
-      <id>a417ab21-c3e8-4210-89c9-8395886116b6</id>
-      <name>Advanced Jammer, Directional</name>
-      <category>Communications and Countermeasures</category>
-      <rating>6</rating>
-      <source>4PR</source>
-      <page>1</page>
-      <avail>(Rating * 2)F</avail>
-      <armorcapacity>[5]</armorcapacity>
-      <cost>Rating * 4000</cost>
-      <devicerating>{Rating}</devicerating>
-    </gear>
+        <gear>
+            <id>fe514c26-b1c0-4664-b982-027f7683af32</id>
+            <name>Ammo: APFSDS(Tank Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>1500</cost>
+            <costfor>1</costfor>
+            <weaponbonus>
+                <damage>0</damage>
+                <ap>-4</ap>
+            </weaponbonus>
+            <ammoforweapontype>tank cannon</ammoforweapontype>
+        </gear>
 
-		    <gear>
-      <id>5d187231-e38e-4b8f-bdd7-4979e1d6fbf5</id>
-      <name>Liquid Breathing Apparatus</name>
-      <category>Survival Gear</category>
-      <rating>0</rating>
-      <source>4PR</source>
-      <page>1</page>
-      <avail>12</avail>
-      <cost>35000</cost>
-      <bonus>
-        <toxininhalationimmune />
-        <pathogeninhalationimmune />
-      </bonus>
-    </gear>
+        <gear>
+            <id>3f12fa8f-6518-454e-a77f-0348b3b87a0b</id>
+            <name>Ammo: APFSDS DU(Tank Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>5500</cost>
+            <costfor>1</costfor>
+            <weaponbonus>
+                <damage>+1</damage>
+                <ap>-6</ap>
+            </weaponbonus>
+            <ammoforweapontype>tank cannon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>b39f0b7c-2c64-48f3-b93b-b3f38566e232</id>
+            <name>Ammo: Canister(Tank Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>1500</cost>
+            <costfor>1</costfor>
+            <weaponbonus>
+                <damage>+0</damage>
+                <ap>+5</ap>
+            </weaponbonus>
+            <ammoforweapontype>tank cannon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>d3f8ab89-db61-4dfd-8bcd-8701b93ea54f</id>
+            <name>Ammo: HE(Tank Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>1200</cost>
+            <costfor>1</costfor>
+            <weaponbonus>
+                <damage>+0</damage>
+                <ap>+8</ap>
+            </weaponbonus>
+            <ammoforweapontype>tank cannon</ammoforweapontype>
+        </gear>
 
-    <!-- End Region -->
-	</gears>
+        <gear>
+            <id>76a286e1-23ba-4939-8ef3-d5e9317ab141</id>
+            <name>Ammo: HEPD(Tank Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>1750</cost>
+            <costfor>1</costfor>
+            <weaponbonus>
+                <damage>+0</damage>
+                <ap>+0</ap>
+            </weaponbonus>
+            <ammoforweapontype>tank cannon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>4d5a6387-6019-4d1c-9280-3a9ed11ef812</id>
+            <name>Ammo: STAFF(Tank Cannon)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>4500</cost>
+            <costfor>1</costfor>
+            <weaponbonus>
+                <damage>+0</damage>
+                <ap>+0</ap>
+            </weaponbonus>
+            <ammoforweapontype>tank cannon</ammoforweapontype>
+        </gear>
+
+        <gear>
+            <id>5546afb7-4511-427c-93fa-6df5b0518333</id>
+            <name>Ammo: Vehicle Railgun</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>2000</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <damage>+0</damage>
+                <ap>+0</ap>
+            </weaponbonus>
+            <ammoforweapontype>vrailgun</ammoforweapontype>
+        </gear>
+
+        <gear>
+            <id>1a3e8555-80c3-4333-8d4b-84cad62c4b7f</id>
+            <name>Ammo: Vehicle Railgun Canister</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>2000</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <damage>+0</damage>
+                <ap>+10</ap>
+            </weaponbonus>
+            <ammoforweapontype>vrailgun</ammoforweapontype>
+        </gear>
+
+        <gear>
+            <id>490c5d70-aaa1-4ee1-8675-bacd4e3e5085</id>
+            <name>Ammo: Vehicle Railgun DU</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>2000</cost>
+            <costfor>1</costfor>
+            <weaponbonus>
+                <damage>+1</damage>
+                <ap>-2</ap>
+            </weaponbonus>
+            <ammoforweapontype>vrailgun</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>5a622cad-a8ec-4785-9ad6-5f8c58ef3812</id>
+            <name>Ammo: Railgun</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <cost>120</cost>
+            <costfor>10</costfor>
+            <weaponbonus>
+                <ap>-4</ap>
+            </weaponbonus>
+            <ammoforweapontype noextra="True">magnetic</ammoforweapontype>
+        </gear>
+
+
+        <gear>
+            <id>c4a96a76-2a36-447e-9fca-f2514c677b7f</id>
+            <name>Ammo: High Powered Rounds</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>20F</avail>
+            <cost>160</cost>
+            <costfor>10</costfor>
+            <ammoforweapontype>typhoon</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>e9f6e7cb-73fa-4c2f-b3de-d0ef52367fca</id>
+            <name>Ammo: Typhoon</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <cost>500</cost>
+            <ammoforweapontype>typhoon</ammoforweapontype>
+        </gear>
+        <!-- Rockets and Missiles -->
+        <gear>
+            <id>7b5e3016-0a4f-4072-9062-520f7869c34d</id>
+            <name>Rocket: Chemical</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (10m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>2000</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>ec7ef740-9e24-498c-8721-9d08691898a7</id>
+            <name>Rocket: Cluster</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>21F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>18P (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>2500</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+        <gear>
+            <id>977e001e-96bc-4a85-b1af-0bbd742c088a</id>
+            <name>Rocket: Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>16P (10m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>3000</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+        <gear>
+            <id>9843fb01-51a1-489b-9450-94d9002029e3</id>
+            <name>Rocket: HEX-P</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>14P</damagereplace>
+            </weaponbonus>
+            <cost>2500</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>Also generates an 18P/-2 (-2/m blast) explosion. If it explodes inside a vehicle, the vehicle armor
+                is ignored.
+            </notes>
+        </gear>
+        <gear>
+            <id>723e1495-e960-45a0-b110-78157ba8d10b</id>
+            <name>Rocket: Inferno</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18P (12m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>2500</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>Fire damage. -4 to put out fire, cannot be put out with water.</notes>
+        </gear>
+        <gear>
+            <id>9f881ee4-d433-4702-bc8b-4deb0a015755</id>
+            <name>Rocket: Jabberwocky</name>
+            <category>Ammunition</category>
+            <rating>20</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>(Rating + 12)F</avail>
+            <addweapon>Rocket: Jabberwocky</addweapon>
+            <cost>(Rating * 150) + 2000</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>Acts as a Jammer of its Rating. If a missile, add a Custom item to represent its Sensor rating.
+            </notes>
+        </gear>
+        <gear>
+            <id>e9bf54a8-43ac-4744-adf1-520d857eb537</id>
+            <name>Rocket: Kinetic</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <weaponbonus>
+                <apreplace>-10</apreplace>
+                <damagereplace>20P</damagereplace>
+            </weaponbonus>
+            <cost>2000</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>No blast, immune to anti-missile defenses.</notes>
+        </gear>
+        <gear>
+            <id>f871b613-a4a4-4be5-963a-7a2333c8c51d</id>
+            <name>Rocket: Zapper</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>10F</avail>
+            <weaponbonus>
+                <apreplace>-5</apreplace>
+                <damagereplace>18S(e) (-4/m)</damagereplace>
+            </weaponbonus>
+            <cost>2000</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>No blast, immune to anti-missile defenses.</notes>
+        </gear>
+        <gear>
+            <id>6e3801ed-a3bf-4847-a41b-b9093b581920</id>
+            <name>Missile: Chemical</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (10m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>2000 + (Rating * 500)</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>b7913c5e-fa2b-4e1d-b4b5-a04c4a9edfb3</id>
+            <name>Missile: Cluster</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>21F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>18P (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>2500 + (Rating * 500)</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+        <gear>
+            <id>f65ace0d-d2ff-4493-afd4-2de01d11f75c</id>
+            <name>Missile: Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>16P (10m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>3000 + (Rating * 500)</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+        <gear>
+            <id>d0ed3f75-d83d-476a-81f4-15ecdb2459e2</id>
+            <name>Missile: HEX-P</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>14P</damagereplace>
+            </weaponbonus>
+            <cost>2500 + (Rating * 500)</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>Also generates an 18P/-2 (-2/m blast) explosion. If it explodes inside a vehicle, the vehicle armor
+                is ignored.
+            </notes>
+        </gear>
+        <gear>
+            <id>5d7eb224-003d-44f7-a9a3-b66f8efd80a6</id>
+            <name>Missile: Inferno</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18P (12m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>2500 + (Rating * 500)</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>Fire damage. -4 to put out fire, cannot be put out with water.</notes>
+        </gear>
+        <gear>
+            <id>d4813197-32d0-4568-a034-d313469ee5f3</id>
+            <name>Missile: Kinetic</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <weaponbonus>
+                <apreplace>-10</apreplace>
+                <damagereplace>20P</damagereplace>
+            </weaponbonus>
+            <cost>2000 + (Rating * 500)</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>No blast, immune to anti-missile defenses.</notes>
+        </gear>
+        <gear>
+            <id>6c54910f-ca0c-4c4b-a9ab-aa2ddaa751c3</id>
+            <name>Missile: Zapper</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>10F</avail>
+            <weaponbonus>
+                <apreplace>-5</apreplace>
+                <damagereplace>18S(e) (-4/m)</damagereplace>
+            </weaponbonus>
+            <cost>2000 + (Rating * 500)</cost>
+            <ammoforweapontype noextra="True">mlauncher</ammoforweapontype>
+            <notes>No blast, immune to anti-missile defenses.</notes>
+        </gear>
+
+        <gear>
+            <id>12f57446-c287-40df-9a58-918c9e70f2e6</id>
+            <name>Mortar: Chemical</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>15F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>500</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+        </gear>
+
+        <gear>
+            <id>a8cfe100-315e-4fbf-86e3-191e73e3729d</id>
+            <name>Mortar: Cluster</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>14F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>16P (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>1000</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>50260f3d-3009-4b14-8eea-5bafcc2dc032</id>
+            <name>Mortar: EFP</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>14F</avail>
+            <weaponbonus>
+                <apreplace>-14</apreplace>
+                <damagereplace>18P (AV)</damagereplace>
+            </weaponbonus>
+            <cost>1000</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+        <gear>
+            <id>20a80dea-05b6-42ed-9d77-7efa0a6508be</id>
+            <name>Mortar: Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>16P (10m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>1500</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>4e20e4a3-2f4e-48d9-b15c-a3c10fd968b5</id>
+            <name>Mortar: Fragmentation</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>14F</avail>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>20P (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>500</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes></notes>
+        </gear>
+        <gear>
+            <id>5b92fe28-e64d-44be-bb22-9775e5fe94c0</id>
+            <name>Mortar: HE</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>14F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>18P (-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>500</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes></notes>
+        </gear>
+        <gear>
+            <id>6efc3c86-0cff-4572-b2d6-9fd2102ea2db</id>
+            <name>Mortar: Incendiary</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>10P (fire)</damagereplace>
+            </weaponbonus>
+            <cost>400</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>f0075602-3124-47f3-a319-d67fdb9150fb</id>
+            <name>Mortar: Solar</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <weaponbonus>
+                <apreplace>-</apreplace>
+                <damagereplace>200m Radius</damagereplace>
+            </weaponbonus>
+            <cost>480</cost>
+            <ammoforweapontype noextra="True">mortar</ammoforweapontype>
+            <addoncategory>Mortar Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>836f7c4e-dc2a-4cff-b4ef-b2934ea5ed9f</id>
+            <name>Mortar Seeker</name>
+            <category>Mortar Addons</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>Rating * 200</cost>
+        </gear>
+
+        <gear>
+            <id>e7727f2e-0625-421e-bcbb-e6d3259043c2</id>
+            <name>Mortar Sensor</name>
+            <category>Mortar Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>1500</cost>
+        </gear>
+
+
+        <gear>
+            <id>41ebe62b-edca-4ceb-992b-108770c2b95f</id>
+            <name>Tube(Shell): Chemical</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>21F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (40m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>1500</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <addoncategory>Tube Addons</addoncategory>
+
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>2055eaa3-7fee-4913-9e5f-485ceba21adb</id>
+            <name>Tube(Shell): Cluster</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>20F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>20P (30m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>3000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>0140f0b9-d5fa-49d5-b744-aa3be0d0096a</id>
+            <name>Tube(Shell): EFP</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-14</apreplace>
+                <damagereplace>18P(AV)x4</damagereplace>
+            </weaponbonus>
+            <cost>3000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>6575a348-a0a3-4e21-b246-51663fbcc4a7</id>
+            <name>Tube(Shell): Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>25P (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>4500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>5d790a22-7d73-4f98-9b82-bff669ac79fc</id>
+            <name>Tube(Shell): Fragmentation</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>35(f)(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>1500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+
+        <gear>
+            <id>8accbd97-07d7-474f-85d9-b2f11a837e35</id>
+            <name>Tube(Shell): HE</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>32(AV)(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>1500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>409d3e3c-45e1-4fdf-9d19-c4028e05d36d</id>
+            <name>Tube(Shell): Incendiary</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>1200</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>b5c584fc-9d3f-4e52-a205-d2fa8f0d4b06</id>
+            <name>Tube(Shell): Solar</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-</apreplace>
+                <damagereplace>1000m</damagereplace>
+            </weaponbonus>
+            <cost>1440</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>6d1cc6e4-a5d9-49d7-9c7f-73b8e63e0d7c</id>
+            <name>Tube(Rocket): Chemical</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>21F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (40m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>2500</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <addoncategory>Tube Addons</addoncategory>
+
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>73d2e92c-92cf-4ae1-b40a-a14125ddf16d</id>
+            <name>Tube(Rocket): Cluster</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>20F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>20P (30m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>82039d36-7630-44db-b4e6-844d491a5d4f</id>
+            <name>Tube(Rocket): EFP</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-14</apreplace>
+                <damagereplace>18P(AV)x4</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>5f1add51-4b60-475f-b21f-5b59e3528b89</id>
+            <name>Tube(Rocket): Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>25P (20m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>7500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>3dbced88-1d69-4dec-bc17-aeb70ba2deb2</id>
+            <name>Tube(Rocket): Fragmentation</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>35(f)(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>2500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>8e66b667-ac5d-4383-a519-9263908bec64</id>
+            <name>Tube(Rocket): HE</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>32(AV)(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>2500</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>9e6dc5dd-9b27-4738-a3e6-f36a402326f0</id>
+            <name>Tube(Rocket): Incendiary</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>2000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>8e9175df-490c-4159-81cc-33309691b53f</id>
+            <name>Tube(Rocket): Solar</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-</apreplace>
+                <damagereplace>1000m</damagereplace>
+            </weaponbonus>
+            <cost>2400</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Tube Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>5a6685f9-650c-46a8-b693-a62f24e33fd5</id>
+            <name>Tube Seeker</name>
+            <category>Tube Addons</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>Rating * 1200</cost>
+        </gear>
+        <gear>
+            <id>78bfce6c-c58e-4779-9337-e2495110b754</id>
+            <name>Tube Sensor(Shell)</name>
+            <category>Tube Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>4500</cost>
+        </gear>
+        <gear>
+            <id>b95e5349-4793-423e-b522-2da2d7f87565</id>
+            <name>Tube Sensor(Rocket)</name>
+            <category>Tube Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>7500</cost>
+        </gear>
+
+
+        <gear>
+            <id>674d0e39-3aa3-44c5-9f41-015079f53599</id>
+            <name>Bomb: Chemical</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>21F</avail>
+            <weaponbonus>
+                <damagereplace>Chemical (60m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <addoncategory>Drugs</addoncategory>
+            <addoncategory>Toxins</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <addoncategory>Bomb Addons</addoncategory>
+
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>f76d687b-d7c5-4efb-917d-c4c9a3bac006</id>
+            <name>Bomb: Cluster</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>20F</avail>
+            <weaponbonus>
+                <apreplace>-5</apreplace>
+                <damagereplace>24P (40m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>inflicts a -4 suppression penalty on targets within the radius for the pass. Net hits don't add to
+                damage.
+            </notes>
+        </gear>
+
+        <gear>
+            <id>9fd29b2f-9d01-47bf-aeb5-07a2ced509fe</id>
+            <name>Bomb: EFP</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-14</apreplace>
+                <damagereplace>18P(AV)x10</damagereplace>
+            </weaponbonus>
+            <cost>10000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>10 Separate shells, at most 2 against the same vehicle
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>4cefcc72-6734-4650-b4d3-aee807dc7d63</id>
+            <name>Bomb: Fuel-Air Explosive</name>
+            <category>Ammunition</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-0</apreplace>
+                <damagereplace>32P (30m Radius)</damagereplace>
+            </weaponbonus>
+            <cost>15000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>Sets targets on fire (fire resistance doesn't add to soak). Net hits don't add to damage. Halve
+                non-hardened metahuman/critter armor.
+            </notes>
+        </gear>
+
+
+        <gear>
+            <id>541cf306-3001-4291-a67f-c4ffab67cfbc</id>
+            <name>Bomb: Fragmentation</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>45(f)(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>1b9670dd-6816-49d1-a841-256fba2e737a</id>
+            <name>Bomb: HE</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>42(AV)(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>5000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes>4 Separate shells</notes>
+        </gear>
+
+        <gear>
+            <id>e1291c9b-fafa-4be9-8ec9-6ec9e09433f2</id>
+            <name>Bomb: Incendiary</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>22(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>4000</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>18930428-4478-461b-85d3-157ae60e757d</id>
+            <name>Bomb: Solar</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>18F</avail>
+            <weaponbonus>
+                <apreplace>-</apreplace>
+                <damagereplace>2000m</damagereplace>
+            </weaponbonus>
+            <cost>4800</cost>
+            <ammoforweapontype noextra="True">howitzer</ammoforweapontype>
+            <addoncategory>Bomb Addons</addoncategory>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>431e2fad-422b-462a-90a0-b8ace22f7174</id>
+            <name>Bomb Guided</name>
+            <category>Bomb Addons</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>Rating * 2000</cost>
+        </gear>
+        <gear>
+            <id>f4557eb1-3ad8-4df4-ad8f-d5d333003e90</id>
+            <name>Bomb Sensor</name>
+            <category>Bomb Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <requireparent/>
+            <cost>15000</cost>
+        </gear>
+
+        <gear>
+            <id>1da022a3-bdfa-4c45-9619-24b9740a264a</id>
+            <name>VMissile: Anti-Drone Missile</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <devicerating>3</devicerating>
+            <weaponbonus>
+                <apreplace>-1</apreplace>
+                <damagereplace>15P AV (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>1400</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5 ap</notes>
+        </gear>
+
+        <gear>
+            <id>a9fd73f3-e1bc-46d1-a070-e9cca448bbb4</id>
+            <name>VMissile: MANPADS</name>
+            <category>Ammunition</category>
+            <source>4PR</source>
+            <rating>4</rating>
+            <page>1</page>
+            <avail>16F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>18P AV (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>3000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+        <gear>
+            <id>a54a391d-82d9-4a0d-af23-9aabe79d03d6</id>
+            <name>VMissile: Point Missile Defense</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>20F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-3</apreplace>
+                <damagereplace>24P AV (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>15000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse:+5AP</notes>
+        </gear>
+
+
+        <gear>
+            <id>5b70a0bb-4eac-43b2-84cc-517ece1fdfbc</id>
+            <name>VMissile: Dogfight</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-3</apreplace>
+                <damagereplace>24P AV (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>25000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+
+        <gear>
+            <id>b6e3e0e1-0d06-45cf-adca-2f31f1d0e5de</id>
+            <name>VMissile: R-60 Aphid</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <devicerating>2</devicerating>
+            <weaponbonus>
+                <apreplace>-2</apreplace>
+                <damagereplace>20P AV (-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>5500</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+
+        <gear>
+            <id>8008d572-837e-43be-9793-536c18bc36ff</id>
+            <name>VMissile: Joint Strike</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>22F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-10</apreplace>
+                <damagereplace>26P AV (-3/m)</damagereplace>
+            </weaponbonus>
+            <cost>20000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+
+        <gear>
+            <id>0372ee48-5abd-40ea-b403-2f0cf07981d4</id>
+            <name>VMissile: Long Range Anti-Air</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>28F</avail>
+            <devicerating>7</devicerating>
+            <weaponbonus>
+                <apreplace>-5</apreplace>
+                <damagereplace>30P AV (-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>50000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+        <gear>
+            <id>db66be04-6fc5-47cf-b000-ae474910a226</id>
+            <name>VMissile: Anti-Radiation</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>28F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-8</apreplace>
+                <damagereplace>30P AV (-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>120000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+        <gear>
+            <id>da2e7ea5-f91f-44e7-826f-1a4559d82fc6</id>
+            <name>VMissile: Theater Defense</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>36F</avail>
+            <devicerating>8</devicerating>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>32P AV (-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>100000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes>AA-missile, Prox-fuse: +5AP</notes>
+        </gear>
+
+        <gear>
+            <id>9db150d9-6310-4463-a807-bea2191e201c</id>
+            <name>VMissile: Theater Defense (Kinetic)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>36F</avail>
+            <devicerating>8</devicerating>
+            <weaponbonus>
+                <apreplace>-20</apreplace>
+                <damagereplace>40P AV</damagereplace>
+            </weaponbonus>
+            <cost>100000</cost>
+            <addoncategory>AA-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+
+        <gear>
+            <id>dd56a5af-0fc0-4558-b71b-006486a3ab14</id>
+            <name>Enhanced Seeker</name>
+            <category>AA-Missile Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>+4</avail>
+            <requireparent/>
+            <cost>Gear Cost * 0.25</cost>
+        </gear>
+
+
+        <gear>
+            <id>7c18d4e5-7e81-47d5-89b1-bfe81d9f48f2</id>
+            <name>VMissile: Light Rocket</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <devicerating>0</devicerating>
+            <page>1</page>
+            <avail>10F</avail>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18P AV(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>500</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+        <gear>
+            <id>f1a253dc-7856-4aff-a942-a82fd5a7c9e3</id>
+            <name>VMissile: Smart Rocket</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>14F</avail>
+            <devicerating>2</devicerating>
+            <weaponbonus>
+                <apreplace>-6</apreplace>
+                <damagereplace>18P AV(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>1200</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>85d39677-9931-4c8f-a858-9e0e79e1183f</id>
+            <name>VMissile: Anti-Tank</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>10F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-4/-16</apreplace>
+                <damagereplace>32P AV(-5/m)</damagereplace>
+            </weaponbonus>
+            <cost>20000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>3276fc6c-7397-4244-9697-b9fe7c0bcc28</id>
+            <name>VMissile: Ares Demonfire</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>20F</avail>
+            <devicerating>3</devicerating>
+            <weaponbonus>
+                <apreplace>-6/-14</apreplace>
+                <damagereplace>30P AV(-4/m)</damagereplace>
+            </weaponbonus>
+            <cost>15000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>204e6adc-4f01-4c8b-a331-f6774ee91a5f</id>
+            <name>VMissile: Esprit Poignard</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>25F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-4/-12</apreplace>
+                <damagereplace>28P AV(-4/m)</damagereplace>
+            </weaponbonus>
+            <cost>16500</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>7194bd91-ee45-4e72-aaa4-7ef912ef50c5</id>
+            <name>VMissile: Mitsubishi-GME Bandit(HE)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>30F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-4</apreplace>
+                <damagereplace>25P AV(-1/m)</damagereplace>
+            </weaponbonus>
+            <cost>20000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>21dc5077-371e-42a2-9938-7b900081dc40</id>
+            <name>VMissile: Mitsubishi-GME Bandit(AT)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>30F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-4/-16</apreplace>
+                <damagereplace>36P AV(-5/m)</damagereplace>
+            </weaponbonus>
+            <cost>20000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>b483d8a9-e313-4fbd-8735-faae8500dd87</id>
+            <name>VMissile: Dassault Lancia</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>32F</avail>
+            <devicerating>6</devicerating>
+            <weaponbonus>
+                <apreplace>-2/-10</apreplace>
+                <damagereplace>35P AV(-2/m)</damagereplace>
+            </weaponbonus>
+            <cost>100000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+        <gear>
+            <id>f812c04c-f92b-4259-a791-d8bbb396bed1</id>
+            <name>VMissile: Regulus 68(Cluster)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+
+            <page>1</page>
+            <avail>36F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>+5</apreplace>
+                <damagereplace>30P(f)(60m)</damagereplace>
+            </weaponbonus>
+            <cost>500000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>3bc85bca-b540-43f3-aa7e-468f26a90b88</id>
+            <name>VMissile: Regulus 68(Antiship)</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>36F</avail>
+            <devicerating>4</devicerating>
+            <weaponbonus>
+                <apreplace>-12</apreplace>
+                <damagereplace>42P AV (-3/m)</damagereplace>
+            </weaponbonus>
+            <cost>525000</cost>
+            <addoncategory>AV-Missile Addons</addoncategory>
+            <ammoforweapontype noextra="True">vmlauncher</ammoforweapontype>
+            <notes></notes>
+        </gear>
+
+        <gear>
+            <id>7d052ea1-05e4-4824-b0d7-37784ff0aec1</id>
+            <name>Enhanced Seeker</name>
+            <category>AV-Missile Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>+4</avail>
+            <requireparent/>
+            <cost>Gear Cost * 0.25</cost>
+        </gear>
+
+        <gear>
+            <id>6b5642e4-774c-4c9c-aeaf-f9cb727af9b8</id>
+            <name>Tandem Charge</name>
+            <category>AV-Missile Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>+2</avail>
+            <requireparent/>
+            <cost>Gear Cost * 0.5</cost>
+        </gear>
+
+        <gear>
+            <id>80aecdf2-120f-436b-b96e-3b012354c4c4</id>
+            <name>Kinetic Kill</name>
+            <category>AV-Missile Addons</category>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>+0</avail>
+            <requireparent/>
+            <cost>Gear Cost * -0.1</cost>
+        </gear>
+
+
+        <!-- More Grenades and Minigrenades -->
+        <gear>
+            <id>ef4ff185-a6b3-4a2b-84c5-4f627a923fc8</id>
+            <name>Gecko Grenade</name>
+            <category>Grenade Mods</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>+2</avail>
+            <cost>+100</cost>
+            <required>
+                <geardetails>
+                    <name operation="contains">Grenade</name>
+                </geardetails>
+            </required>
+        </gear>
+        <gear>
+            <id>1c1cf32c-0f9c-475a-b432-f4abe3d508b9</id>
+            <name>Grenade: Grey Mana</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>14F</avail>
+            <addweapon>Grenade: Grey Mana</addweapon>
+            <cost>500</cost>
+            <costfor>1</costfor>
+        </gear>
+        <gear>
+            <id>3946b3d3-0c94-450f-998b-93809251e4c2</id>
+            <name>Grenade: Cluster</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <addweapon>Grenade: Cluster</addweapon>
+            <cost>100</cost>
+            <costfor>1</costfor>
+        </gear>
+        <gear>
+            <id>22b743fa-9ccc-45fc-ac77-cbba543428c4</id>
+            <name>Grenade: Monofilament</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <addweapon>Grenade: Monofilament</addweapon>
+            <cost>100</cost>
+            <costfor>1</costfor>
+        </gear>
+        <gear>
+            <id>cd751d16-eb8d-4006-bc85-fcc2844ee9a8</id>
+            <name>Grenade: HEDP</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <addweapon>Grenade: HEDP</addweapon>
+            <cost>175</cost>
+            <costfor>1</costfor>
+        </gear>
+        <gear>
+            <id>8e73a2b0-e2cb-49c5-8027-92ab77585f08</id>
+            <name>Minigrenade: Cluster</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <addweapon>Minigrenade: Cluster</addweapon>
+            <cost>100</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>eff83e96-0e13-409f-8cc0-508ebe88c142</id>
+            <name>Minigrenade: Monofilament</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <addweapon>Minigrenade: Monofilament</addweapon>
+            <cost>100</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>8e2e57cd-cfbb-4cc3-9d01-11e3edc0dbc1</id>
+            <name>Minigrenade: Paint</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>RG</source>
+            <page>102</page>
+            <avail>8R</avail>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+            <cost>100</cost>
+        </gear>
+        <gear>
+            <id>757a2d48-decd-4919-9c39-2c0509d17c89</id>
+            <name>Minigrenade: Maker</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>SL</source>
+            <page>76</page>
+            <avail>18F</avail>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+            <cost>500</cost>
+        </gear>
+        <gear>
+            <id>e1c014f5-9eb5-4306-84a4-cb4904c23395</id>
+            <name>Minigrenade: Maker, Aerodynamic</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>SL</source>
+            <page>76</page>
+            <avail>18F</avail>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+            <cost>500</cost>
+        </gear>
+        <gear>
+            <id>40671c96-1e8b-41b0-8dfe-ff8459344b22</id>
+            <name>Minigrenade: Fuzzy Boom Boom Bunnies</name>
+            <category>Ammunition</category>
+            <rating>20</rating>
+            <source>KC</source>
+            <page>53</page>
+            <avail>10R</avail>
+            <cost>Rating*20</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>5749033a-8ada-450e-b044-87286c716788</id>
+            <name>Minigrenade: COS</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>KC</source>
+            <page>54</page>
+            <avail>10R</avail>
+            <cost>500</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>d9443339-23d4-4320-9947-4119da1856db</id>
+            <name>Minigrenade: Douser</name>
+            <category>Ammunition</category>
+            <rating>10</rating>
+            <source>KC</source>
+            <page>55</page>
+            <avail>Rating*2F</avail>
+            <cost>Rating*50</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>8721f53e-aced-4bb9-8115-330a4bf108a6</id>
+            <name>Minigrenade: Krime Cleaner</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>KK</source>
+            <page>27</page>
+            <avail>10F</avail>
+            <cost>200</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>e66ba35e-fad6-4144-aa5b-844366063a15</id>
+            <name>Minigrenade: Krime Party</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>KK</source>
+            <page>27</page>
+            <avail>14F</avail>
+            <cost>190</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>fb63313c-1c36-4351-a57b-44e2e001114b</id>
+            <name>Minigrenade: Krime Cocktail</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>KK</source>
+            <page>28</page>
+            <avail>14F</avail>
+            <cost>100</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>266f6ea5-9689-4709-a1f7-567a60ac6425</id>
+            <name>Minigrenade: Krime Stinger</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>KK</source>
+            <page>29</page>
+            <avail>8R</avail>
+            <cost>125</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>1e25d338-90ef-46e8-b342-1603f750f8e2</id>
+            <name>Minigrenade: HEDP</name>
+            <category>Ammunition</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <addweapon>Minigrenade: HEDP</addweapon>
+            <cost>175</cost>
+            <ammoforweapontype noextra="True">glauncher</ammoforweapontype>
+        </gear>
+        <!-- Misc Gear -->
+        <gear>
+            <id>c699d503-e181-4d51-b060-0f9cd9f0e735</id>
+            <name>Glass Cutter</name>
+            <category>Breaking and Entering Gear</category>
+            <rating>0</rating>
+            <source>HT</source>
+            <page>186</page>
+            <avail>4</avail>
+            <cost>550</cost>
+        </gear>
+        <gear>
+            <id>b4a2078c-a126-41ee-ad95-0d3854274f9d</id>
+            <name>Urban Explorer Daedalus Wingsuit Jetpack</name>
+            <category>Survival Gear</category>
+            <rating>0</rating>
+            <source>SL</source>
+            <page>48</page>
+            <avail>10R</avail>
+            <cost>1200</cost>
+            <notes>This pack fits under and around the Daedalus parachute. It consists of two kerosene rockets and an
+                electronic firing mechanism. When activated as a simple action (free action if wireless), it offers the
+                wingsuit user horizontal flight at a speed of 200 meters per Combat Turn for a total of up to three
+                minutes (60 combat turns). It can only be used once and must then be discarded.
+            </notes>
+        </gear>
+        <gear>
+            <id>627cb05e-185b-4947-a293-34670f32302a</id>
+            <name>Bolt: Monotip Head</name>
+            <category>Ammunition</category>
+            <source>HT</source>
+            <page>187</page>
+            <avail>8R</avail>
+            <cost>35</cost>
+            <costfor>1</costfor>
+            <weaponbonus>
+                <ap>-2</ap>
+            </weaponbonus>
+            <ammoforweapontype>crossbow</ammoforweapontype>
+        </gear>
+        <gear>
+            <id>cd835fef-7b09-4e3c-99b6-41c75f48ab1d</id>
+            <name>Vulcan Systems "Hotdrop" Rapid-Egress Jetpack System</name>
+            <category>Future Tech</category>
+            <rating>0</rating>
+            <source>SL</source>
+            <page>55</page>
+            <avail>18R</avail>
+            <cost>22000</cost>
+        </gear>
+        <gear>
+            <id>bdb763dc-b778-46ae-9907-9ab64d884463</id>
+            <name>Vulcan Systems "Hotdrop" Rapid-Egress Jetpack System Refuel</name>
+            <category>Future Tech</category>
+            <rating>0</rating>
+            <source>SL</source>
+            <page>55</page>
+            <avail>6R</avail>
+            <cost>250</cost>
+        </gear>
+        <gear>
+            <id>5d01283d-554d-4327-91fa-e5290daf6020</id>
+            <name>Ritual Formula</name>
+            <category>Formulae</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>6R</avail>
+            <bonus>
+                <selecttext xml="spells.xml" xpath="/chummer/spells/spell[category = 'Rituals']" allowedit="True"/>
+            </bonus>
+            <cost>1500</cost>
+            <allowrename>True</allowrename>
+        </gear>
+        <gear>
+            <id>2892eac3-dda9-4d06-bbfc-fec597c7eab5</id>
+            <name>Sony 800AL Field PAB Unit</name>
+            <category>Programmable ASIST Biofeedback</category>
+            <rating>1</rating>
+            <source>CF</source>
+            <page>51</page>
+            <avail>14R</avail>
+            <cost>6000</cost>
+        </gear>
+        <gear>
+            <id>68cda499-5421-4aa3-8dd6-0b45affb02a0</id>
+            <name>DocWagon Cleansweep</name>
+            <category>Programmable ASIST Biofeedback</category>
+            <rating>2</rating>
+            <source>CF</source>
+            <page>51</page>
+            <avail>14R</avail>
+            <cost>8000</cost>
+        </gear>
+        <gear>
+            <id>3313137a-9a3b-4d87-a3b4-2b80cb92a9fe</id>
+            <name>MCT MemEdit III Suite</name>
+            <category>Programmable ASIST Biofeedback</category>
+            <rating>3</rating>
+            <source>CF</source>
+            <page>51</page>
+            <avail>14R</avail>
+            <cost>10000</cost>
+        </gear>
+        <gear>
+            <id>452e1e33-6450-467d-a1ee-c1236220132f</id>
+            <name>Interneurox G-Series Memory Master</name>
+            <category>Programmable ASIST Biofeedback</category>
+            <rating>4</rating>
+            <source>CF</source>
+            <page>51</page>
+            <avail>16R</avail>
+            <cost>13000</cost>
+        </gear>
+        <gear>
+            <id>5e5153f1-3522-4002-85aa-b746f5e4a7c6</id>
+            <name>Transys-Neuronet MES Grand</name>
+            <category>Programmable ASIST Biofeedback</category>
+            <rating>5</rating>
+            <source>CF</source>
+            <page>51</page>
+            <avail>18F</avail>
+            <cost>16000</cost>
+        </gear>
+        <gear>
+            <id>5c938870-8b12-4ed1-a519-9559e33a13bf</id>
+            <name>Renraku MR-X ASIST Reprogrammer</name>
+            <category>Programmable ASIST Biofeedback</category>
+            <rating>6</rating>
+            <source>CF</source>
+            <page>51</page>
+            <avail>20F</avail>
+            <cost>20000</cost>
+        </gear>
+        <gear>
+            <id>b82aadb4-a6e9-4d40-89e2-ad1a2372354f</id>
+            <name>All Common Programs</name>
+            <category>Common Programs</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>0</avail>
+            <cost>800</cost>
+            <gears>
+                <usegear>
+                    <name>Browse</name>
+                    <category>Common Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Configurator</name>
+                    <category>Common Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Edit</name>
+                    <category>Common Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Encryption</name>
+                    <category>Common Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Signal Scrub</name>
+                    <category>Common Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Toolbox</name>
+                    <category>Common Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Virtual Machine</name>
+                    <category>Common Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Shredder</name>
+                    <category>Common Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Search</name>
+                    <category>Common Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Bootstrap</name>
+                    <category>Common Programs</category>
+                </usegear>
+            </gears>
+        </gear>
+        <gear>
+            <id>b583f4a8-d31e-4d2c-8d4a-327e71b1c668</id>
+            <name>All Hacking Programs</name>
+            <category>Hacking Programs</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <cost>8000</cost>
+            <gears>
+                <usegear>
+                    <name>Armor</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Baby Monitor</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Biofeedback</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Biofeedback Filter</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Blackout</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Decryption</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Defuse</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Demolition</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Exploit</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Fork</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Guard</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Hammer</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Lockdown</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Mugger</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Shell</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Sneak</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Stealth</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Track</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Wrapper</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Cat's Paw</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Cloudless</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Crash (Program)</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Detonator</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Evaluate</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Fly on a Wall</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Nuke-from-Orbit</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Paintjob</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Smoke and Mirrors</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Swerve</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Tantrum</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+                <usegear>
+                    <name>Tarball</name>
+                    <category>Hacking Programs</category>
+                </usegear>
+            </gears>
+        </gear>
+        <gear>
+            <id>27ef42c9-65b0-4b87-a9b2-49373ec512e5</id>
+            <name>Deck Optimization: Firewall</name>
+            <!-- Category was arbitrarily chosen btw -->
+            <category>Electronic Modification</category>
+            <rating>3</rating>
+            <source>4PR</source>
+            <page>0</page>
+            <avail>0</avail>
+            <cost>0</cost>
+            <modfirewall>{Rating}</modfirewall>
+            <required>
+                <geardetails>
+                    <category>Cyberdecks</category>
+                </geardetails>
+            </required>
+            <forbidden>
+                <oneof>
+                    <quality>Adept</quality>
+                    <quality>Aspected Magician</quality>
+                    <quality>Enchanter</quality>
+                    <quality>Explorer</quality>
+                    <quality>Apprentice</quality>
+                    <quality>Magician</quality>
+                    <quality>Mystic Adept</quality>
+                    <resenabled/>
+                </oneof>
+            </forbidden>
+        </gear>
+        <gear>
+            <id>4ef3d858-ae27-448b-9d09-68046f11b5c1</id>
+            <name>Deck Optimization: Data Processing</name>
+            <!-- Category was arbitrarily chosen btw -->
+            <category>Electronic Modification</category>
+            <rating>3</rating>
+            <source>4PR</source>
+            <page>0</page>
+            <avail>0</avail>
+            <cost>0</cost>
+            <moddataprocessing>{Rating}</moddataprocessing>
+            <required>
+                <geardetails>
+                    <category>Cyberdecks</category>
+                </geardetails>
+            </required>
+            <forbidden>
+                <oneof>
+                    <quality>Adept</quality>
+                    <quality>Aspected Magician</quality>
+                    <quality>Enchanter</quality>
+                    <quality>Explorer</quality>
+                    <quality>Apprentice</quality>
+                    <quality>Magician</quality>
+                    <quality>Mystic Adept</quality>
+                    <resenabled/>
+                </oneof>
+            </forbidden>
+        </gear>
+        <gear>
+            <id>cc7c5743-ec7d-4b5d-a850-f9e2783ed805</id>
+            <name>Deck Optimization: Attack</name>
+            <!-- Category was arbitrarily chosen btw -->
+            <category>Electronic Modification</category>
+            <rating>3</rating>
+            <source>4PR</source>
+            <page>0</page>
+            <avail>0</avail>
+            <cost>0</cost>
+            <modattack>{Rating}</modattack>
+            <required>
+                <geardetails>
+                    <category>Cyberdecks</category>
+                </geardetails>
+            </required>
+            <forbidden>
+                <oneof>
+                    <quality>Adept</quality>
+                    <quality>Aspected Magician</quality>
+                    <quality>Enchanter</quality>
+                    <quality>Explorer</quality>
+                    <quality>Apprentice</quality>
+                    <quality>Magician</quality>
+                    <quality>Mystic Adept</quality>
+                    <resenabled/>
+                </oneof>
+            </forbidden>
+        </gear>
+        <gear>
+            <id>361a6288-9d7b-4b7c-be02-ae37c652e8d2</id>
+            <name>Deck Optimization: Sleaze</name>
+            <!-- Category was arbitrarily chosen btw -->
+            <category>Electronic Modification</category>
+            <rating>3</rating>
+            <source>4PR</source>
+            <page>0</page>
+            <avail>0</avail>
+            <cost>0</cost>
+            <modsleaze>{Rating}</modsleaze>
+            <required>
+                <geardetails>
+                    <category>Cyberdecks</category>
+                </geardetails>
+            </required>
+            <forbidden>
+                <oneof>
+                    <quality>Adept</quality>
+                    <quality>Aspected Magician</quality>
+                    <quality>Enchanter</quality>
+                    <quality>Explorer</quality>
+                    <quality>Apprentice</quality>
+                    <quality>Magician</quality>
+                    <quality>Mystic Adept</quality>
+                    <resenabled/>
+                </oneof>
+            </forbidden>
+        </gear>
+        <gear>
+            <id>00ae0aad-084e-4afb-88e7-45cef384691b</id>
+            <name>Deck Optimization: Additional Cyberdeck Module</name>
+            <!-- Category was arbitrarily chosen btw -->
+            <category>Electronic Modification</category>
+            <rating>3</rating>
+            <source>4PR</source>
+            <page>0</page>
+            <avail>0</avail>
+            <cost>0</cost>
+            <required>
+                <geardetails>
+                    <category>Cyberdecks</category>
+                </geardetails>
+            </required>
+            <forbidden>
+                <oneof>
+                    <quality>Adept</quality>
+                    <quality>Aspected Magician</quality>
+                    <quality>Enchanter</quality>
+                    <quality>Explorer</quality>
+                    <quality>Apprentice</quality>
+                    <quality>Magician</quality>
+                    <quality>Mystic Adept</quality>
+                    <resenabled/>
+                </oneof>
+            </forbidden>
+        </gear>
+        <gear>
+            <id>ee4def93-bd71-4afe-b7f1-cb58ae35d869</id>
+            <name>Deck Optimization: Additional Program Slot</name>
+            <!-- Category was arbitrarily chosen btw -->
+            <category>Electronic Modification</category>
+            <rating>3</rating>
+            <source>4PR</source>
+            <page>0</page>
+            <avail>0</avail>
+            <cost>0</cost>
+            <required>
+                <geardetails>
+                    <category>Cyberdecks</category>
+                </geardetails>
+            </required>
+            <forbidden>
+                <oneof>
+                    <quality>Adept</quality>
+                    <quality>Aspected Magician</quality>
+                    <quality>Enchanter</quality>
+                    <quality>Explorer</quality>
+                    <quality>Apprentice</quality>
+                    <quality>Magician</quality>
+                    <quality>Mystic Adept</quality>
+                    <resenabled/>
+                </oneof>
+            </forbidden>
+        </gear>
+        <gear>
+            <id>7edfc747-b39f-4945-a79e-f4374a1ec282</id>
+            <name>Deck Optimization: Noise Reduction</name>
+            <!-- Category was arbitrarily chosen btw -->
+            <category>Electronic Modification</category>
+            <rating>3</rating>
+            <source>4PR</source>
+            <page>0</page>
+            <avail>0</avail>
+            <cost>0</cost>
+            <required>
+                <geardetails>
+                    <category>Cyberdecks</category>
+                </geardetails>
+            </required>
+            <forbidden>
+                <oneof>
+                    <quality>Adept</quality>
+                    <quality>Aspected Magician</quality>
+                    <quality>Enchanter</quality>
+                    <quality>Explorer</quality>
+                    <quality>Apprentice</quality>
+                    <quality>Magician</quality>
+                    <quality>Mystic Adept</quality>
+                    <resenabled/>
+                </oneof>
+            </forbidden>
+        </gear>
+        <gear>
+            <id>a74d558c-03ee-4e2d-a00d-224fe37922ba</id>
+            <name>Fake Profession License</name>
+            <category>ID/Credsticks</category>
+            <rating>6</rating>
+            <source>SR5</source>
+            <page>443</page>
+            <avail>(Rating * 3)F</avail>
+            <bonus>
+                <selecttext xml="licenses.xml" xpath="/chummer/profession/license" allowedit="True"/>
+            </bonus>
+            <cost>Rating * 200</cost>
+            <required>
+                <geardetails>
+                    <OR>
+                        <category>Custom</category>
+                        <name>Fake SIN</name>
+                        <name>Credstick, Fake (2050)</name>
+                        <name>Credstick, Standard (2050)</name>
+                    </OR>
+                </geardetails>
+            </required>
+            <allowrename>True</allowrename>
+        </gear>
+        <gear>
+            <id>15e37202-8002-42d3-8812-a063630a84f6</id>
+            <name>Fake Combat License</name>
+            <category>ID/Credsticks</category>
+            <rating>6</rating>
+            <source>SR5</source>
+            <page>443</page>
+            <avail>(Rating * 3)F</avail>
+            <bonus>
+                <selecttext xml="licenses.xml" xpath="/chummer/combat/license" allowedit="True"/>
+            </bonus>
+            <cost>Rating * 200</cost>
+            <required>
+                <geardetails>
+                    <OR>
+                        <category>Custom</category>
+                        <name>Fake SIN</name>
+                        <name>Credstick, Fake (2050)</name>
+                        <name>Credstick, Standard (2050)</name>
+                    </OR>
+                </geardetails>
+            </required>
+            <allowrename>True</allowrename>
+        </gear>
+        <gear>
+            <id>54ea9975-c2c7-42d7-a0ab-0aa307357cbe</id>
+            <name>Fake Augmentation License</name>
+            <category>ID/Credsticks</category>
+            <rating>6</rating>
+            <source>SR5</source>
+            <page>443</page>
+            <avail>(Rating * 3)F</avail>
+            <bonus>
+                <selecttext xml="licenses.xml" xpath="/chummer/augmentation/license" allowedit="True"/>
+            </bonus>
+            <cost>Rating * 200</cost>
+            <required>
+                <geardetails>
+                    <OR>
+                        <category>Custom</category>
+                        <name>Fake SIN</name>
+                        <name>Credstick, Fake (2050)</name>
+                        <name>Credstick, Standard (2050)</name>
+                    </OR>
+                </geardetails>
+            </required>
+            <allowrename>True</allowrename>
+        </gear>
+        <gear>
+            <id>2758e699-fb4a-42f6-9618-9453042f40be</id>
+            <name>Fake Forbidden Permit</name>
+            <category>ID/Credsticks</category>
+            <rating>6</rating>
+            <source>SR5</source>
+            <page>443</page>
+            <avail>(Rating * 5)F</avail>
+            <bonus>
+                <selecttext/>
+            </bonus>
+            <cost>Rating * 2000</cost>
+            <allowrename>True</allowrename>
+        </gear>
+        <gear>
+            <id>663db5b6-7127-4bfb-bae3-d1a428ff6060</id>
+            <name>Magnetic Deflection Array</name>
+            <category>Survival Gear</category>
+            <source>LCD</source>
+            <page>208</page>
+            <avail>30F</avail>
+            <cost>100000</cost>
+        </gear>
+        <gear>
+            <id>e2a03e1d-cc3b-4900-b705-92569d8a93b2</id>
+            <name>Ruger Lawbringer (Commlink)</name>
+            <category>Commlinks</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>0</avail>
+            <capacity>0</capacity>
+            <cost>0</cost>
+            <devicerating>4</devicerating>
+            <dataprocessing>4</dataprocessing>
+            <firewall>4</firewall>
+            <hide/>
+            <canformpersona>Self</canformpersona>
+            <gears>
+                <usegear>
+                    <name>Commlink Functionality</name>
+                    <category>Electronics Accessories</category>
+                </usegear>
+            </gears>
+        </gear>
+        <gear>
+            <id>5ada8c0f-113e-49d0-9a1b-1a99454639e6</id>
+            <name>MCT Tachi</name>
+            <category>Commlinks</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>0</avail>
+            <capacity>0</capacity>
+            <cost>0</cost>
+            <devicerating>7</devicerating>
+            <dataprocessing>7</dataprocessing>
+            <firewall>7</firewall>
+            <canformpersona>Self</canformpersona>
+            <gears>
+                <usegear>
+                    <name>Agent</name>
+                    <category>Software</category>
+                    <rating>4</rating>
+                </usegear>
+                <usegear>
+                    <name>Commlink Functionality</name>
+                    <category>Electronics Accessories</category>
+                </usegear>
+                <usegear>
+                    <name>XM-629 Targeting Autosoft</name>
+                    <category>Autosofts</category>
+                    <rating>4</rating>
+                </usegear>
+            </gears>
+            <hide/>
+        </gear>
+        <gear>
+            <id>70956ee0-c3fb-4af9-9014-638f948c07e0</id>
+            <name>Shiawase Fatal Light</name>
+            <category>Commlinks</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>0</avail>
+            <capacity>0</capacity>
+            <cost>0</cost>
+            <devicerating>7</devicerating>
+            <sleaze>6</sleaze>
+            <dataprocessing>7</dataprocessing>
+            <firewall>7</firewall>
+            <canformpersona>Self</canformpersona>
+            <gears>
+                <usegear>
+                    <name>Commlink Functionality</name>
+                    <category>Electronics Accessories</category>
+                </usegear>
+                <usegear>
+                    <name>Commlink Functionality</name>
+                    <category>Electronics Accessories</category>
+                </usegear>
+                <usegear>
+                    <name>Satellite Link</name>
+                    <category>Electronics Accessories</category>
+                    <rating>4</rating>
+                </usegear>
+            </gears>
+            <hide/>
+        </gear>
+        <gear>
+            <id>9f73370d-c255-4c3c-9e25-e6e968bb9860</id>
+            <name>XM-629 Targeting Autosoft</name>
+            <category>Autosofts</category>
+            <rating>6</rating>
+            <source>SR5</source>
+            <page>270</page>
+            <avail>0</avail>
+            <cost>0</cost>
+            <hide/>
+        </gear>
+        <gear>
+            <id>03864845-6170-434f-b6a2-690d0aeeb5a2</id>
+            <name>Black Tide</name>
+            <category>Drugs</category>
+            <addoncategory>Drug Grades</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <cost>3000</cost>
+            <wirelessbonus>
+                <specificattribute>
+                    <name>BOD</name>
+                    <val>1</val>
+                </specificattribute>
+                <specificattribute>
+                    <name>WIL</name>
+                    <val>1</val>
+                </specificattribute>
+                <specificattribute>
+                    <name>AGL</name>
+                    <val>1</val>
+                </specificattribute>
+                <initiativepass>2</initiativepass>
+                <addqualities>
+                    <addquality>High Pain Tolerance 3</addquality>
+                </addqualities>
+            </wirelessbonus>
+            <notes>Addiction Rating 11, Threshold 4 (Both), Injection Vector. +1 BOD/AGI/WIL, +2d6 Init, High Pain
+                Tolerance 3 for duration.
+            </notes>
+        </gear>
+        <drug>
+            <id>0f8fae53-5bce-4102-a362-6f88735c8647</id>
+            <name>Eel</name>
+            <category>Drugs</category>
+            <addoncategory>Drug Grades</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>16F</avail>
+            <cost>900</cost>
+            <ammoforweapontype noextra="True">spraypen</ammoforweapontype>
+            <bonus>
+                <specificattribute>
+                    <name>INT</name>
+                    <val>3</val>
+                </specificattribute>
+            </bonus>
+            <notes>Addiction Rating 11, Threshold 3 (Both), Injection + Inhalation Vector. -3 STR, +4 REA, +3 INT, +1
+                WIL for duration.
+            </notes>
+        </drug>
+        <gear>
+            <id>30b25115-7817-4d05-b4bd-730a259764b5</id>
+            <name>Grey's Resistor</name>
+            <category>Drugs</category>
+            <addoncategory>Drug Grades</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <cost>750</cost>
+            <notes>Addiction Rating 8, Threshold 2 (Both), Injection Vector. Magic Resistance 4 for duration.</notes>
+        </gear>
+        <gear>
+            <id>47ab32bb-b9bf-4b99-a21f-36a647e44975</id>
+            <name>Manaproof IPA</name>
+            <category>Drugs</category>
+            <addoncategory>Drug Grades</addoncategory>
+            <addoncategory>Custom</addoncategory>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12</avail>
+            <cost>280</cost>
+            <notes>Addiction Rating 8, Threshold 2 (Psychological), Ingestion Vector. -1 REA, -1 LOG, gains a 4d spell
+                defense pool.
+            </notes>
+        </gear>
+        <gear>
+            <id>300b00e6-51cb-425f-85e6-27679717557e</id>
+            <name>Spell Stripper</name>
+            <category>Toxins</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <cost>750</cost>
+            <ammoforweapontype noextra="True">spraypen</ammoforweapontype>
+            <notes>Power 11. Inhalation + Injection. Unresisted Power is treated as hits on dispelling and banishing
+                against the target.
+            </notes>
+        </gear>
+        <gear>
+            <id>58752079-da01-4ebb-b438-5facd4522a48</id>
+            <name>Voidburst</name>
+            <category>Toxins</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <cost>1050</cost>
+            <ammoforweapontype noextra="True">spraypen</ammoforweapontype>
+            <notes>Power 11. Inhalation + Injection. Unresisted Power is added to Drain (no more than double drain).
+            </notes>
+        </gear>
+        <gear>
+            <id>40723763-5989-4d3f-9dde-610cfbcb57f0</id>
+            <name>Shadow Cloak</name>
+            <category>Foci</category>
+            <ratinglabel>String_Force</ratinglabel>
+            <rating>6</rating>
+            <source>SR5</source>
+            <page>320</page>
+            <avail>(Rating * 4)R</avail>
+            <cost>Rating * 3000</cost>
+        </gear>
+        <gear>
+            <id>c0d2044e-d69c-413b-a4a6-f87e7e5692e7</id>
+            <name>AA/ATA Targeting</name>
+            <category>Military Programs</category>
+            <rating>3</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12F</avail>
+            <cost>5000</cost>
+        </gear>
+
+        <gear>
+            <id>e56e67b2-572f-4dd3-9557-20aa4cf03d8e</id>
+            <name>Link Fire</name>
+            <category>Military Programs</category>
+            <rating>3</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12R</avail>
+            <cost>5000</cost>
+        </gear>
+
+        <gear>
+            <id>693d7142-8079-4523-bd00-92d5e527f5a4</id>
+            <name>MRSI</name>
+            <category>Military Programs</category>
+            <rating>4</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <cost>15000</cost>
+        </gear>
+        <gear>
+            <id>178208df-dd5a-4f43-95ef-f76a62d565ae</id>
+            <name>Shoot-Shoot-Lock</name>
+            <category>Military Programs</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>24F</avail>
+            <cost>15000</cost>
+        </gear>
+
+        <gear>
+            <id>4f521ef9-be62-4f23-b687-2299cb42c772</id>
+            <name>Microtrónica Azteca Spellslinger</name>
+            <category>Magical Supplies</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>14F</page>
+            <avail></avail>
+            <cost>24000</cost>
+        </gear>
+
+        <gear>
+            <id>64ba5882-e5ba-4f82-a9bd-8d57e94fa766</id>
+            <name>Advanced Jammer, Area</name>
+            <category>Communications and Countermeasures</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>(Rating * 5)F</avail>
+            <armorcapacity>[5]</armorcapacity>
+            <cost>Rating * 4000</cost>
+            <devicerating>{Rating}</devicerating>
+        </gear>
+        <gear>
+            <id>a417ab21-c3e8-4210-89c9-8395886116b6</id>
+            <name>Advanced Jammer, Directional</name>
+            <category>Communications and Countermeasures</category>
+            <rating>6</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>(Rating * 2)F</avail>
+            <armorcapacity>[5]</armorcapacity>
+            <cost>Rating * 4000</cost>
+            <devicerating>{Rating}</devicerating>
+        </gear>
+
+        <gear>
+            <id>5d187231-e38e-4b8f-bdd7-4979e1d6fbf5</id>
+            <name>Liquid Breathing Apparatus</name>
+            <category>Survival Gear</category>
+            <rating>0</rating>
+            <source>4PR</source>
+            <page>1</page>
+            <avail>12</avail>
+            <cost>35000</cost>
+            <bonus>
+                <toxininhalationimmune/>
+                <pathogeninhalationimmune/>
+            </bonus>
+        </gear>
+
+        <!-- End Region -->
+    </gears>
 </chummer>
